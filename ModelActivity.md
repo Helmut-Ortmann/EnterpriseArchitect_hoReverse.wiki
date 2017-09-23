@@ -13,9 +13,9 @@ The most laborious work is to model the behavior of the operations. Here you get
 You have generated with hoReverse the behavior framework consisting of:
 
 -  Activity
-  -  Activity Diagram
-  -  Init Node
-  -  Parameters with type 
+   -  Activity Diagram
+   -  Init Node
+   -  Parameters with type 
 
 ![](images/ExampleGenerateFromOperation.png)
 
