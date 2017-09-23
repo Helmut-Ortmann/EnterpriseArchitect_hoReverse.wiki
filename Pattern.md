@@ -7,13 +7,13 @@ A software design patterns is a general reusable solutions to a commonly occcuri
 
 You can model '#if' macros with switch & merge, of course. Maybe you find another more compact solution.
 
-![](images\PatternIfMacro.png)
+![](images/PatternIfMacro.png)
 
 ## Loop
 
 In my point of view make an Activity or a Composite Activity and use the loop description as name.
 
-![](images\Patternloop.png)
+![](images/Patternloop.png)
 
 The Composite Activity.
 
