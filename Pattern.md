@@ -17,7 +17,7 @@ In my point of view make an Activity or a Composite Activity and use the loop de
 
 The Composite Activity.
 
-![](images\Patternloop2.png)
+![](images/Patternloop2.png)
 
 ## References
 
