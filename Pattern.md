@@ -10,8 +10,6 @@ A software design patterns is a general reusable solutions to a commonly occcuri
 ##Overview
 
 - [#if macro](#if_macro)
-- [#if macro](##if_macro)
-- [#if macro](#\#if_macro)
 - [loop](#loop)
  
 
