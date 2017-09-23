@@ -1,1 +1,1 @@
-www.hoModeler.de hoTools(https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki) [hoReverse](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/wiki)
+www.hoModeler.de [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki) [hoReverse](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/wiki)
