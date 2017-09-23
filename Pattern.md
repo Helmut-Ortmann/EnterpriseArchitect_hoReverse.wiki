@@ -4,7 +4,7 @@ A software design patterns is a general reusable solutions to a commonly occcuri
 
 - ActC Make **C**omposite **Act**ivity from input text
 - Act  Make **Act**ivity from input text
-- Menu Code, Set Macro from input text (sets the <<stereotype>>)
+- Menu Code, Set Macro from input text (sets the &LT;&LT;stereotype>>)
 - Button Feature, Constraint, Note
 
 ## Overview
