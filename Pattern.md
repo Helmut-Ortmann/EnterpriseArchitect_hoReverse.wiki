@@ -2,9 +2,9 @@
 
 A software design patterns is a general reusable solutions to a commonly occcuring problem. To make work easy hoReverse supports the patterns with one click:
 
-- ActC Make Composite Activity from input text
-- Act  Make Activity from input text
-- Code, Set Macro from input text (sets the <<stereotype>>)
+- ActC Make **C**omposite **Act**ivity from input text
+- Act  Make **Act**ivity from input text
+- Menu Code, Set Macro from input text (sets the <<stereotype>>)
 - Button Feature, Constraint, Note
 
 ## Overview
@@ -15,7 +15,7 @@ A software design patterns is a general reusable solutions to a commonly occcuri
 
 ## #if Macros 
 
-You can model '#if' macros with switch & merge, of course. Maybe you find another more compact solution.
+You can model '#if' macros with Switch & Merge, of course. Maybe you find another more compact solution.
 
 ![](images/PatternIfMacro.png)
 
