@@ -21,7 +21,7 @@ Is this all according to theory or the processes?
 Let's discuss it, but it works.
 
 
-![](images/ExampleGenerate)
+![](images/ExampleGenerate.png)
 
 
 ## Functions
