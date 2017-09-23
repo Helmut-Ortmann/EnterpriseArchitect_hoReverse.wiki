@@ -32,3 +32,4 @@ Then you put text/code into the hoReverse input field and press the desired func
 - [FAQ](FAQ)
 - [Home](home)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- [Tips](Tips)

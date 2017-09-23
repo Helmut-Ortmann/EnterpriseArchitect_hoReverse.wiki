@@ -31,6 +31,7 @@ Let's discuss it, but it works.
    - Make Operation
    - Make Enum, Struct,.. 
    - Make Activity Diagram, Activity from operation
+   - [Model behavior in Activity Diagram](ModelActivity)
      - ActC  Composite Activity
      - F Final
      - I Insert Code
@@ -58,3 +59,5 @@ Let's discuss it, but it works.
 - [FAQ](FAQ)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Model Activity](ModelActivity)
+- [Pattern](Pattern)
+- [Tips](Tips)

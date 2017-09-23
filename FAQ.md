@@ -41,4 +41,12 @@ It's your work to make it compliant. In the past, I had no issue with that.
 
 I like the concepts of AUTOSAR. Usually, I model Modules, Runnables, Ports the way AUTOSAR does it. hoReverse has no special AUTOSAR functionality but helps you with a lot of small helpers for everyday tasks.
 
+## References
+
+- [FAQ](FAQ)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- [Model Activity](ModelActivity)
+- [Pattern](Pattern)
+- [Tips](Tips)
+
 
