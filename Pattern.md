@@ -6,6 +6,7 @@ A software design patterns is a general reusable solutions to a commonly occcuri
 ## #if Macros 
 
 You can model '#if' macros with switch & merge, of course. Maybe you find another more compact solution.
+
 ![](images\PatternIfMacro.png)
 
 ## Loop
