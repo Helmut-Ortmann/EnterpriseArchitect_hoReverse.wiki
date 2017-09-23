@@ -50,9 +50,13 @@ Let's discuss it, but it works.
   - Navigation
     - Static <--> Behavior
     - Type
-    - Usage  
+    - Usage 
+   - Services on Toolbar
+   - Searches on Toolbar 
 - Link static design and behavior together
 - Extensible
+
+And a lot more!
 
 ## References
 

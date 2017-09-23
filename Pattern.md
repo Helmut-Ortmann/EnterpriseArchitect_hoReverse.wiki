@@ -1,6 +1,11 @@
 # Pattern
 
-A software design patterns is a general reusable solutions to a commonly occcuring problem.
+A software design patterns is a general reusable solutions to a commonly occcuring problem. To make work easy hoReverse supports the patterns with one click on:
+
+- ActC Make Composite Activity from input text
+- Act  Make Activity from input text
+- Code, Set Macro from input text (sets the <<stereotype>>)
+- Button Feature, Constraint, Note
  
 
 ## #if Macros 
