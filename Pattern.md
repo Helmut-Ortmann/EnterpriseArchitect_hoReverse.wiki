@@ -13,11 +13,11 @@ You can model '#if' macros with switch & merge, of course. Maybe you find anothe
 
 In my point of view make an Activity or a Composite Activity and use the loop description as name.
 
-![](images/Patternloop.png)
+![](images/PatternLoop.png)
 
 The Composite Activity.
 
-![](images/Patternloop2.png)
+![](images/PatternLoop2.png)
 
 ## References
 
