@@ -27,10 +27,33 @@ Let's discuss it, but it works.
 ## Functions
 
 - A lot of hoTools functionality
-- Make Activity diagrams from code
+- C-Code
+   - Make Operation
+   - Make Enum, Struct,.. 
+   - Make Activity Diagram, Activity from operation
+     - ActC  Composite Activity
+     - F Final
+     - I Insert Code
+     - Write Text in selected item / connector
+     - Act Activity
+     - M Merge
+     - nM No Merge
+     - RT Read text in clipboard
+     - [N] No connector
+     - [Y] Yes connector
+     - SA  Split connector
+     - S   Split connector
+   - Model Activity diagrams 
+   
+- General
+  - Navigation
+    - Static <--> Behavior
+    - Type
+    - Usage  
 - Link static design and behavior together
 - Extensible
 
 ## References
 
 - [FAQ](FAQ)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
