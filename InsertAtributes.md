@@ -1,0 +1,35 @@
+# Insert Attributes
+
+I usually model Attributes in Interfaces or Classes. hoReverse handels:
+
+- Insert a bulk of Attributes from code
+- Tries to link the correct type to the attribute
+
+## Procedure
+
+1. Select Class or Interface
+2. Copy bulk of code from your Editor to Clipboard
+3. Double Left Click in hoReverse input field
+4. Code, Insert / update attributes/macros/enums 
+5. hoReverse generates the Attributes and their type and init value
+
+## Pictures  
+
+
+### Menu
+![](images/ExampleInsertAttribute1.png)
+### Input and result
+![](images/ExampleInsertAttribute2.png)
+
+### In browser
+![](images/ExampleInsertAttribute3.png)
+
+
+
+
+## References
+
+- [FAQ](FAQ)
+- [Home](home)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- [Tips](Tips)

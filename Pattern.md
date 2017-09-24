@@ -41,6 +41,18 @@ Also keep in mind: Critical and risky things don't stash away in the deepest cor
 
 ![](images/PatternBrainFriendly.png)
 
+## Macros
+
+C in embedded often use macros to make code efficient in terms of performance or CPU load.
+
+You can model a macro:
+
+-  Tagged Value
+-  Stereotype
+-  Constraint
+
+Personally, I often use &lt;&lt;stereotypes>> to make it visible at first glance. It's also easy to search for it.
+
 ## Switch case
 
 ![](images/PatternSwitchCase.png)
@@ -49,5 +61,6 @@ Also keep in mind: Critical and risky things don't stash away in the deepest cor
 
 - [FAQ](FAQ)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- [Insert Attributes](InsertAttributes)
 - [Model Activity](ModelActivity)
 - [Tips](Tips)

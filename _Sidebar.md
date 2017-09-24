@@ -2,10 +2,12 @@
 *  [Home](home)
 *  [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 *  [Implementation](Implementation)
+*  [Insert Attributes](InsertAttributes)
 *  Menu
    *  [File](MenuFile)
    *  [Do](MenuDo)
    *  [Code](MenuCode)
+      *  [Insert Attributes](InsertAttributes)
    *  [Version Control](MenuVersionControl)
 *  [Model Activity](ModelActivity)
 *  [Pattern](Pattern)

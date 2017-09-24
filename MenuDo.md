@@ -19,6 +19,7 @@ The code related features.
 - Menu
    -  [Menu File](MenuFile)
    -  [Menu Do](MenuDo)
+      - [Insert Attributes](InsertAttributes)
    -  [Menu Code](MenuCode)
    -  [Menu Version Control](MenuVersionControl)
 - [Model Activity](ModelActivity)

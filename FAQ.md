@@ -45,6 +45,7 @@ I like the concepts of AUTOSAR. Usually, I model Modules, Runnables, Ports the w
 
 - [FAQ](FAQ)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- [Insert Attributes](InsertAttributes)
 - [Model Activity](ModelActivity)
 - [Pattern](Pattern)
 - [Tips](Tips)

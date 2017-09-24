@@ -29,8 +29,8 @@ Let's discuss it, but it works.
 - A lot of hoTools functionality
 - C-Code
    - Make Operation
-   - Make Attributes, Operations, Macros, Enums, Structs,.. 
-   - Make Ports from Attributes
+   - Make [Attributes](InsertAttributes), Operations, Macros, Enums, Structs,.. 
+   - Make Ports from Interfaces
    - Link Interfaces to classes in case of #include
    - Make Activity Diagram, Activity from operation
    - [Model behavior in Activity Diagram](ModelActivity)
@@ -65,6 +65,7 @@ And a lot more!
 - [FAQ](FAQ)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Implemtation](Implementation)
+- [Insert Attributes](InsertAttributes)
 - [Menu File](MenuFile)
 - [Menu Do](MenuDo)
 - [Menu Code](MenuCode)

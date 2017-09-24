@@ -12,6 +12,8 @@ Here you find C-Code related features.
 
 ![](images/MenuCode.png)
 
+-  [Insert Attributes](InsertAttributes)
+
 ## References
 
 - [FAQ](FAQ)
@@ -20,5 +22,6 @@ Here you find C-Code related features.
    -  [Menu File](MenuFile)
    -  [Menu Do](MenuDo)
    -  [Menu Code](MenuCode)
+      -    [Insert Attributes](InsertAttributes)
    -  [Menu Version Control](MenuVersionControl)
 - [Model Activity](ModelActivity)
