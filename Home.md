@@ -1,4 +1,4 @@
-hoReverse is a workbench to ease reverse Engineering of C/C++ into EA (Enterprise Architect). It helps you make a model out of existing C/C++ code. The major focus is to make Activity Diagrams of code and link it to static architecture.
+hoReverse is a workbench to ease reverse Engineering of C/C++ into EA (Enterprise Architect). It helps you make a model out of existing C/C++ code. The major focus is to make Activity Diagrams of code and link it to the static architecture.
 
 In essence, it helps you to produce a Functional Safety compliant detailed design on the basic of Activity Diagrams, Classes, Interfaces with Operations and Attributes. All the model elements are linked together to make maintainable models.
 
@@ -10,9 +10,9 @@ In a lot of embedded C/C++ projects with EA I missed functionality to create and
 
 - Architecture
 - Detailed Design from Code
-- Activity Diagrams to model module behaviour
+- Activity Diagrams to model module behavior
 
-Especially the requirements of safety (ASIL D or SIL 3) projects forced my to do dull work with a lot of errors and frustrating reviews or to find something to make it run more smoothly.
+Especially the requirements of safety (ASIL D or SIL 3) projects forced me to do dull work with a lot of errors and frustrating reviews or to find something to make it run more smoothly.
 
 That was the start of hoReverse. By the time it grows and in current projects I'm able to make a decent detailed design from Code with not too much manual work. 
 
@@ -29,7 +29,9 @@ Let's discuss it, but it works.
 - A lot of hoTools functionality
 - C-Code
    - Make Operation
-   - Make Enum, Struct,.. 
+   - Make Attributes, Operations, Macros, Enums, Structs,.. 
+   - Make Ports from Attributes
+   - Link Interfaces to classes in case of #include
    - Make Activity Diagram, Activity from operation
    - [Model behavior in Activity Diagram](ModelActivity)
      - ActC  Composite Activity

@@ -33,7 +33,11 @@ The Composite Activity.
 
 ## Brain friendly
 
-We work and think with our short-term memory. Most people can handle around 7 +/- 2 items at a time. Therefore try to "Hide Complexity". With Composite Activities and hoReverse, it's just a few clicks to get a brain-friendly behavior design. A good idea is not to put more than 9 to 11 items on an Activity Diagram. Also keep in mind: Critical and risky things don't stash away in the deepest corner of your model.s
+We work and think with our short-term memory. Most people can handle around 7 +/- 2 items at a time. Therefore try to "Hide Complexity". With Composite Activities and hoReverse, it's just a few clicks to get a brain-friendly behavior design. 
+
+A good idea is not to put more than 9 to 11 items on an Activity Diagram. 
+
+Also keep in mind: Critical and risky things don't stash away in the deepest corner of your model.
 
 ![](images/PatternBrainFriendly.png)
 
