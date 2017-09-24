@@ -1,6 +1,6 @@
 # Menu Code 
 
-Her you find code related features.
+Her you find C-Code related features.
 
 ## General procedure
 
