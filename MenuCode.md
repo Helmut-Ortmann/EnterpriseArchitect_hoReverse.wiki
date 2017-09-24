@@ -1,0 +1,24 @@
+# Menu Code 
+
+Her you find code related features.
+
+## General procedure
+
+1. Read Tooltip
+2. Select diagram item(s)
+3. You may insert code in input field (left double click from clipboard)
+
+## Content 
+
+![](images/MenuCode.png)
+
+## References
+
+- [FAQ](FAQ)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- Menu
+   -  [Menu File](MenuFile)
+   -  [Menu Do](MenuDo)
+   -  [Menu Code](MenuCode)
+   -  [Menu Version Control](MenuVersionControl)
+- [Model Activity](ModelActivity)
