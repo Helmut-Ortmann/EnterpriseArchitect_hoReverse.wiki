@@ -7,7 +7,12 @@
 - C#
 - VS2017
 - EA-Addin
--  
+
+## Concepts
+
+- Easy to use
+- Self explaining
+- Tool tips  
   
 
 ## References
