@@ -44,8 +44,8 @@ Let's discuss it, but it works.
      - RT Read text in clipboard
      - [N] No connector
      - [Y] Yes connector
-     - SA  Split connector
-     - S   Split connector
+     - SA  **S**plit nodes **a**round selected node
+     - S   **S**plit the first selected nodes from the last selected node (delete flows)
    - Model Activity diagrams 
    
 - General
