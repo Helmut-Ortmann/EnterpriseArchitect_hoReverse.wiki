@@ -1,5 +1,33 @@
 *  [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
+*  Code Activity
+   *  ActC  
+   *  F
+   *  [I](InsertCode)
+   *  WT
+   *  Act
+   *  M
+   *  nM
+   *  RT
+   *  [N]
+   *  [Y]
+   *  []
+   *  SA
+   *  S
+*  Code static
+   *  [Insert data](InsertAttributes)
+   *  Create Typedef
+   *  Insert Function
+   *  Update Operation in Action
+   *  Gen Comp. Ports
+   *  Hide all Ports
+   *  Show all Ports
+   *  Gen Include
+   *  Set Macro
+   *  Add Macro
+   *  Del Macro
+*  [Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
 *  [FAQ](FAQ)
+*  [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
 *  [Home](home)
 *  [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 *  [Implementation](Implementation)
@@ -15,5 +43,10 @@
 *  [Model Activity](ModelActivity)
 *  [Move Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MoveUsage)
 *  [Pattern](Pattern)
+*  [Quick Search]([Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+*  [Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
+*  [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
+*  [Sort Port & more](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sort)
 *  [Tips](Tips)
+*  [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
 *  [Update Operation Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)

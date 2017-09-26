@@ -1,6 +1,6 @@
 # Insert Code
 
-Put some C-Code into the input filed. 
+Put some C-Code into the input filed. With double left click you can copy it from cliboard into the input field. 
 
 
 
@@ -17,9 +17,6 @@ Put some C-Code into the input filed.
    - Connector with / without [guards]
 
 
-
-
-
 ## Example
 ![](images/ExampleGenerate.png)
 
@@ -32,5 +29,8 @@ Put some C-Code into the input filed.
 
 - [FAQ](FAQ)
 - [Home](home)
+- [Insert Attributes](InsertAttributes)
+- [Insert Activity Composite](InsertActivityComposite)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- [Pattern](Pattern)
 - [Tips](Tips)
