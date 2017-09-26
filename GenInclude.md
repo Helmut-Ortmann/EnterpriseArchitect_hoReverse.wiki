@@ -1,0 +1,38 @@
+# Generate Include
+
+hoReverse generates the includes of a *.c or *.h file and shows it on the diagram. Make sure that in Properties the filename of the associated file is correct. 
+
+
+
+## Procedure
+
+1. Make sure file name in Properties is correct
+2. Select Class or Interface on the Diagram
+2. Code, Generate include for classifier
+3. hoReverse places the includes as Interface on the diagram
+4. hoReverse make a &lt;&lt;use>> link from selected classifier to include Interface 
+5. hoReverse generates the interface if it's not available
+
+## Pictures  
+
+
+### C-Filename
+![](images/GenInclude1.png)
+
+### Generate
+![](images/GenInclude2.png)
+
+
+## References
+
+- [FAQ](FAQ)
+- [Home](home)
+- [Generate Include](GenInclude)
+- [Insert Activity Composition](InsertActivityComposition)
+- [Insert Attributes](InsertAttributes)
+- [Insert Code](InsertCode)
+- [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
+- [Pattern](Pattern).
+- [Tips](Tips)
+
+

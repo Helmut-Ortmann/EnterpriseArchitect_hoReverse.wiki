@@ -1,6 +1,6 @@
 *  [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
 *  Code Activity
-   *  ActC  
+   *  [ActC](InsertActivityComposition)  
    *  F
    *  [I](InsertCode)
    *  WT
@@ -21,7 +21,7 @@
    *  Gen Comp. Ports
    *  Hide all Ports
    *  Show all Ports
-   *  Gen Include
+   *  [Gen Include](GenInclude)
    *  Set Macro
    *  Add Macro
    *  Del Macro
