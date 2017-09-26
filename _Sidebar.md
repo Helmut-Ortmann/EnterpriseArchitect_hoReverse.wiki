@@ -1,18 +1,18 @@
 *  [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
 *  Code Activity
    *  [ActC](InsertActivityComposition) **Act**ivity **C**omposition  
-   *  F
+   *  F **F**inal
    *  [I](InsertCode) **I**nsert bulk code
-   *  WT
-   *  Act
-   *  M
-   *  nM
-   *  RT
-   *  [N]
-   *  [Y]
-   *  []
-   *  SA
-   *  S
+   *  WT Write Text
+   *  Act Activity
+   *  M Merge
+   *  nM [no] Merge
+   *  RT Read Text
+   *  [N] [no]Guard
+   *  [Y] [yes]Guard
+   *  []  [empty]Guard
+   *  SA  **S**eparate node **a**ll
+   *  S   Split context node
 *  Code static
    *  [Insert data](InsertAttributes)
    *  Create Typedef
