@@ -28,6 +28,7 @@ hoReverse generates the includes of a *.c or *.h file and shows it on the diagra
 - [FAQ](FAQ)
 - [Home](home)
 - [Generate Include](GenInclude)
+- [Generate Function](GenFunction)
 - [Insert Activity Composition](InsertActivityComposition)
 - [Insert Attributes](InsertAttributes)
 - [Insert Code](InsertCode)

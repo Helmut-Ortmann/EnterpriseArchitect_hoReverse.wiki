@@ -16,7 +16,7 @@
 *  Code static
    *  [Insert data](InsertAttributes)
    *  Create Typedef
-   *  Insert Function
+   *  [Insert Function](GenFunction)
    *  Update Operation in Action
    *  Gen Comp. Ports
    *  Hide all Ports
@@ -25,6 +25,7 @@
    *  Set Macro
    *  Add Macro
    *  Del Macro
+*  [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
 *  [Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
 *  [FAQ](FAQ)
 *  [Global Keys](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/GlobalKeys)
@@ -49,4 +50,5 @@
 *  [Sort Port & more](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sort)
 *  [Tips](Tips)
 *  [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
+*  [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
 *  [Update Operation Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)

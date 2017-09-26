@@ -23,6 +23,9 @@ See also [Pattern](Pattern).
 
 - [FAQ](FAQ)
 - [Home](home)
+- [Generate Include](GenInclude)
+- [Generate Function](GenFunction)
+- [Insert Activity Composition](InsertActivityComposition)
 - [Insert Attributes](InsertAttributes)
 - [Insert Code](InsertCode)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
