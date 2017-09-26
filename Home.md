@@ -27,6 +27,8 @@ Let's discuss it, but it works.
 ## Functions
 
 - A lot of hoTools functionality
+   - [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
+   - [Line Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Linestyle) 
 - C-Code
    - Make Operation
    - Make [Attributes](InsertAttributes), Operations, Macros, Enums, Structs,.. 
@@ -36,15 +38,16 @@ Let's discuss it, but it works.
    - [Model behavior in Activity Diagram](ModelActivity)
      - ActC  Composite Activity
      - F Final
-     - I Insert Code
+     - I [Insert Code](InsertCode)
      - Write Text in selected item / connector
      - Act Activity
      - M Merge
-     - nM No Merge
-     - RT Read text in clipboard
-     - [N] No connector
-     - [Y] Yes connector
-     - SA  **S**plit nodes **a**round selected node
+     - nM No Merge, create Merge node and connect to selected nodes with a **[no]** guard
+     - RT Read text from element/connector and write it to clipboard
+     - [N] No connector, write **[no]** to connector
+     - [Y] Yes connector, write **[yes]** to connector
+     - []  Empty connector, write **[]space** to connector
+     - SA  **S**plit nodes **a**round selected node, isolate selected node (delete flows)
      - S   **S**plit the first selected nodes from the last selected node (delete flows)
    - Model Activity diagrams 
    
@@ -65,6 +68,7 @@ And a lot more!
 - [FAQ](FAQ)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Implemtation](Implementation)
+- [Insert Code](InsertCode)
 - [Insert Attributes](InsertAttributes)
 - [Menu File](MenuFile)
 - [Menu Do](MenuDo)
