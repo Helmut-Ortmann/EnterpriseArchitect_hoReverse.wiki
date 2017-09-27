@@ -11,8 +11,8 @@
    *  [&#91;N&#93;](WriteNoGuard) [no]Guard
    *  [&#91;Y&#93;](WriteYesGuard) [yes]Guard
    *  [&#91;&#93;](WriteEmptyGuard)  [empty]Guard
-   *  SA  **S**eparate node **a**ll
-   *  S   Split context node
+   *  [SA](SeparateContextNode)  **S**eparate node **a**ll
+   *  [S](SeparateFromSelected) **S**eparate selected from context
 *  Code static
    *  [Generate data](GenAttributes)
    *  Create Typedef
