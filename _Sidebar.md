@@ -3,11 +3,11 @@
    *  [ActC](InsertActivityComposition) **Act**ivity **C**omposition  
    *  F **F**inal
    *  [I **I**nsert](InsertCode) bulk code
-   *  WT Write Text
+   *  [WT](WriteText) Write Text
    *  Act Activity
    *  [M](InsertMerge) Merge
    *  [nM](InsertNoMerge) [**n**o] Merge
-   *  RT Read Text
+   *  [RT](ReadText) Read Text
    *  [&#91;N&#93;](WriteNoGuard) [no]Guard
    *  [&#91;Y&#93;](WriteYesGuard) [yes]Guard
    *  [&#91;&#93;](WriteEmptyGuard)  [empty]Guard

@@ -46,4 +46,6 @@ See also [Pattern](Pattern).
 - [Write &#91;&#93; Guard](WriteEmptyGuard)
 - [Write &#91;N&#93; Guard](WriteNoGuard)
 - [Write &#91;Y&#93; Guard](WriteNoGuard)
+- [Read Text from Node](ReadText)
+- [Write Text to Node](WriteText)
 
