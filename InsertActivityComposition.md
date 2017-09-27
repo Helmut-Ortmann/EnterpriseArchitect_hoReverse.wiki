@@ -25,8 +25,8 @@ See also [Pattern](Pattern).
 - [Home](home)
 - [Generate Include](GenInclude)
 - [Generate Function](GenFunction)
-- [Insert Activity Composition](InsertActivityComposition)
-- [Insert Attributes](InsertAttributes)
+- [Generate Activity Composition](InsertActivityComposition)
+- [Generate Attributes](GenAttributes)
 - [Insert Code](InsertCode)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Pattern](Pattern).

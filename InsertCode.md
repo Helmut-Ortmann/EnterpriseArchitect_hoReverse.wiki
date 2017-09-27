@@ -32,8 +32,8 @@ Put some C-Code into the input filed. With double left click you can copy it fro
 - [Generate Include](GenInclude)
 - [Generate Function](GenFunction)
 - [Insert Activity Composition](InsertActivityComposition)
-- [Insert Attributes](InsertAttributes)
-- [Insert Code](InsertCode)
+- [Generate Attributes](GenAttributes)
+- [Generate Code](GenCode)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Pattern](Pattern).
 - [Tips](Tips)

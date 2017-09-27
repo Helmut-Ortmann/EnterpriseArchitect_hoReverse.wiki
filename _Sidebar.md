@@ -14,9 +14,9 @@
    *  SA  **S**eparate node **a**ll
    *  S   Split context node
 *  Code static
-   *  [Insert data](InsertAttributes)
+   *  [Generate data](InsertAttributes)
    *  Create Typedef
-   *  [Insert Function](GenFunction)
+   *  [Generate Function](GenFunction)
    *  Update Operation in Action
    *  Gen Comp. Ports
    *  Hide all Ports
