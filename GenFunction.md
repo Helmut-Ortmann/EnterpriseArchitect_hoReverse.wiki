@@ -10,7 +10,8 @@ hoReverse generates functions from code. It needs one or more C functions (signi
 
 hoReverse tries to assign an available type to returntype or parameter type.
 
-After generating all C-Functions you can:
+After generating C-Functions you can:
+
 -  [Create Activities from Operations](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
 -  [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
 

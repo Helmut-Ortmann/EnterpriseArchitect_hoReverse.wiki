@@ -1,4 +1,4 @@
-# Generate Include
+# Generate Includes
 
 hoReverse generates the includes of a *.c or *.h file and shows it on the diagram. Make sure that in Properties the filename of the associated file is correct. 
 

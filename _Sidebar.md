@@ -45,7 +45,7 @@
 *  [Model Activity](ModelActivity)
 *  [Move Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MoveUsage)
 *  [Pattern](Pattern)
-*  [Quick Search]([Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
+*  [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
 *  [Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
 *  [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 *  [Sort Port & more](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sort)
