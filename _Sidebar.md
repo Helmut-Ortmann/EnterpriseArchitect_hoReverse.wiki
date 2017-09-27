@@ -5,8 +5,8 @@
    *  [I **I**nsert](InsertCode) bulk code
    *  WT Write Text
    *  Act Activity
-   *  M Merge
-   *  [nM](InsertNoMerge) [**n**o] **M**erge
+   *  [M](InsertMerge) Merge
+   *  [nM](InsertNoMerge) [**n**o] Merge
    *  RT Read Text
    *  [N] [no]Guard
    *  [Y] [yes]Guard
