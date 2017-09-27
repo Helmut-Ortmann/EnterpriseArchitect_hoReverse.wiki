@@ -50,5 +50,4 @@
 *  [Sort Port & more](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sort)
 *  [Tips](Tips)
 *  [Toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Toolbar)
-*  [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
-*  [Update Operation Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
+*  [Update Activity Parameter](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
