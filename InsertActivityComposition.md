@@ -21,13 +21,16 @@ See also [Pattern](Pattern).
 
 ## References
 
+- [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityFromOperation)
 - [FAQ](FAQ)
 - [Home](home)
 - [Generate Include](GenInclude)
 - [Generate Function](GenFunction)
-- [Generate Activity Composition](InsertActivityComposition)
+- [Insert Activity Composition](InsertActivityComposition)
 - [Generate Attributes](GenAttributes)
 - [Insert Code](InsertCode)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
-- [Pattern](Pattern).
+- [Pattern](Pattern)
 - [Tips](Tips)
+- [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
+

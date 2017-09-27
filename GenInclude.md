@@ -25,15 +25,18 @@ hoReverse generates the includes of a *.c or *.h file and shows it on the diagra
 
 ## References
 
+- [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityFromOperation)
 - [FAQ](FAQ)
 - [Home](home)
 - [Generate Include](GenInclude)
 - [Generate Function](GenFunction)
 - [Insert Activity Composition](InsertActivityComposition)
-- [Insert Attributes](InsertAttributes)
+- [Generate Attributes](GenAttributes)
 - [Insert Code](InsertCode)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
-- [Pattern](Pattern).
+- [Pattern](Pattern)
 - [Tips](Tips)
+- [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
+
 
 
