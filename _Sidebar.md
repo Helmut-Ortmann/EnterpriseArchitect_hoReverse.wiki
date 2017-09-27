@@ -6,7 +6,7 @@
    *  WT Write Text
    *  Act Activity
    *  M Merge
-   *  nM [no] Merge
+   *  [nM](InsertNoMerge) [**n**o] **M**erge
    *  RT Read Text
    *  [N] [no]Guard
    *  [Y] [yes]Guard
