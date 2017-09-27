@@ -1,9 +1,9 @@
 # Insert [no] Merge
 
-You want to model the [no] Guard togerther with a merge of e.g. a Decision? Then use the nMerge to insert:
+You want to model a Merge connected to e.g. a Decison by a [no] Guard? Then use the **nM**erge to insert:
 
 - Merge
-- Connect it to all selected nodes with a [no] Guard.
+- Connect Merge to all selected nodes with a [no] Guard.
 
 
 
