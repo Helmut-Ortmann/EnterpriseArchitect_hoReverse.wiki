@@ -14,7 +14,7 @@
    *  SA  **S**eparate node **a**ll
    *  S   Split context node
 *  Code static
-   *  [Generate data](InsertAttributes)
+   *  [Generate data](GenAttributes)
    *  Create Typedef
    *  [Generate Function](GenFunction)
    *  Update Operation in Action
