@@ -2,7 +2,7 @@
 *  Code Activity
    *  [ActC](InsertActivityComposition) **Act**ivity **C**omposition  
    *  F **F**inal
-   *  [I](InsertCode) **I**nsert bulk code
+   *  [I **I**nsert](InsertCode) bulk code
    *  WT Write Text
    *  Act Activity
    *  M Merge
