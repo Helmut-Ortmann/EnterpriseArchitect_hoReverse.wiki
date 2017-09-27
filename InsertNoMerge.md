@@ -1,6 +1,6 @@
 # Insert [no] Merge
 
-You want to model a Merge connected to e.g. a Decison by a [no] Guard? Then use the **nM**erge to insert:
+You want to model a Merge connected to e.g. a Decison by a [no] Guard? Then use the **n**o**M**erge to insert:
 
 - Merge
 - Connect Merge to all selected nodes with a [no] Guard.
@@ -14,11 +14,18 @@ See also [Pattern](Pattern).
 1. Select Node(s) (e.g.Decision) in Activity Diagram
 2. You may enter a text in the text field to name the Merge
 3. Click on nMerge (**n**o**M**erge)
-4. hoReverse creates a Merge and link all selected Nodes with the new Merge Node
-5. hoReverse makes a default diagram for the composit
+4. hoReverse creates a Merge and link all selected Nodes with a [no] Guard to the new Merge Node
 
 
+## Pictures
 
+### Select Nodes
+
+![](images/InsertNoMerge1.png)
+
+### Result
+
+![](images/InsertNoMerge2.png)
 
 ## References
 
