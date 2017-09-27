@@ -37,8 +37,13 @@ See also [Pattern](Pattern).
 - [Insert Activity Composition](InsertActivityComposition)
 - [Generate Attributes](GenAttributes)
 - [Insert Code](InsertCode)
+- [Insert Merge](InsertMerge)
+- [Insert &#91;no&#93; Merge](InsertNoMerge)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Pattern](Pattern)
 - [Tips](Tips)
 - [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
+- [Write &#91;&#93; Guard](WriteEmptyGuard)
+- [Write &#91;N&#93; Guard](WriteNoGuard)
+- [Write &#91;Y&#93; Guard](WriteNoGuard)
 
