@@ -1,8 +1,8 @@
-# Insert Attributes
+# Generate Attributes
 
 I usually model Attributes in Interfaces or Classes. hoReverse handles:
 
-- Insert a bulk of Attributes from code
+- Generates a bulk of Attributes from code
 - Tries to link the correct type to the attribute
 - Handle default values
 - For macros, it uses the stereotype &lt;&lt;define>>
