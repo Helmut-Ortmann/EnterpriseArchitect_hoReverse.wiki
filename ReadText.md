@@ -13,7 +13,7 @@ See also [Pattern](Pattern).
 
 ## Pictures
 
-![](images/WriteRead.png)
+![](images/ReadText.png)
 
 
 
