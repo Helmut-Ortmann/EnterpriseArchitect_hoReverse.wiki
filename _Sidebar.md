@@ -16,12 +16,12 @@
 *  Code static
    *  [Generate data](GenAttributes)
    *  Create Typedef
-   *  [Generate Function](GenFunction)
+   *  [Generate Functions](GenFunction)
    *  Update Operation in Action
    *  Gen Comp. Ports
    *  Hide all Ports
    *  Show all Ports
-   *  [Gen Include](GenInclude)
+   *  [Gen Includes](GenInclude)
    *  Set Macro
    *  Add Macro
    *  Del Macro

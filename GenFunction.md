@@ -1,6 +1,7 @@
-# Generate Function
+# Generate Functions
 
-hoReverse generates functions from code. It needs one or more C functions to generate:
+hoReverse generates functions from code. It needs one or more C functions (signitures or more) to generate:
+
 - Operation
 - Returntype
 - Parameter
@@ -10,7 +11,7 @@ hoReverse generates functions from code. It needs one or more C functions to gen
 hoReverse tries to assign an available type to returntype or parameter type.
 
 After generating all C-Functions you can:
-- [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityFromOperation) 
+- [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
 - *  [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
 
 
@@ -42,7 +43,7 @@ After generating all C-Functions you can:
 - [Generate Include](GenInclude)
 - [Generate Function](GenFunction)
 - [Insert Activity Composition](InsertActivityComposition)
-- [Insert Attributes](InsertAttributes)
+- [Generate Attributes](GenAttributes)
 - [Insert Code](InsertCode)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Pattern](Pattern)
