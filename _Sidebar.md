@@ -1,7 +1,7 @@
 *  [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
 *  Code Activity
    *  [ActC](InsertActivityComposition) **Act**ivity **C**omposition  
-   *  F **F**inal
+   *  [F](InsertFinal) **F**inal
    *  [I **I**nsert](InsertCode) bulk code
    *  [WT](WriteText) Write Text
    *  Act Activity
