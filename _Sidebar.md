@@ -19,8 +19,8 @@
    *  [Generate Functions](GenFunction)
    *  Update Operation in Action
    *  Gen Comp. Ports
-   *  Hide all Ports
-   *  Show all Ports
+   *  [Hide all Ports](PortShow)
+   *  [Show all Ports](PortShow)
    *  [Gen Includes](GenInclude)
    *  Set Macro
    *  Add Macro
