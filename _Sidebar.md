@@ -22,9 +22,9 @@
    *  [Hide all Ports](PortShow)
    *  [Show all Ports](PortShow)
    *  [Gen Includes](GenInclude)
-   *  Set Macro
-   *  Add Macro
-   *  Del Macro
+   *  [Set Macro](Macro)
+   *  [Add Macro](Macro)
+   *  [Del Macro](Macro)
 *  [Create Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation)
 *  [Diagram Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/DiagramGeneralStyles)
 *  [FAQ](FAQ)
