@@ -18,7 +18,12 @@ Put some C-Code into the input filed. With double left click you can copy it fro
 
 
 ## Example
+
+### Switch Case
 ![](images/ExampleGenerate.png)
+
+### Function
+![](images/ExampleGenerate1.png)
 
 
 

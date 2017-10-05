@@ -4,7 +4,7 @@
    *  [F](InsertFinal) **F**inal
    *  [I **I**nsert](InsertCode) bulk code
    *  [WT](WriteText) Write Text
-   *  Act Activity
+   *  [Act Activity](InsertActivity)
    *  [M](InsertMerge) Merge
    *  [nM](InsertNoMerge) [**n**o] Merge
    *  [RT](ReadText) Read Text
@@ -15,9 +15,9 @@
    *  [S](SeparateFromSelected) **S**eparate selected from context
 *  Code static
    *  [Generate data](GenAttributes)
-   *  Create Typedef
+   *  [Create Typedef](TypedefStruct)
    *  [Generate Functions](GenFunction)
-   *  Update Operation in Action
+   *  [Update Operation in Action](UpdateOperation)
    *  Gen Comp. Ports
    *  [Hide all Ports](PortShow)
    *  [Show all Ports](PortShow)
