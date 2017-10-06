@@ -18,7 +18,7 @@
    *  [Create Typedef](TypedefStruct)
    *  [Generate Functions](GenFunction)
    *  [Update Operation in Action](UpdateOperation)
-   *  Gen Comp. Ports
+   *  [Gen Comp. Ports](GenerateComponentPorts)
    *  [Hide all Ports](PortShow)
    *  [Show all Ports](PortShow)
    *  [Gen Includes](GenInclude)
