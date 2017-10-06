@@ -1,19 +1,41 @@
 # Read Text from Node Name
 
-You want to read the Node Name text to input field and Clipboard.
+You want to read / capture text to clipboard and input field from:
+
+-  Name
+-  Guard
+
+of 
+
+- Element (Action, Class, Interface,..)
+- Attribute
+- Operation
+- Connector (Name or Guard)
 
 See also [Pattern](Pattern).
 
 ## Procedure
 
-1. Select Node to read name from
+1. Select Item to read name from
 2. Click [RT] (read Text) 
-4. hoReverse reads text from selected node and copy it to input field and Clipboard
+4. hoReverse reads text from selected item and copies it to input field and Clipboard
 
 
 ## Pictures
 
+### Element
 ![](images/ReadText.png)
+
+### Operation
+
+![](images/ReadText3.png)
+
+### Attribute / Enum
+
+![](images/ReadText2.png)
+
+### GUARD / connector
+![](images/ReadText1.png)
 
 
 
