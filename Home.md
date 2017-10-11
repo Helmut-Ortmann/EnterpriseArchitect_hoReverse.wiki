@@ -1,8 +1,11 @@
-hoReverse is a workbench to ease reverse Engineering of C/C++ into EA (Enterprise Architect). It helps you make a model out of existing C/C++ code. The major focus is to make Activity Diagrams of code and link it to the static architecture.
+# hoReverse Home
+hoReverse is a workbench to ease reverse Engineering of C/C++ into EA (Enterprise Architect). It helps you make a model out of existing C/C++ code. The major focus is to make Activity Diagrams out of code and link it to the static architecture.
 
 In essence, it helps you to produce a Functional Safety compliant detailed design on the basic of Activity Diagrams, Classes, Interfaces with Operations and Attributes. All the model elements are linked together to make maintainable models.
 
 Because in embedded I like the concept of Ports there are a lot of features to boost the work.
+
+![](images/ExampleGenerate.png)
 
 ## History
 
@@ -20,8 +23,19 @@ Is this all according to theory or the processes?
 
 Let's discuss it, but it works.
 
+## Example: Create Activity from Opertion
 
-![](images/ExampleGenerate.png)
+Select Class, Operation and generate the Activities for every Operation with:
+- Activity
+- Activity Diagram
+- Parameter
+- Stereotype
+
+![](images/CreateActivityForOperationCommand.png)
+![](images/CreateActivityForOperation.png)
+
+If the operation has changed just [Update](UpdateParameter) it or them.
+
 
 
 ## Functions
@@ -30,26 +44,32 @@ Let's discuss it, but it works.
    - [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
    - [Line Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Linestyle) 
 - C-Code
-   - Make Operation
-   - Make [Attributes](InsertAttributes), Operations, Macros, Enums, Structs,.. 
-   - Make Ports from Interfaces
-   - Link Interfaces to classes in case of #include
-   - Make Activity Diagram, Activity from operation
-   - [Model behavior in Activity Diagram](ModelActivity)
-     - ActC  Composite Activity
-     - F Final
-     - I [Insert Code](InsertCode)
-     - Write Text in selected item / connector
-     - Act Activity
-     - M Merge
-     - nM No Merge, create Merge node and connect to selected nodes with a **[no]** guard
-     - RT Read text from element/connector and write it to clipboard
-     - [N] No connector, write **[no]** to connector
-     - [Y] Yes connector, write **[yes]** to connector
-     - []  Empty connector, write **[]space** to connector
-     - SA  **S**plit nodes **a**round selected node, isolate selected node (delete flows)
-     - S   **S**plit the first selected nodes from the last selected node (delete flows)
-   - Model Activity diagrams 
+   *  Code Activity handling
+     *  [ActC](InsertActivityComposition) **Act**ivity **C**omposition  
+     *  [F](InsertFinal) **F**inal
+     *  [I **I**nsert](InsertCode) bulk code
+     *  [WT](WriteText) Write Text
+     *  [Act Activity](InsertActivity)
+     *  [M](InsertMerge) Merge
+     *  [nM](InsertNoMerge) [**n**o] Merge
+     *  [RT](ReadText) Read Text
+     *  [&#91;N&#93;](WriteNoGuard) [no]Guard
+     *  [&#91;Y&#93;](WriteYesGuard) [yes]Guard
+     *  [&#91;&#93;](WriteEmptyGuard)  [empty]Guard
+     *  [SA](SeparateContextNode)  **S**eparate node **a**ll
+     *  [S](SeparateFromSelected) **S**eparate selected from context
+  *  Code static design (Class, Interface, Port)
+    *  [Generate data](GenAttributes)
+    *  [Create Typedef](TypedefStruct)
+    *  [Generate Functions](GenFunction)
+    *  [Update Operation in Action](UpdateOperation)
+    *  [Gen Comp. Ports](GenerateComponentPorts)
+    *  [Hide all Ports](PortShow)
+    *  [Show all Ports](PortShow)
+    *  [Gen Includes](GenInclude)
+    *  [Set Macro](Macro)
+    *  [Add Macro](Macro)
+    *  [Del Macro](Macro)
    
 - General
   - Navigation

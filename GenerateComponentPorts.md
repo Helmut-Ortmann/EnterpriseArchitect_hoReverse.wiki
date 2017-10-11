@@ -18,7 +18,7 @@ You want to generate Components ports with ProvidedInterfaces and RequiredInterf
 2. Click GenerateComponentPorts
 4. hoReverse generates:
   - Port with ProvidedInterface for every Public Interface on the diagram (no extension '_i')
-  - Port with RequiredInterface for every '#include "name.h" in the implementation (Class + Interface)
+  - Port with RequiredInterface for every '#include "name.h" in the implementation (Interface/Class)
 
 
 ## Pictures
