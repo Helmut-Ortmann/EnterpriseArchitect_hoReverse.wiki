@@ -30,7 +30,7 @@ You can expore the symbols by:
 
 In case of trouble reset the VS Code Symbol Databases by deleting the content of the folder:
 
--  C:\users\&Lt;user>\AppData\Roaming\Code\User\workspaceStorage\
+-  C:\users\\&lt;user>\AppData\Roaming\Code\User\workspaceStorage\
 
 You than have to open a C/C++ file with VS Code to make sure that VS Code recreates the Symbol database.
 
