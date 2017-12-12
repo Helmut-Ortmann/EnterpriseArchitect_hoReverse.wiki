@@ -17,7 +17,7 @@ These are just examples to leverage the possibilities of EA by the features of [
 
 [C/C++ for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) is a great editor for C/C++.  It also provides an SQLite database about all your C/C++ Code symbols. 
 
-![](Analyze/images\SymbolDatabase.png)
+![](images/SymbolDatabase.png)
 
 You can expore the symbols by:
 
