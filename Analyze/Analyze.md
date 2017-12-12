@@ -17,7 +17,7 @@ These are just examples to leverage the possibilities of EA by the features of [
 
 [C/C++ for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) is a great editor for C/C++.  It also provides an SQLite database about all your C/C++ Code symbols. 
 
-![](images\SymbolDatabase.png)
+![](Analyze/images\SymbolDatabase.png)
 
 You can expore the symbols by:
 
@@ -30,7 +30,7 @@ You can expore the symbols by:
 
 In case of trouble reset the VS Code Symbol Databases by deleting the content of the folder:
 
--  C:\users\&lt;user>\AppData\Roaming\Code\User\workspaceStorage\
+-  C:\users\&Lt;user>\AppData\Roaming\Code\User\workspaceStorage\
 
 You than have to open a C/C++ file with VS Code to make sure that VS Code recreates the Symbol database.
 
