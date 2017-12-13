@@ -11,12 +11,17 @@ These are just examples to leverage the possibilities of EA by the features of [
 
 ## Major features
 
+-   Find in C/C++ Code
+    - Implementation
+    - Macros and the association to Implementation
+    - Provided and Required Interfaces for Component/Class
+    - Where the implementation is used outside the Component/Module-Context   
 -	Multiple Filter
-   -   AND
-   -   NOT
--  Grid view
-   -   Free sorting
-   -   Column width  	
+    -    AND
+    -    NOT
+-   Grid view
+    -   Free sorting
+    -   Column width  	
 
 ![](images/Analyze1.png)
 
@@ -24,19 +29,21 @@ These are just examples to leverage the possibilities of EA by the features of [
 
 **Procedure:**
 
-- Menu C-DB
-- Select Component or Class
-- Right Click
+-  Menu C-DB
+-  Select Component or Class
+-  Right Click
 - Show Provided / Required Functions
-
+ 
 ![](images/AnalyzeComponent1.png)
+
+
+
+## Analyze all Functions
 
 **Procedure:**
 
-- Menu C-DB
-- Show all Functions
-
-## Analyze all Functions
+-  Menu C-DB
+-  Show all Functions
 
 ![](images/AnalyzeFunctions.png)
 
