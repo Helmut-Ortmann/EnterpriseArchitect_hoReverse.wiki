@@ -18,9 +18,23 @@ These are just examples to leverage the possibilities of EA by the features of [
    -   Free sorting
    -   Column width  	
 
+![](images/Analyze1.png)
+
 ## Analyze Provided and Required Interfaces for an EA Component
 
+**Procedure:**
+
+- Menu C-DB
+- Select Component or Class
+- Right Click
+- Show Provided / Required Functions
+
 ![](images/AnalyzeComponent1.png)
+
+**Procedure:**
+
+- Menu C-DB
+- Show all Functions
 
 ## Analyze all Functions
 
