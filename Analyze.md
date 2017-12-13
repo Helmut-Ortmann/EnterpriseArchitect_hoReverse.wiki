@@ -9,9 +9,22 @@ Find the insides of your C/C++ code and relate it your technical EA-Model. The m
 
 These are just examples to leverage the possibilities of EA by the features of [C/C++ for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).  
 
-## Find Provided and Required Interfaces for an EA Component
+## Major features
 
-## Find all Functions
+-	Multiple Filter
+   -   AND
+   -   NOT
+-  Grid view
+   -   Free sorting
+   -   Column width  	
+
+## Analyze Provided and Required Interfaces for an EA Component
+
+![](images/AnalyzeComponent1.png)
+
+## Analyze all Functions
+
+![](images/AnalyzeFunctions.png)
 
 ## Background
 
