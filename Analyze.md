@@ -1,13 +1,13 @@
 # Analyze C/C++ Code
 
-The code editor VC Code has a powerful [C/C++ Symbol Database](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools). The Analyze features of hoReverse allows you to use this information to better model and understand your C/C++ code.
+The code editor VC Code has a powerful [C/C++ Symbol Database](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools). The Analyze features of hoReverse allow you to use this information to better model and understand your C/C++ code.
 
 Find the insides of your C/C++ code and relate it your technical EA-Model. The main features are:
 
 - Analyze the [Provided and Required Interfaces](#analyze-provided-and-required-interfaces-for-an-ea-component) of your EA Component
 - Analyze [all Functions](#analyze-all-functions), regardless whether they are redefined by macros
 
-These are just examples to leverage the possibilities of EA by the features of [C/C++ for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).  
+These are just examples leveraging the possibilities of EA by the features of [C/C++ for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).  
 
 ## Major features
 
@@ -73,12 +73,19 @@ Rules:
 -   All filters contains a Wildcard ('*') at the end
 -   You can add a Wildcard ('*' at the beginning of the filter String)
 -   You can precede a 'NOT ' to inverse logic 
+-   Locate a Wildcard only at the beginning 
 
 Examples:
 
 -  'NOT *GEN': Not includes a 'GEN' (not case sensitive)
 -  '*GEN': Includes a 'GEN' (not case sensitive)
 -  'GEN': Starts with 'GEN'
+
+### Typical error
+
+- '*my*String' isn't allowed
+   - Wildcards are allowed at the beginning or at the end
+   - hoReverse puts the Wildcard always at string end.
 
 # Background
 
@@ -106,4 +113,8 @@ You than have to open a C/C++ file with VS Code to make sure that VS Code recrea
 # References
 
 -  [C/C++ VS Code Plugin](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
+-  Tools for Analyze
+   -  [grepWin: Search like grep](https://sourceforge.net/projects/grepwin/)  
+   -  [LINQPad](https://www.linqpad.net/)
+   -  [Regex: Test+Reference](http://regexstorm.net/)
 
