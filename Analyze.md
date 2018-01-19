@@ -1,5 +1,17 @@
 # Analyze C/C++ Code
 
+If you want your model to match your implementation you have the following possibilities:
+
+-   Search in Code 
+-   Use hoReverse to map model to code
+  -   Required Interfaces
+  -   Provides Interfaces
+
+
+## Background
+
+### VS Code Symbol Database
+
 The code editor VC Code has a powerful [C/C++ Symbol Database](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools). The Analyze features of hoReverse allow you to use this information to better model and understand your C/C++ code.
 
 Find the insides of your C/C++ code and relate it your technical EA-Model. The main features are:
@@ -8,6 +20,19 @@ Find the insides of your C/C++ code and relate it your technical EA-Model. The m
 - Analyze [all Functions](#analyze-all-functions), regardless whether they are redefined by macros
 
 These are just examples leveraging the possibilities of EA by the features of [C/C++ for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).  
+
+### LSP (Language Server Protocol)
+
+Microsoft has defined a standard protocol, [LSP, Language Server Protocol](https://microsoft.github.io/language-server-protocol/),  to get symbols and more from arbitrary languages. There are a lot of  free available language servers and tools to query code for symbols and more.
+
+Currently I use:
+
+-    [CQuery](https://github.com/jacobdufault/cquery) 
+  -   Language Server for C/C++
+-    [csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol)
+  -   C# language server protocoll to easily access a Language Server by C# Code (EA-Addin).
+
+If you are interested in leverage the power of programming languages in the context of EA contact me.
 
 ## Major features
 
@@ -58,28 +83,41 @@ These are just examples leveraging the possibilities of EA by the features of [C
 
 ## Filter
 
+![](images/ComponentAnalyzer.png)
+
 You can filter the columns of the grid by:
 
--  Function/Interface name
--  File name or File file path 
--  Callee name or Calleee file path 
--  Macro:  Only Macros (Checkbox)
--  Callee: Only Called functions 
+-  **Interface** Function/Interface name
+-  **Implemntation** Function Name if redefined by macros, if not than blank
+-  **FileName** File name
+-  **FilePath** File path 
+-  **FileNameCallee** File name of the calling file
+-  **FilePathCallee** File path of the calling file
+
+
+
+hoReverse visualize the names to use in filters as tooltips of the grid headers. Everything is case insensitive.
 
 Rules:
 
 -   The filters are case insensitive
 -   All filters are combined 'AND'
--   All filters contains a Wildcard ('*') at the end
--   You can add a Wildcard ('*' at the beginning of the filter String)
--   You can precede a 'NOT ' to inverse logic 
--   Locate a Wildcard only at the beginning 
+-   Arbitrary filter
+  - ( myArbitraryFilter )
+  - E.g.: ( Interface = 'myCFunction' AND NOT FileName '*dummy*)
+-   Standard filter  
+  -   Standard filters contains a Wildcard ('*') at the end
+   -   You can add a Wildcard ('*' at the beginning of the filter String)
+   -   You can precede a 'NOT ' to inverse logic 
+   -   Locate a Wildcard only at the beginning 
 
 Examples:
 
--  'NOT *GEN': Not includes a 'GEN' (not case sensitive)
--  '*GEN': Includes a 'GEN' (not case sensitive)
--  'GEN': Starts with 'GEN'
+-  '**NOT *GEN**': Not includes a 'GEN' (not case sensitive)
+-  '***GEN**': Includes a 'GEN' (not case sensitive)
+-  '**GEN**': Starts with 'GEN'
+
+See also [Microsoft syntax description](https://msdn.microsoft.com/en-us/library/system.data.datacolumn.expression%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396).
 
 ### Typical error
 
