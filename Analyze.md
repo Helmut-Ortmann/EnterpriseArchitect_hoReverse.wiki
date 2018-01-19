@@ -2,10 +2,10 @@
 
 If you want your model to match your implementation you have the following possibilities:
 
--   Search in Code 
--   Use hoReverse to map model to code
-  -   Required Interfaces
-  -   Provides Interfaces
+-  Search in Code 
+-  Use hoReverse to map model to code
+   -   Required Interfaces
+   -   Provides Interfaces
 
 
 ## Background
@@ -27,9 +27,9 @@ Microsoft has defined a standard protocol, [LSP, Language Server Protocol](https
 
 Currently I use:
 
--    [CQuery](https://github.com/jacobdufault/cquery) 
+- [CQuery](https://github.com/jacobdufault/cquery) 
   -   Language Server for C/C++
--    [csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol)
+- [csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol)
   -   C# language server protocoll to easily access a Language Server by C# Code (EA-Addin).
 
 If you are interested in leverage the power of programming languages in the context of EA contact me.
@@ -58,7 +58,7 @@ If you are interested in leverage the power of programming languages in the cont
 -  Menu C-DB
 -  Select Component or Class
 -  Right Click
-- Show Provided / Required Functions
+-  Show Provided / Required Functions
  
 ![](images/AnalyzeComponent1.png)
 
@@ -111,11 +111,12 @@ Rules:
    -   You can precede a 'NOT ' to inverse logic 
    -   Locate a Wildcard only at the beginning 
 
-Examples:
+Examples (not case sensitive):
 
--  '**NOT *GEN**': Not includes a 'GEN' (not case sensitive)
--  '***GEN**': Includes a 'GEN' (not case sensitive)
--  '**GEN**': Starts with 'GEN'
+-  **NOT %GEN**: Not includes a 'GEN' 
+-  ***GEN**: Includes a 'GEN' 
+-  **GEN**: Starts with 'GEN'
+-  **(FileName LIKE '*Mockuo' AND Interface NOT LIKE '*dummy*' )** 
 
 See also [Microsoft syntax description](https://msdn.microsoft.com/en-us/library/system.data.datacolumn.expression%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396).
 
