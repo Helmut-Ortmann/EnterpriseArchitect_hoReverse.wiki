@@ -100,13 +100,14 @@ hoReverse visualize the names to use in filters as tooltips of the grid headers.
 
 Rules:
 
--   The filters are case insensitive
--   All filters are combined 'AND'
--   Arbitrary filter
-  - ( myArbitraryFilter )
-  - E.g.: ( Interface = 'myCFunction' AND NOT FileName '*dummy*)
--   Standard filter  
-  -   Standard filters contains a Wildcard ('*') at the end
+-  The filters are case insensitive
+-  All filters are combined 'AND'
+-  Arbitrary filter
+   -   ( myArbitraryFilter )
+   -   E.g.: ( Interface = 'myCFunction' AND NOT FileName '*dummy*')
+-  Standard filter  
+   -   Standard filters refer to one grid colums  
+   -   Standard filters contains a Wildcard ('*') at the end
    -   You can add a Wildcard ('*' at the beginning of the filter String)
    -   You can precede a 'NOT ' to inverse logic 
    -   Locate a Wildcard only at the beginning 
