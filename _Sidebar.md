@@ -38,6 +38,7 @@
 *  Menu
    *  [File](MenuFile)
    *  [Do](MenuDo)
+      * [Bulk change of diagram elements](BulkEaItemChange.md)  
    *  [Code](MenuCode)
       *  [Generate Attributes](GenAttributes)
       *  [Generate Functions](GenFunction)

@@ -3,7 +3,7 @@ hoReverse is a workbench to ease reverse Engineering of C/C++ into EA (Enterpris
 
 In essence, it helps you to produce a Functional Safety compliant detailed design on the basic of Activity Diagrams, Classes, Interfaces with Operations and Attributes. All the model elements are linked together to make maintainable models.
 
-Because in embedded I like the concept of Ports there are a lot of features to boost the work.
+Because in embedded I like the concept of Ports there are a lot of features to boost the work with ports.
 
 ![](images/ExampleGenerate.png)
 
@@ -43,6 +43,7 @@ If the operation has changed just [Update](UpdateParameter) it or them.
 - A lot of hoTools functionality
    - [Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/CreateActivityForOperation) 
    - [Line Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Linestyle) 
+   - [Bulk change of diagram elements](BulkEaItemChange) 
 - C-Code
    *  Code Activity handling
      *  [ActC](InsertActivityComposition) **Act**ivity **C**omposition  
@@ -85,6 +86,7 @@ And a lot more!
 
 ## References
 
+- [Bulk change of diagram elements](BulkEaItemChange) 
 - [FAQ](FAQ)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Implemtation](Implementation)
