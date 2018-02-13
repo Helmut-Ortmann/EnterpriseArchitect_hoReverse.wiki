@@ -68,6 +68,26 @@ List of tagged Values to set. You may use full names of the form:
 
 -  namespace::name
 
+#### PropertyApply
+
+List of EA Element properties like:
+
+- "Priority=High"
+
+Currently supported:
+
+- Author
+- Alias
+- Complexity
+- Difficulty
+- GenFile
+- Multiplicity
+- Priority
+- Status
+- StyleEx
+- Version
+- Visibility
+
 ### Example
 
       // Bulk changes of EA elements
