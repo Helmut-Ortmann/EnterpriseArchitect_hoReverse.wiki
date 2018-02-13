@@ -34,7 +34,7 @@ of selected
 
 You can change the settings in the json file:
 
-![](images/BulkChangeStart.png)
+![](images/BulkChangeSettings.png)
 
 The %appdata%Roaming\ho\hoReverse\Settings.json contains the rules to change elements and what to set.
 
