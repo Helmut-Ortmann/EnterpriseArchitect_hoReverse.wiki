@@ -37,6 +37,7 @@
 *  [Line Style](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Linestyle)
 *  Menu
    *  [File](MenuFile)
+      * [Settings](Settings)  
    *  [Do](MenuDo)
       * [Bulk change of diagram elements](BulkEaItemChange)  
    *  [Code](MenuCode)
@@ -47,7 +48,7 @@
 *  [Move Usage](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/MoveUsage)
 *  [Pattern](Pattern)
 *  [Quick Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/QuickSearch)
-*  [Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/EaSearches)
+*  [Search](Search)
 *  [Services](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Services)
 *  [Sort Port & more](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Sort)
 *  [Tips](Tips)
