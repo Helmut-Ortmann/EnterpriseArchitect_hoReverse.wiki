@@ -25,10 +25,37 @@ Put some C-Code into the input filed. With double left click you can copy it fro
 ### Function
 ![](images/ExampleGenerate1.png)
 
+### Pseudo Code
+
+You can use real C code or Pseudo-Code like:
+
+    function01(aaaa);
+    
+    function01(aaa,bbb);
+    
+    myStatement = a-5;
+    
+    if (a == 0)
+       mymyStatement = a-6;
 
 
+This generates:
 
+![](images/CodeFromPseudoCode.png)
 
+## Settings
+
+### UseCallBehavior
+
+The standard procedure is to define for a C-Function:
+
+- Class with operation (the C-Funtion)
+- Behavior as an Activity with the name of the C-Function
+- Function call as a CallOperation Action
+
+You may switch this behavior to use CallBehavior Actions instead of the usual CallOperation Action.
+
+![](images/SettingsUseCallBehavior.png)
 
 ## References
 
@@ -42,6 +69,7 @@ Put some C-Code into the input filed. With double left click you can copy it fro
 - [Insert Code](InsertCode)
 - [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki)
 - [Pattern](Pattern)
+- [Settings](Settings)
 - [Tips](Tips)
 - [Update Activity from Operation](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/UpdateParameter)
 

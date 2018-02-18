@@ -5,7 +5,7 @@ with hoReverse you can put your favorite Searches on the Toolbar.
 ![](images/SearchButton.png) 
 
 
-## Procedure
+## Procedure 
 
 1.	Specifiy Butten in Settings
 2.	Enter &lt;Search Term> in entry field
@@ -17,6 +17,14 @@ with hoReverse you can put your favorite Searches on the Toolbar.
 2. Parameterize the max. 5 Search Buttons
 
 ![](images/SettingsSearch.png) 
+
+## hoTools Search
+
+Note that [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki) has an even more powerful Search. The main additional feature is to [find and run all your searches](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) at one place by:
+
+- [Autocomplete](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#autocomplete)
+- [Fuzzy Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch#find-search) 
+
 
 ## Boost
 
