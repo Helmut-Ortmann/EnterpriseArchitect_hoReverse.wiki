@@ -17,7 +17,7 @@ I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
    * Notes (which ReqIF attribute it's constructed of) 
    * [GUID](#glossary) of package (always import in the specified package)
    * Deleted folder to see deleted requirements
-   * The EA object to create (EA Object Type like 'Requirment' and the &Lt;&Lt;Stereotype>>)
+   * The EA object to create (EA Object Type like 'Requirment' and the &Lt;Stereotype&Gt;)
    * The ReqIF attributes as EA Tagged Values
   
 
