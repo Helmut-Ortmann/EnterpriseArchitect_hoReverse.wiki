@@ -102,7 +102,10 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 ```
 
 
+## Thanks
 
+* [C# Library to import ReqIF](https://reqifsharp.org/)
+* [ReqIF.academy](https://reqif.academy/)
 
 
 ## References
