@@ -2,6 +2,8 @@
 
 hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) requirements into EA packages. It supports *.reqif and compressed *.reqifz.
 
+I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
+
 ## Features
 
 *  [Import specification](#import-specification) to easily re-run
@@ -106,6 +108,8 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 ## References
 
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+- [ReqIF.academy](https://reqif.academy/)
+- [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 
 ## Glossary
