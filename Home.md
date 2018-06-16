@@ -71,6 +71,10 @@ If the operation has changed just [Update](UpdateParameter) it or them.
     *  [Set Macro](Macro)
     *  [Add Macro](Macro)
     *  [Del Macro](Macro)
+  * Import
+    * [ReqIF (DOORS & co)](ReqIf)
+    * DOORS *.csv
+    * structured xml for tests & co (similare ReqIF, in development) 
    
 - General
   - Navigation
@@ -98,4 +102,5 @@ And a lot more!
 - [Menu Version Control](MenuVersionControl)
 - [Model Activity](ModelActivity)
 - [Pattern](Pattern)
+- [ReqIF, Doors & co.](ReqIf)
 - [Tips](Tips)
