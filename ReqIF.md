@@ -12,7 +12,7 @@ hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqI
    * Alias (which ReqIF attributes it's constructed of)
    * LinkedDocument/RTF (which ReqIF attributes it's constructed of)
    * Notes (which ReqIF attribute it's constructed of) 
-   * GUID of package (always import in the specified package)
+   * [GUID](#glossary) of package (always import in the specified package)
    * Deleted folder to see deleted requirements
    * The EA object to create (EA Object Type like 'Requirment' and &Lt;&Lt;the Stereotype>>)
    * The ReqIF attributes as EA Tagged Values
@@ -107,3 +107,8 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
+
+## Glossary
+
+- GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
+- ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
