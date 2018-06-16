@@ -6,6 +6,7 @@ I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
 
 ## Features
 
+*  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
 *  [Import specification](#import-specification) to easily re-run
 *  Structured/nested [requirements](#example)
 *  Images
