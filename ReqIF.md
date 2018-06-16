@@ -1,6 +1,6 @@
 # ReqIF (Requirement Interchange Format)
 
-hoReverse allows you to import ReqIF requirements into EA packages. It supports *.reqif and compressed *.reqifz.
+hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) requirements into EA packages. It supports *.reqif and compressed *.reqifz.
 
 ## Procedure
 
@@ -8,7 +8,7 @@ hoReverse allows you to import ReqIF requirements into EA packages. It supports 
 
 1. User: Export Requirements from your Requirement Tool in ReqIF format
 2. User: EA Menu Do,  Import *.csv, ReqIF, Select the import from the list
-3. EA: Imports the requirements in the specified EA-Packages
+3. EA: Imports the requirements in the specified EA-Packages ([see Example](#Example))
 
 ### Specify Import specification
 
@@ -38,7 +38,7 @@ hoReverse allows you to import ReqIF requirements into EA packages. It supports 
 
 ## Import Specification
 
-You can edit the import specification with [#specify-import-specification], chapter "Importer".
+You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer".
 
 ```Settings.json
 // Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
@@ -90,4 +90,4 @@ You can edit the import specification with [#specify-import-specification], chap
 ## References
 
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
-- [ReqIF Studio, the free ReqIF Editor](http://formalmind.com/tools/studio/)
+- [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
