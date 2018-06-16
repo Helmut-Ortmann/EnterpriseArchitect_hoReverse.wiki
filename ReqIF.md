@@ -5,9 +5,9 @@ hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqI
 ## Features
 
 *  [Import specification](#import-specification) to easily re-run
-*  Structured/nested requirements
+*  Structured/nested [requirements](#example)
 *  Images
-*  Specify what you see in EA
+*  Specify what you [see in EA](#example)
    * Name (which ReqIF attributes it's constructed of)
    * Alias (which ReqIF attributes it's constructed of)
    * LinkedDocument/RTF (which ReqIF attributes it's constructed of)
@@ -29,7 +29,7 @@ hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqI
 ### Specify Import specification
 
 1. User: EA Menu File, Settings: ReqIF,..
-2. EA: Opens Setting.json to edit the import specifications
+2. EA: Opens Setting.json to edit the [import specifications](#import-specification)
 3. User: Goto section "Importer"
 4. User: Edit the import specifications
 5. User: Restart EA
