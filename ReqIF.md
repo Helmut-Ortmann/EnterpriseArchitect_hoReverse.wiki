@@ -1,0 +1,93 @@
+# ReqIF (Requirement Interchange Format)
+
+hoReverse allows you to import ReqIF requirements into EA packages. It supports *.reqif and compressed *.reqifz.
+
+## Procedure
+
+### Import Requirements into EA
+
+1. User: Export Requirements from your Requirement Tool in ReqIF format
+2. User: EA Menu Do,  Import *.csv, ReqIF, Select the import from the list
+3. EA: Imports the requirements in the specified EA-Packages
+
+### Specify Import specification
+
+1. User: EA Menu File, Settings: ReqIF,..
+2. EA: Opens Setting.json to edit the import specifications
+3. User: Goto section "Importer"
+4. User: Edit the import specifications
+5. User: Restart EA
+
+
+## Pictures
+
+## Example
+
+![](images/ReqIfExample.png)
+
+### Menu Do
+![](images/ReqIfMenu.png)
+
+### Menu File, Settings
+
+![](images/ReqIfSettings.png)
+
+### Find imported Requirements
+
+![](images/ReqIfFindPackage.png)
+
+## Import Specification
+
+You can edit the import specification with [#specify-import-specification], chapter "Importer".
+
+```Settings.json
+// Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
+// - Specify import rules to import a type of file into one or more EA Packages.
+// - see class: 'FileImportSettingsItem'
+//
+// Rules: 
+// - A File path may be written with either '\', or '/'
+//
+// Settings:
+// - Name:            The name in the EA menu to use this particular specification  
+// - Description:     Further description visualied as tooltip in the menu description
+// - ListNo:          hoReverse imports all specifications with the same ListNo with one click in the EA Menu 
+// - InputFile:       The Path of the file to import, you have to use the extensions (*.csv, *.reqif,, *.reqifz, *.xml) depending on the particular 'ImportType'
+// - PackageGuidList: The list of Guids for the packages to import into. The compressed *.reqifz format allows/demands one GUID for each imported 'Module'. The other file types only support one GUID/package.
+// - ObjectType:      The valid EA ObjectType to create for each imported row (e.g. 'Requirement').
+// - Stereotype:      The EA Stereotype to use for each imported row (e.g. 'Functional Requirement')
+// - ImportType:      'DoorsCsv'   = Doors *.csv import format for requirements (tested with Doors 9.6)
+//                    'DoorsReqIf' = DOORS reqif format (*.reqif, *.reqifz)
+//                    'ReqIf'      = ReqIf format (*.reqif, *.reqifz)
+//                    'XmlStruct'  = Structured xml for requirements, tests or so
+// - StatusNew:       The EA status property to set for new EA element
+// - StatusChanged:   The EA status property to set for changed EA elements (only supported for ImportType 'DoorsCsv')
+// - RtfNameList      ["Object Text",],
+// - AttrNameList     ["RequirementID", "Object Heading", "Object Text"],
+// - AttrNotes        The attribute name to import into the EA property 'Note', e.g. "Object Text"
+// - RtfNameList      List of attribute names to import into the EA property 'Linked Document', e.g.  ["Object Text",]
+// - AliasList        List of attribute names to import into the EA property 'Alias', e.g. ["RequirementID"] or ["ReqIF.ForeignID"]
+// - AttrNameList     List of attribute names to import into the EA property 'Name', e.g.  ["RequirementID", "Object Heading", "Object Text"]
+// - IdList"          List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"]   
+//
+// DoorsCsv:
+// - Export to *.csv
+// - Separator: ','
+// -  Needs Doors columns: 
+//    - Object Level
+//    - Object Number
+//    - ID
+//    - State
+//    - Objecttype
+  "Importer":
+  [
+```
+
+
+
+
+
+## References
+
+- [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+- [ReqIF Studio, the free ReqIF Editor](http://formalmind.com/tools/studio/)
