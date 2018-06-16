@@ -8,7 +8,7 @@ hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqI
 
 1. User: Export Requirements from your Requirement Tool in ReqIF format
 2. User: EA Menu Do,  Import *.csv, ReqIF, Select the import from the list
-3. EA: Imports the requirements in the specified EA-Packages ([see Example](#Example))
+3. EA: Imports the requirements in the specified EA-Packages ([see Example](#example))
 
 ### Specify Import specification
 
