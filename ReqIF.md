@@ -10,6 +10,10 @@ I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
 *  [Import specification](#import-specification) to easily re-run
 *  Structured/nested [requirements](#example)
 *  Images
+*  Attributes
+   *  [Requirement](#example)
+   *  [Module](#module-attributes)
+   *  hoReverse extensions
 *  Specify what you [see in EA](#example)
    * Name (which ReqIF attributes it's constructed of)
    * Alias (which ReqIF attributes it's constructed of)
@@ -37,12 +41,39 @@ I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
 4. User: Edit the import specifications
 5. User: Restart EA
 
+## Attributes
+
+hoReverse uses the following EA items to store atrributes:
+
+*  Name  (you can define which ReqIF attributes are combined as Name)
+   *  For DOORS I usually use: Id + Name, limited to 60 characters without control character
+   *  '1284 My Requirement with ID=1284'
+*  Alias (you can define which ReqIF attributes are combined as Alias)
+*  Linked Document to show formatting and graphics
+   *  Usually Text or Heading, you can define which ReqIF attributes are combined as Alias
+*  Motes (you can define which ReqIF attribute is used as Notes)
+*  Multiplicity (50 character long which holds the unique identifier)
+*  TaggedValues 
+   *  The ReqIF attributes
+
+### Requirement Attributes
+
+[see](#example)
+
+### Module Requirements
+
+hoReverse stores the module attributes as Tagged Values. [See](#module-attributes)
+
 
 ## Pictures
 
-## Example
+### Example
 
 ![](images/ReqIfExample.png)
+
+### Module attributes
+
+![](images/ReqIfModuleAttributes.png)
 
 ### Menu Do
 ![](images/ReqIfMenu.png)
