@@ -49,12 +49,16 @@ hoReverse uses the following EA items to store atrributes:
    *  For DOORS I usually use: Id + Name, limited to 60 characters without control character
    *  '1284 My Requirement with ID=1284'
 *  Alias (you can define which ReqIF attributes are combined as Alias)
+   *  For DOORS I usually use the DOORS ID
 *  Linked Document to show formatting and graphics
    *  Usually Text or Heading, you can define which ReqIF attributes are combined as Alias
 *  Motes (you can define which ReqIF attribute is used as Notes)
 *  Multiplicity (50 character long which holds the unique identifier)
 *  TaggedValues 
    *  The ReqIF attributes
+*  EA Property status when newly created
+
+[See Import Specification](#import-specification)
 
 ### Requirement Attributes
 
@@ -70,6 +74,10 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 ### Example
 
 ![](images/ReqIfExample.png)
+
+### EA properties
+
+![](images/ReqIfEaProperties.png)
 
 ### Module attributes
 
