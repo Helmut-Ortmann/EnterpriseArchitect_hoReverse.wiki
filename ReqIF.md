@@ -4,6 +4,8 @@ hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqI
 
 I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
 
+![](images/ReqIfExample.png)
+
 ## Features
 
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
