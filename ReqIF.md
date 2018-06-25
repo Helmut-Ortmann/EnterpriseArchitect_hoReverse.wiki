@@ -2,7 +2,7 @@
 
 hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) requirements into EA packages. It supports *.reqif and compressed *.reqifz.
 
-I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
+I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://reqif.academy/)
 
 ![](images/ReqIfExample.png)
 
@@ -11,7 +11,7 @@ I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
 *  [Import specification](#import-specification) to easily re-run
 *  Structured/nested [requirements](#example)
-*  Images
+*  Images and formatting in EA Linked Docucuments
 *  Attributes
    *  [Requirement](#example)
    *  [Module](#module-attributes)
@@ -25,6 +25,8 @@ I've tested it with DOORS and stuff from [ReqIF.academy](https://reqif.academy/)
    * Deleted folder to see deleted requirements
    * The EA object to create (EA Object Type like 'Requirment' and the &Lt;Stereotype&Gt;)
    * The ReqIF attributes as EA Tagged Values
+*  Embedded ReqIF files are stored with the EA Requirement as EA Files.
+   *   DOORS: *.ole files and if *.pdf/*.wmf converted to their type
   
 
 ## Procedure
@@ -128,7 +130,12 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 // - RtfNameList      List of attribute names to import into the EA property 'Linked Document', e.g.  ["Object Text",]
 // - AliasList        List of attribute names to import into the EA property 'Alias', e.g. ["RequirementID"] or ["ReqIF.ForeignID"]
 // - AttrNameList     List of attribute names to import into the EA property 'Name', e.g.  ["RequirementID", "Object Heading", "Object Text"]
-// - IdList"          List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"]   
+// - EmbeddedFileStorageDictionary
+//                    Dictionary of embedded files to store. If blank or empty then don't store embedded files. 
+//                    Embedded files are stored in the EA Element as EA Files. 
+//                    DOORS: Doors stores embedded files as *.ole. Currently *.pdf and *.wmf are decoded.
+// - IdList"          Only "XmlStruct":
+//                    List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"]  
 //
 // DoorsCsv:
 // - Export to *.csv
@@ -148,6 +155,7 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 
 * [C# Library to import ReqIF](https://reqifsharp.org/)
 * [ReqIF.academy](https://reqif.academy/)
+* [OpenMCDF](http://openmcdf.sourceforge.net/)
 
 
 ## References
@@ -160,4 +168,5 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 ## Glossary
 
 - GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
+- MCDF Microsoft Compound Document Format (used by DOORS embedded files)
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
