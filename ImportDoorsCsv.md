@@ -34,7 +34,7 @@ hoReverse supports:
 
 ### Import Specification
 
-You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer". See also: [Example](Example)
+You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer". See also: [Example](#Example)
 
 ```Settings.json
 // Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
