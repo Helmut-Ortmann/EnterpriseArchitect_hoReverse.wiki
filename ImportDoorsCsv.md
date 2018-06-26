@@ -23,14 +23,15 @@ Import DOORS spreadsheets as EA structured requirements or what type or &Lt;ster
 
 ![](images/DoorsCsvDoMenu.png)
 
-## Import
 
-hoReverse supports:
+## Import Formats
 
-*  Import
+
+*  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
    *  Structured XML
-   *  DOORS *.csv import
+   *  [DOORS *.csv import](ImportDoorsCsv)
+
 
 ### Import Specification
 

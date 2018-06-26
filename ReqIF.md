@@ -8,6 +8,14 @@ I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://r
 
 Currently, hoReverse doesn't support ReqIF export.
 
+## Import Formats
+
+
+*  [Import](ImportExport)
+   *  [ReqIF Import](ReqIf)
+   *  Structured XML
+   *  [DOORS *.csv import](ImportDoorsCsv)
+
 ## Features
 
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)

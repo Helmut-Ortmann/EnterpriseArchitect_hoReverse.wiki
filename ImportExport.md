@@ -7,12 +7,14 @@ For standards like
 
 you need to establish traceability with e.g. Requirement Engineering and Test.
 
-hoReverse supports:
+## Import Formats
 
-*  Import
+
+*  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
    *  Structured XML
    *  [DOORS *.csv import](ImportDoorsCsv)
+
 
 
 ## Example
@@ -25,6 +27,11 @@ hoReverse supports:
 *  Import Specification
    *  Import type
    *  EA Elementtype + &Lt;Stereotype>>
+   *  Packages to import
+   *  EA State of new created elements
+   *  Advanced
+      *   Package deleted elements
+      *   Identifier instead of name (configurable)
 
 
 
