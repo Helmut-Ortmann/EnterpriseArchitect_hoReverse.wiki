@@ -1,6 +1,6 @@
 # ReqIF (Requirement Interchange Format)
 
-hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) requirements into EA packages. It supports *.reqif and compressed *.reqifz.
+hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 
 I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://reqif.academy/)
 
@@ -146,20 +146,33 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 //                    DOORS: Doors stores embedded files as *.ole. Currently *.pdf and *.wmf are decoded.
 // - IdList"          Only "XmlStruct":
 //                    List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"]  
-//
-// DoorsCsv:
-// - Export to *.csv
-// - Separator: ','
-// -  Needs Doors columns: 
-//    - Object Level
-//    - Object Number
-//    - ID
-//    - State
-//    - Objecttype
   "Importer":
   [
 ```
 
+## Example
+
+
+```
+{
+          "Name"            :  "Import '_SHR_FCA.reqif' DOORS Requirements as *.reqIF",
+          "Description"     :  "Use EA Multiplicity as reqIF identifier",
+          "ListNo"          :  "5", 
+          "InputFile"       :  "c:/Temp/SHR_FCA/_SHR_FCA.reqif" ,
+          "PackageGuidList"     :  ["{39FFE3C1-1BA1-438b-AB5D-C11A53CA15E1}"] ,
+          "ObjectType"      :  "Requirement", 
+          "Stereotype"      :  "FunctionalRequirement",
+          "ImportType"      :  "DoorsReqIF",
+          "StatusNew"       :  "Proposed",
+          "StatusChanged"   :  "None",
+          "RtfNameList"     :  ["ReqIF.Text"],
+          "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
+          "AttrNotes"       :  "ReqIF.Text",
+          "AliasList"       :  ["ReqIF.ForeignID"],
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/5/"
+
+      }
+```
 
 ## Thanks
 

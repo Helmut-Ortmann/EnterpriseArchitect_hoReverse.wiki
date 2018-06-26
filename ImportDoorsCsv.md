@@ -9,7 +9,7 @@ Import DOORS spreadsheets as EA structured requirements or what type or &Lt;ster
 
 *  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
-   *  Structured XML
+   *  [Structured XML](ImportStructuredXml)
    *  [DOORS *.csv import](ImportDoorsCsv)
 
 ## Features
