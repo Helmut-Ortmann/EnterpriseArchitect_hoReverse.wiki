@@ -20,8 +20,9 @@ Currently, hoReverse doesn't support ReqIF export.
 
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
 *  [Import specification](#import-specification) to easily re-run
+   * Make groups to import a bulk of requirements with one click
 *  Structured/nested [requirements](#example)
-*  Images and formatting in EA Linked Docucuments
+*  Images and formatting in EA 'Linked Docucuments'
 *  Attributes
    *  [Requirement](#example)
    *  [Module](#module-attributes)
@@ -37,6 +38,7 @@ Currently, hoReverse doesn't support ReqIF export.
    * The ReqIF attributes as EA Tagged Values
 *  Embedded ReqIF files are stored with the EA Requirement as EA Files.
    *   DOORS: *.ole files and if *.pdf/*.wmf converted to their type
+   *   [Search to find embedded files](#find-embedded-files)
   
 
 ## Procedure
