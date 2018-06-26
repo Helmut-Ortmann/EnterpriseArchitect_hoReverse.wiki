@@ -1,6 +1,6 @@
 # hoReverse Home
 
-New: [Import](ReqIf) Requirements from DOORS & co via [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/).
+New: [Import](ReqIf) Requirements from DOORS & co via [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/). See [Import](ImportExport) for all supported import formats.
 
 hoReverse is a workbench to ease reverse Engineering of C/C++ into EA (Enterprise Architect). It helps you make a model out of existing C/C++ code. The major focus is to make Activity Diagrams out of code and link it to the static architecture.
 

@@ -24,6 +24,21 @@ Import structured XML as EA structured requirements of what EA type or &Lt;stere
       *   Package: Deleted Requirements
       *   Identifier instead of name (configurable)
 
+## Example xml
+
+The xml structure is devised to support:
+
+*  Meta data
+*  Structered items (similare to ReqIF and DOORS)
+   *  Standard attributes needed for functionality
+      * e.g. identifier
+      * free attribute names
+   *  Additional attributes
+      * Free attribute names   
+
+With the Import Specification you define the attribute names to assign to EA Properties or Tagged Values. See the [Example Import Specification](#example)
+
+See: [XmlStructReference.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/hoServices/Doors/XmlStructReference.xml)
 
 ## Pictures
 
@@ -37,7 +52,7 @@ Import structured XML as EA structured requirements of what EA type or &Lt;stere
 
 ### Import Specification
 
-You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer". See also: [Example](#Example)
+You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer". See also: [Example](#example-import-specification)
 
 ```Settings.json
  // Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
@@ -73,7 +88,7 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
   [
 ```
 
-### Example
+### Example Import Specification
 
 ```
 "Importer":
