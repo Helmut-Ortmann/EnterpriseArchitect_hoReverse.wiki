@@ -32,7 +32,7 @@ hoReverse supports:
    *  Structured XML
    *  DOORS *.csv import
 
-### Specification
+### Import Specification
 
 You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer".
 
