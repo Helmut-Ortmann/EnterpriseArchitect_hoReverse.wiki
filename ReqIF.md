@@ -188,7 +188,7 @@ select o.ea_guid as CLASSGUID, o.object_type as CLASSTYPE, pkg.name As[Package],
          inner join t_objectfiles f on o.object_id = f.object_id)
 		 inner join t_package pkg on o.package_id = pkg.package_id
 where pkg.package_id in (#Branch#)
-order by 1,2
+order by 3,4
 
 ```
 
