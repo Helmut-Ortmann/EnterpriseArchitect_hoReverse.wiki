@@ -5,7 +5,7 @@ For standards like
 * SPICE
 * Functional Safety (e.g. ISO 26 62 2)
 
-you need to establish traceability with e.g. external Requirements and Test.
+you need to establish traceability with e.g. external Requirements and Tests.
 
 ## Import Formats
 
@@ -24,7 +24,7 @@ you need to establish traceability with e.g. external Requirements and Test.
 ## Features
 
 *  Structured list
-*  Import Specification
+*  [Import Specification](#import-specification)
    *  Import type
    *  EA Elementtype + &Lt;Stereotype>>
    *  Packages to import
@@ -35,16 +35,18 @@ you need to establish traceability with e.g. external Requirements and Test.
 
 ## Import Specification
 
-You can define your imports by means of Import Specifications. With Import Specifications you can define:
+You can define your imports by means of an Import Specifications. With Import Specifications you can define:
 
-*  What to export to which package
+*  What to export to which EA Package
 *  Group imports to import everything with one click
 *  Parameter for Import like:
-   *  Column which is the ID
-   *  Assign import columns/attributes to
+   *  Column which is the identifier of a requirement/test
+   *  Assign import columns/attributes to EA Model - Elements
       * Name
       * Alias
+      * Notes
       * Linked Documents (only ReqIF)
+*  State of new requirements/tests
 
 
 ### Specification
