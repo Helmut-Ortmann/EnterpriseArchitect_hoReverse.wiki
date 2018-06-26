@@ -4,6 +4,14 @@ Import DOORS spreadsheets as EA structured requirements or what type or &Lt;ster
 
 ![](images/DoorsCsvExample.png)
 
+## Import Formats
+
+
+*  [Import](ImportExport)
+   *  [ReqIF Import](ReqIf)
+   *  Structured XML
+   *  [DOORS *.csv import](ImportDoorsCsv)
+
 ## Features
 
 *  Structured list
@@ -24,13 +32,7 @@ Import DOORS spreadsheets as EA structured requirements or what type or &Lt;ster
 ![](images/DoorsCsvDoMenu.png)
 
 
-## Import Formats
 
-
-*  [Import](ImportExport)
-   *  [ReqIF Import](ReqIf)
-   *  Structured XML
-   *  [DOORS *.csv import](ImportDoorsCsv)
 
 
 ### Import Specification
