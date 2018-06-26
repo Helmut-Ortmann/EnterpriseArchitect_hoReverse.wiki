@@ -13,7 +13,7 @@ Currently, hoReverse doesn't support ReqIF export.
 
 *  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
-   *  Structured XML
+   *  [Structured XML](ImportStructuredXml)
    *  [DOORS *.csv import](ImportDoorsCsv)
 
 ## Features
