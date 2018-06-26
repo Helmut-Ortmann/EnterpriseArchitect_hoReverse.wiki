@@ -1,6 +1,6 @@
 # Import DOORS csv
 
-Import DOORS spreadsheets as EA structured requirements or what type or &Lt;stereotype>> you like.
+Import DOORS spreadsheets as EA structured requirements or what type or &Lt;stereotype&Gt; you like.
 
 ![](images/DoorsCsvExample.png)
 
