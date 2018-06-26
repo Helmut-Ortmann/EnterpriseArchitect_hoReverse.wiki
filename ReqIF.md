@@ -194,7 +194,7 @@ order by 3,4
 
 ## Thanks
 
-* [C# Library to import ReqIF](https://reqifsharp.org/)
+* [ReqIF#](https://reqifsharp.org/), C# Library to import ReqIF
 * [ReqIF.academy](https://reqif.academy/)
 * [OpenMCDF](http://openmcdf.sourceforge.net/)
 
