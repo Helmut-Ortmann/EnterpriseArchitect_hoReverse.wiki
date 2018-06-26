@@ -6,6 +6,8 @@ I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://r
 
 ![](images/ReqIfExample.png)
 
+Currently, hoReverse doesn't support ReqIF export.
+
 ## Features
 
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
@@ -160,6 +162,7 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 
 ## References
 
+- [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - [ReqIF.academy](https://reqif.academy/)
 - [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
