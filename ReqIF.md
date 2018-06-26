@@ -174,6 +174,22 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
       }
 ```
 
+## Search
+
+### Find embedded files
+
+Select the package with requirements and run the Search. It shows you all Requirements with stored embedded files.
+
+```
+select o.ea_guid as CLASSGUID, o.object_type as CLASSTYPE, pkg.name As[Package], o.name As [Requirement], f.FileName as [File Name] 
+         from (t_object o
+         inner join t_objectfiles f on o.object_id = f.object_id)
+		 inner join t_package pkg on o.package_id = pkg.package_id
+where pkg.package_id in (#Branch#)
+order by 1,2
+
+```
+
 ## Thanks
 
 * [C# Library to import ReqIF](https://reqifsharp.org/)
