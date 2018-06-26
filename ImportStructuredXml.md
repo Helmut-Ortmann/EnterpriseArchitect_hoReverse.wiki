@@ -36,7 +36,7 @@ The xml structure is devised to support:
    *  Additional attributes
       * Free attribute names   
 
-With the Import Specification you define the attribute names to assign to EA Properties or Tagged Values. See the [Example Import Specification](#example)
+With the Import Specification you define the attribute names to assign to EA Properties or Tagged Values. See the [Example Import Specification](#example-import-specification)
 
 See: [XmlStructReference.xml](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/hoServices/Doors/XmlStructReference.xml)
 
