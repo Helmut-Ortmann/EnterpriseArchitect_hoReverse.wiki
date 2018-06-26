@@ -15,6 +15,18 @@ hoReverse supports:
    *  [DOORS *.csv import](ImportDoorsCsv)
 
 
+## Example
+
+![](images/DoorsCsvExample.png)
+
+## Features
+
+*  Structured list
+*  Import Specification
+   *  Import type
+   *  EA Elementtype + &Lt;Stereotype>>
+
+
 
 
 ## References
