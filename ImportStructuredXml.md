@@ -1,6 +1,6 @@
 # Import structured XML
 
-Import structured XML as EA structured requirements or what type or &Lt;stereotype&Gt; you like.
+Import structured XML as EA structured requirements of what EA type or &Lt;stereotype&Gt; you like.
 
 ![](images/StructuredXmlExample.png)
 

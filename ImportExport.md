@@ -3,7 +3,7 @@
 For standards like 
 
 * SPICE
-* ISO 26 62 2
+* Functional Safety (e.g. ISO 26 62 2)
 
 you need to establish traceability with e.g. Requirement Engineering and Test.
 
@@ -12,7 +12,7 @@ you need to establish traceability with e.g. Requirement Engineering and Test.
 
 *  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
-   *  Structured XML
+   *  [Structured XML](ImportStructuredXml)
    *  [DOORS *.csv import](ImportDoorsCsv)
 
 
