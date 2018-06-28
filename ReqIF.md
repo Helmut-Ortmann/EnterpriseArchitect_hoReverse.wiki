@@ -6,7 +6,16 @@ I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://r
 
 ![](images/ReqIfExample.png)
 
-Currently, hoReverse doesn't support ReqIF export.
+The ReqIF concept also allows to exchange information with test.
+
+## Workflow
+
+Currently hoReverse only supports import of reqIF requirements. 
+
+In future hoReverse may also support ReqIF Workflow:
+
+*  The user may change Tagged Values of requirements wich are later written as attribute values
+*  Write ReqIF from EA with the updated and changed Tagged Values
 
 ## Import Formats
 
@@ -213,3 +222,4 @@ order by 3,4
 - GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
 - MCDF Microsoft Compound Document Format (used by DOORS embedded files)
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+- ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. 

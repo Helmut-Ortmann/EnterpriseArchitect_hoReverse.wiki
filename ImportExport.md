@@ -7,6 +7,16 @@ For standards like
 
 you need to establish traceability with e.g. external Requirements and Tests.
 
+[ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) defines:
+
+*  ReqIF exchange format
+*  Workflow how to do the exchange of requirements
+   *  From viewpoint EA
+      *  Import initial ReqIF requirements
+      *  Change EA Tagged Values (ReqIF attributes/columns)
+      *  Export updated ReqIF requirements
+      *  Import the ReqIF requirements in the other requirement or test tool
+
 ## Import Formats
 
 
