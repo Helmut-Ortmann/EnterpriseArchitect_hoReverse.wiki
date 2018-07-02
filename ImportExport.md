@@ -25,8 +25,8 @@ you need to establish traceability with e.g. external Requirements and Tests.
    *  [Structured XML](ImportStructuredXml)
    *  [DOORS *.csv import](ImportDoorsCsv)
 *  [Export](ReqIF_Roundtrip)
-   * Roundtrip/Workflow according to ReqIF
-     *  bi-directional traceability is possible
+   * [Roundtrip]((ReqIF_Roundtrip)/Workflow according to ReqIF
+     *  bi-directional traceability is possible (TaggedValue=EA.Guid)
 
 
 
