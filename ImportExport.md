@@ -5,12 +5,12 @@ For standards like
 * SPICE
 * Functional Safety (e.g. ISO 26 62 2)
 
-you need to establish traceability with e.g. external Requirements and Tests.
+you need to establish bi-diretional traceability with e.g. external Requirements and Tests.
 
 [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) defines:
 
 *  ReqIF exchange format
-*  Workflow how to do the exchange of requirements
+*  Workflow/[Roundtrip](ReqIF_Roundtrip) how to do the exchange of requirements
    *  From viewpoint EA
       *  Import initial ReqIF requirements
       *  Change EA Tagged Values (ReqIF attributes/columns)
