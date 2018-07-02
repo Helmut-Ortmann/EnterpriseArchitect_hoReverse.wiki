@@ -17,13 +17,16 @@ you need to establish traceability with e.g. external Requirements and Tests.
       *  Export updated ReqIF requirements
       *  Import the ReqIF requirements in the other requirement or test tool
 
-## Import Formats
+## Import/Export Formats
 
 
 *  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
    *  [Structured XML](ImportStructuredXml)
    *  [DOORS *.csv import](ImportDoorsCsv)
+*  [Export](ReqIF_Roundtrip)
+   * Roundtrip/Workflow according to ReqIF
+     *  bi-directional traceability is possible
 
 
 
@@ -47,7 +50,7 @@ you need to establish traceability with e.g. external Requirements and Tests.
 
 You can define your imports by means of an Import Specifications. With Import Specifications you can define:
 
-*  What to export to which EA Package
+*  What module to export to which EA Package
 *  Group imports to import everything with one click
 *  Parameter for Import like:
    *  Column which is the identifier of a requirement/test
@@ -56,7 +59,8 @@ You can define your imports by means of an Import Specifications. With Import Sp
       * Alias
       * Notes
       * Linked Documents (only ReqIF)
-*  State of new requirements/tests
+*  State of new requirements
+*  Attributes to write back
 
 
 ### Specification
@@ -112,4 +116,8 @@ You can define your imports by means of an Import Specifications. With Import Sp
 
 - GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
 - MCDF Microsoft Compound Document Format (used by DOORS embedded files)
+- ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+- ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
+- [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)Process Reference Model to assess process majurity. 
+- [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability)

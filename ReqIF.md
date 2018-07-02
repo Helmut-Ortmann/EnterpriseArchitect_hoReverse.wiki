@@ -6,13 +6,13 @@ I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://r
 
 ![](images/ReqIfExample.png)
 
-The ReqIF concept also allows to exchange information with test.
+The ReqIF concept also allows to exchange information with test and can establish be-directional traceability.
 
 ## Workflow
 
-Currently hoReverse only supports import of reqIF requirements. 
+Currently hoReverse only supports import of reqIF requirements. The next release allows roundtrip. If you configure the reference to EA as GUID you reach bi-directional tracability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE).
 
-In future hoReverse may also support ReqIF Workflow:
+In future hoReverse also support ReqIF Workflow:
 
 *  The user may change Tagged Values of requirements wich are later written as attribute values
 *  Write ReqIF from EA with the updated and changed Tagged Values
@@ -221,5 +221,8 @@ order by 3,4
 
 - GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
 - MCDF Microsoft Compound Document Format (used by DOORS embedded files)
+- ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
-- ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. 
+- ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
+- [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)Process Reference Model to assess process majurity. 
+- [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability)  
