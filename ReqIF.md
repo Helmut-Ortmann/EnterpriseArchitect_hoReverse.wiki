@@ -121,7 +121,25 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 
 ![](images/ReqIfFindPackage.png)
 
+## Visualize Tagged Values
+
+hoReverse visualizes most ReqIF columns as EA Tagged Values. With Tagged Value types you can define how to enter and visualize e.g. the Enumeration "State".
+
+To do this define a Tagged Value type with the name of the Column/TaggedValue. You can do this by a profile/MDG or by EA GUI ([Configure UML Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html)).
+
+### Enumeration
+
+![](images/EaTvEnumeration.png)
+
+
+
 ## Import Specification
+
+The import specification specifies:
+-  Import
+-  Roundtrip
+-  Grouping of imports/roundtrips
+-  Mapping of columns betweem EA and the Requirement Tool.
 
 You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer".
 
