@@ -131,6 +131,12 @@ hoReverse visualises most ReqIF columns as EA Tagged Values. With Tagged Value t
 
 To do this define a Tagged Value type with the name of the Column/TaggedValue. You can do this by a profile/MDG or by EA GUI ([Configure UML Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html)).
 
+hoReverse converts the ReqIF Attribute type into:
+
+### String
+
+Standard for all not explicietly supported types. hoReverse tries to covert XHTML into  a meaningful string.
+
 ### Enumeration
 
 ![](images/EaTvEnumeration.png)
@@ -141,7 +147,7 @@ To do this define a Tagged Value type with the name of the Column/TaggedValue. Y
 
 The import specification specifies:
 -  Import
--  Roundtrip
+-  [Roundtrip](ReqIF_Roundtrip)
 -  Grouping of imports/roundtrips
 -  Mapping of columns betweem EA and the Requirement Tool.
 
