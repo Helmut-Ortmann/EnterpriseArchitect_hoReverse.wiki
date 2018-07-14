@@ -15,7 +15,7 @@ hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of ReqIF requirem
 
 The typical process:
 *  Requirement Tool: Initial export
-*  EA: Initial import from your  (ReqIF compatible)
+*  EA: Initial import 
 *  EA: Update the EA Tagged Values which are intended for roundtrip
 *  EA: Export to your Requirement Tool (ReqIF compatible)
 *  Requirement Tool: Roundtrip import
@@ -33,7 +33,9 @@ The typical process:
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
 *  [RoundTrip/Workflow](ReqIF_Roundtrip)
 *  [Import specification](#import-specification) to easily re-run
-   * Make groups to import a bulk of requirements with one click
+   * Specify import
+   * Specify export / roundtrip
+   * Make groups to import/export a bulk of requirements with one click
 *  Structured/nested [requirements](#example)
 *  Images and formatting in EA 'Linked Docucuments'
 *  Attributes
