@@ -141,7 +141,13 @@ Standard for all not explicitly supported types. hoReverse tries to covert XHTML
 
 ### Enumeration
 
+#### Definition
+
 ![](images/EaTvEnumeration.png)
+
+#### Input & Visualization 
+
+![](images/ReqIFEnumRoundtrip.png)
 
 
 
