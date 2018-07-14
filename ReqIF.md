@@ -1,6 +1,6 @@
 # ReqIF (Requirement Interchange Format)
 
-hoReverse allows you to [Roundtrip](Roundtrip) according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
+hoReverse allows you to [Roundtrip](ReqIF_Roundtrip) according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 
 I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://reqif.academy/)
 
@@ -123,7 +123,7 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 
 ## Visualize Tagged Values
 
-hoReverse visualizes most ReqIF columns as EA Tagged Values. With Tagged Value types you can define how to enter and visualize e.g. the Enumeration "State".
+hoReverse visualises most ReqIF columns as EA Tagged Values. With Tagged Value types you can define how to enter and visualise e.g. the Enumeration "State".
 
 To do this define a Tagged Value type with the name of the Column/TaggedValue. You can do this by a profile/MDG or by EA GUI ([Configure UML Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html)).
 
