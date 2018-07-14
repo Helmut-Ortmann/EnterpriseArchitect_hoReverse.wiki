@@ -7,11 +7,11 @@ I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://r
 ![](images/RoundTripOverview.png)
 ![](images/ReqIfExample.png)
 
-The ReqIF concept also allows to exchange information [Roundtrip](Roundtrip) with test and can establish be-directional traceability.
+The ReqIF concept also allows to exchange information [Roundtrip](ReqIF_Roundtrip) with test and can establish be-directional traceability.
 
 ## Workflow
 
-hoReverse supports ReqIF [RoundTrip/Workflow](Roundtrip) of reqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)by sending the EA-GUID of the EA model element to your requirement tool. 
+hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of reqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)by sending the EA-GUID of the EA model element to your requirement tool. 
 
 In future hoReverse also support ReqIF Workflow:
 
@@ -20,7 +20,7 @@ In future hoReverse also support ReqIF Workflow:
 
 ## Formats
 
-*  [RoundTrip/Workflow](Roundtrip)
+*  [RoundTrip/Workflow](ReqIF_Roundtrip)
 *  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
    *  [Structured XML](ImportStructuredXml)
@@ -29,7 +29,7 @@ In future hoReverse also support ReqIF Workflow:
 ## Features
 
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
-*  [RoundTrip/Workflow](Roundtrip)
+*  [RoundTrip/Workflow](ReqIF_Roundtrip)
 *  [Import specification](#import-specification) to easily re-run
    * Make groups to import a bulk of requirements with one click
 *  Structured/nested [requirements](#example)
