@@ -11,12 +11,14 @@ The ReqIF concept also allows to exchange information [Roundtrip](ReqIF_Roundtri
 
 ## Workflow
 
-hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of reqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)by sending the EA-GUID of the EA model element to your requirement tool. 
+hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of ReqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) by sending the EA-GUID of the EA model element to your requirement tool. 
 
-In future hoReverse also support ReqIF Workflow:
-
-*  The user may change Tagged Values of requirements wich are later written as attribute values
-*  Write ReqIF from EA with the updated and changed Tagged Values
+The typical process:
+*  Requirement Tool: Initial export
+*  EA: Initial import from your  (ReqIF compatible)
+*  EA: Update the EA Tagged Values which are intended for roundtrip
+*  EA: Export to your Requirement Tool (ReqIF compatible)
+*  Requirement Tool: Roundtrip import
 
 ## Formats
 
