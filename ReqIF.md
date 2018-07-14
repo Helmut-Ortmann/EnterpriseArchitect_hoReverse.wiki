@@ -1,25 +1,26 @@
 # ReqIF (Requirement Interchange Format)
 
-hoReverse allows you to import [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
+hoReverse allows you to [Roundtrip](Roundtrip) according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 
 I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://reqif.academy/)
 
+![](images/RoundTripOverview.png)
 ![](images/ReqIfExample.png)
 
-The ReqIF concept also allows to exchange information with test and can establish be-directional traceability.
+The ReqIF concept also allows to exchange information [Roundtrip](Roundtrip) with test and can establish be-directional traceability.
 
 ## Workflow
 
-Currently hoReverse only supports import of reqIF requirements. The next release allows roundtrip. If you configure the reference to EA as GUID you reach bi-directional tracability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE).
+hoReverse supports ReqIF [RoundTrip/Workflow](Roundtrip) of reqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)by sending the EA-GUID of the EA model element to your requirement tool. 
 
 In future hoReverse also support ReqIF Workflow:
 
 *  The user may change Tagged Values of requirements wich are later written as attribute values
 *  Write ReqIF from EA with the updated and changed Tagged Values
 
-## Import Formats
+## Formats
 
-
+*  [RoundTrip/Workflow](Roundtrip)
 *  [Import](ImportExport)
    *  [ReqIF Import](ReqIf)
    *  [Structured XML](ImportStructuredXml)
@@ -28,6 +29,7 @@ In future hoReverse also support ReqIF Workflow:
 ## Features
 
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
+*  [RoundTrip/Workflow](Roundtrip)
 *  [Import specification](#import-specification) to easily re-run
    * Make groups to import a bulk of requirements with one click
 *  Structured/nested [requirements](#example)
