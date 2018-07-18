@@ -149,6 +149,8 @@ Standard for all not explicitly supported types. hoReverse tries to covert XHTML
 
 ![](images/ReqIFEnumRoundtrip.png)
 
+![](images/ReqIFEnumMultiValueRoundtrip.png)
+
 
 
 
@@ -176,6 +178,7 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 // - ListNo:          hoReverse imports all specifications with the same ListNo with one click in the EA Menu 
 // - InputFile:       The Path of the file to import, you have to use the extensions (*.csv, *.reqif,, *.reqifz, *.xml) depending on the particular 'ImportType'
 // - PackageGuidList: The list of Guids for the packages to import into. The compressed *.reqifz format allows/demands one GUID for each imported 'Module'. The other file types only support one GUID/package.
+// - PrefixTaggedValueTypeList The list of prefixes for EA Tagged Values. Each Modul according to PackageGuidList may get a prefix.
 // - ObjectType:      The valid EA ObjectType to create for each imported row (e.g. 'Requirement').
 // - Stereotype:      The EA Stereotype to use for each imported row (e.g. 'Functional Requirement')
 // - ImportType:      'DoorsCsv'   = Doors *.csv import format for requirements (tested with Doors 9.6)
@@ -210,6 +213,7 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
           "ListNo"          :  "5", 
           "InputFile"       :  "c:/Temp/SHR_FCA/_SHR_FCA.reqif" ,
           "PackageGuidList"     :  ["{39FFE3C1-1BA1-438b-AB5D-C11A53CA15E1}"] ,
+          "PrefixTaggedValueTypeList": ["Mod1_"],
           "ObjectType"      :  "Requirement", 
           "Stereotype"      :  "FunctionalRequirement",
           "ImportType"      :  "DoorsReqIF",
