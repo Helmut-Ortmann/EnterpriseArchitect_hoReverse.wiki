@@ -39,9 +39,9 @@ The typical process:
 *  Structured/nested [requirements](#example)
 *  Images and formatting in EA 'Linked Docucuments'
 *  Attributes
-   *  [Requirement](#example)
-   *  [Module](#module-attributes)
-   *  hoReverse extensions
+   *  per [Requirement](#example)
+   *  per [Module](#module-attributes)
+   *  additional hoReverse extensions
 *  Specify what you [see in EA](#example)
    * Name (which ReqIF attributes it's constructed of)
    * Alias (which ReqIF attributes it's constructed of)
@@ -125,13 +125,16 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 
 ![](images/ReqIfFindPackage.png)
 
-## Visualize Tagged Values
+## Columns as Tagged Values
 
-hoReverse visualises most ReqIF columns as EA Tagged Values. With Tagged Value types you can define how to enter and visualise e.g. the Enumeration "State".
+hoReverse visualizes most ReqIF columns as EA Tagged Values of type string. For Enumerations:
 
-To do this define a Tagged Value type with the name of the Column/TaggedValue. You can do this by a profile/MDG or by EA GUI ([Configure UML Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html)).
+- single value or 
+- multi value 
 
-To use EA [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html) just add an EA Tagged Value type. You can do it before or after importing. The ReqIF column name is the Tagged Value Type name. 
+hoReverse uses EA Tagged Value Types for easy visualization and editing. It's possible to define module specifiy prefixes for Tagged Values.
+
+hoReverse generates the required [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html). 
 
 hoReverse converts the ReqIF Attribute type into EA [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html):
 
