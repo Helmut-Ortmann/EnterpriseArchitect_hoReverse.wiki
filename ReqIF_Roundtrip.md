@@ -12,6 +12,8 @@ In hoReverse you can define attribute names you want to write back to the owner 
 
 ### Workflow Specification
 
+![](images/ReqIfRoundtripAttributes.png)
+
 The workflow specification is just a line inside the [Import Specification](#import-specification)
 
 -  "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
@@ -21,6 +23,7 @@ A complete set would contain:
 -  EA.GUID for full bi-directional traceability
 -  Comment as string or XHTML to comment on the current requiremnt
 -  State as enumeration like 'Init', 'Accepted', 'Rejected'
+-  etc.
 
 ## Export Formats
 
@@ -42,9 +45,9 @@ hoReverse exports the whole ReqIF file and updates the specified attribute value
 *  Structured/nested [requirements](#example)
 *  Images and formatting in EA 'Linked Docucuments'
 *  Attributes
-   *  [Requirement](#example)
-   *  [Module](#module-attributes)
-   *  hoReverse extensions
+   *  For ReqIF [Requirement](#example) in EA Element and TaggedValues
+   *  For ReqIF [Module](#module-attributes) in EA Packages
+   *  For ReqIF Roundtrip in TaggedValues
 *  Specify what you [see in EA](#example)
    * Name (which ReqIF attributes it's constructed of)
    * Alias (which ReqIF attributes it's constructed of)
@@ -115,7 +118,7 @@ The import specification specifies:
 You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer".
 
 ```Settings.json
-// Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
+  // Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
   // - Specify import rules to import a type of file into one or more EA Packages
   // - Specify roundtrip for ReqIF
   // - see class: 'FileImportSettingsItem'
