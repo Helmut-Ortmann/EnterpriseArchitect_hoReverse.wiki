@@ -1,6 +1,6 @@
 # ReqIF Roundtrip
 
-hoReverse supports ReqIF Workflow/Roundtrip. The hoReverse ReqIF [Import Specification](#import-specification) contains the Attributes to write back to sender. In EA these ReqIF Attributes are Tagged Values with possible Enumeration type to easily comment on Requirements.
+hoReverse supports [ReqIF](ReqIF) Workflow/Roundtrip. The hoReverse ReqIF [Import Specification](#import-specification) contains the Attributes to write back to sender. In EA these ReqIF Attributes are Tagged Values with possible Enumeration type to easily comment on Requirements.
 
 ![](images/RoundTripOverview.png)
 ![](images/ReqIfExample.png)
