@@ -140,7 +140,7 @@ hoReverse converts the ReqIF Attribute type into EA [TaggedValue Types](http://w
 
 ### String
 
-Standard for all not explicitly supported types. hoReverse tries to covert XHTML into a meaningful string.
+Standard for all not explicitly supported types. hoReverse tries to convert XHTML into a meaningful string.
 
 ### Enumeration
 
@@ -155,7 +155,11 @@ Standard for all not explicitly supported types. hoReverse tries to covert XHTML
 ![](images/ReqIFEnumMultiValueRoundtrip.png)
 
 
+### Tagged Value Types
 
+hoReverse uses Tagged Value Types to ease visualization and editing of special types like Enumeration.
+
+![](images/ReqIfTaggesValueTypes.png)
 
 ## Import Specification
 
