@@ -12,6 +12,11 @@ In hoReverse you can define attribute names you want to write back to the owner 
 
 ### Workflow Specification
 
+Specify the attributes for Roundtrip:
+
+-  "PrefixTaggedValueTypeList": ["ArchA_", "ArchB_"],  // Prefix for each ReqIF module (optional)
+-  "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
+
 ![](images/ReqIfRoundtripAttributes.png)
 
 ![](images/ReqIfRoundtripAttributesAfterRoundtrip.png)
@@ -21,6 +26,7 @@ In hoReverse you can define attribute names you want to write back to the owner 
 The workflow specification is just a line inside the [Import Specification](#import-specification)
 
 -  "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
+
 
 A complete set would contain:
 
