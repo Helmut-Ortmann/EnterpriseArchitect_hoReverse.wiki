@@ -14,6 +14,10 @@ In hoReverse you can define attribute names you want to write back to the owner 
 
 ![](images/ReqIfRoundtripAttributes.png)
 
+![](images/ReqIfRoundtripAttributesAfterRoundtrip.png)
+
+![](images/ReqIFMultiValueEnum.png)
+
 The workflow specification is just a line inside the [Import Specification](#import-specification)
 
 -  "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
