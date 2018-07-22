@@ -127,12 +127,12 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 
 ## Columns as Tagged Values
 
-hoReverse visualizes most ReqIF columns as EA Tagged Values of type string. For Enumerations:
+hoReverse visualizes most ReqIF columns as EA [Tagged Values](#tagged-value-types) of type string. For Enumerations:
 
 - single value or 
 - multi value 
 
-hoReverse uses EA Tagged Value Types for easy visualization and editing. It's possible to define module specifiy prefixes for Tagged Values.
+hoReverse uses EA [Tagged Value Types](#tagged-value-types) for easy visualization and editing. It's possible to define module specifiy prefixes for Tagged Values.
 
 hoReverse generates the required [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html). 
 

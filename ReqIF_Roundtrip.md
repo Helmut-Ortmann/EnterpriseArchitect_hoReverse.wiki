@@ -5,6 +5,8 @@ hoReverse supports [ReqIF](ReqIF) Workflow/Roundtrip. The hoReverse ReqIF [Impor
 ![](images/RoundTripOverview.png)
 ![](images/ReqIfExample.png)
 
+See also the generated [Tagged Value Types](reqif#tagged-value-types)
+
 
 ## Workflow
 
