@@ -10,6 +10,17 @@ hoReverse supports ReqIF Workflow/Roundtrip. The hoReverse ReqIF [Import Specifi
 
 In hoReverse you can define attribute names you want to write back to the owner of the requirements. If you configure a reference to EA as GUID (=EA.Guid) you reach bi-directional tracability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE).
 
+### Workflow Specification
+
+The workflow specification is just a line inside the [Import Specification](#import-specification)
+
+-  "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
+
+A complete set would contain:
+
+-  EA.GUID for full bi-directional traceability
+-  Comment as string or XHTML to comment on the current requiremnt
+-  State as enumeration like 'Init', 'Accepted', 'Rejected'
 
 ## Export Formats
 
@@ -18,7 +29,8 @@ hoReverse exports the whole ReqIF file and updates the specified attribute value
 *  Export
    *  ReqIF
    *  Specified EA Tagged values to update and write back
-   *  Format: XHTML or string
+      *  e.g: "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
+   *  Format: XHTML, string, Enumeration with single or multi value selection
 
 ## Features
 
