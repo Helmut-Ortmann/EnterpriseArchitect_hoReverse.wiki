@@ -136,7 +136,7 @@ hoReverse uses EA Tagged Value Types for easy visualization and editing. It's po
 
 hoReverse generates the required [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html). 
 
-hoReverse converts the ReqIF Attribute type into EA [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html):
+hoReverse converts the ReqIF Attribute type into EA [Tagged Value Types](#tagged-value-types) / [SPARX EA TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html):
 
 ### String
 
