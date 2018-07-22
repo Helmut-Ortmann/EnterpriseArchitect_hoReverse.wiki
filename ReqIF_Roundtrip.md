@@ -104,63 +104,68 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 
 ```Settings.json
 // Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
-// - Specify import rules to import a type of file into one or more EA Packages.
-// - see class: 'FileImportSettingsItem'
-//
-// Rules: 
-// - A File path may be written with either '\', or '/'
-//
-// Settings:
-// - Name:            The name in the EA menu to use this particular specification  
-// - Description:     Further description visualied as tooltip in the menu description
-// - ListNo:          hoReverse imports all specifications with the same ListNo with one click in the EA Menu 
-// - InputFile:       The Path of the file to import, you have to use the extensions (*.csv, *.reqif,, *.reqifz, *.xml) depending on the particular 'ImportType'
-// - PackageGuidList: The list of Guids for the packages to import into. The compressed *.reqifz format allows/demands one GUID for each imported 'Module'. The other file types only support one GUID/package.
-// - ObjectType:      The valid EA ObjectType to create for each imported row (e.g. 'Requirement').
-// - Stereotype:      The EA Stereotype to use for each imported row (e.g. 'Functional Requirement')
-// - ImportType:      'DoorsCsv'   = Doors *.csv import format for requirements (tested with Doors 9.6)
-//                    'DoorsReqIf' = DOORS reqif format (*.reqif, *.reqifz)
-//                    'ReqIf'      = ReqIf format (*.reqif, *.reqifz)
-//                    'XmlStruct'  = Structured xml for requirements, tests or so
-// - StatusNew:       The EA status property to set for new EA element
-// - StatusChanged:   The EA status property to set for changed EA elements (only supported for ImportType 'DoorsCsv')
-// - RtfNameList      ["Object Text",],
-// - AttrNameList     ["RequirementID", "Object Heading", "Object Text"],
-// - AttrNotes        The attribute name to import into the EA property 'Note', e.g. "Object Text"
-// - RtfNameList      List of attribute names to import into the EA property 'Linked Document', e.g.  ["Object Text",]
-// - AliasList        List of attribute names to import into the EA property 'Alias', e.g. ["RequirementID"] or ["ReqIF.ForeignID"]
-// - AttrNameList     List of attribute names to import into the EA property 'Name', e.g.  ["RequirementID", "Object Heading", "Object Text"]
-// - WriteAttrNameList List of attribue names to export back to the ReqIF file (Implementation of ReqIF Workflow). Only Tagged values of string or xhtml are allowed.
-//                    You can use variables to autfill fields. ["MyReferenceToEA=EA.GUID"]
-//                    hoReverse supports the following autofill fields:
-//                    - EA.GUID
-//                    - EA.Created
-//                    - EA.Modified
-//                    - EA.Version
-//                    - EA.Status
-//                    - EA.Author
-//                    - EA.Phase
-// - EmbeddedFileStorageDictionary
-//                    Dictionary of embedded files to store. If blank or empty then don't store embedded files. 
-//                    Embedded files are stored in the EA Element as EA Files. 
-//                    DOORS: Doors stores embedded files as *.ole. Currently *.pdf and *.wmf are decoded.
-// - IdList"          Only "XmlStruct":
-//                    List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"]  
+  // - Specify import rules to import a type of file into one or more EA Packages
+  // - Specify roundtrip for ReqIF
+  // - see class: 'FileImportSettingsItem'
+  //
+  // Rules: 
+  // - A File path may be written with either '\', or '/'
+  //
+  // Settings:
+  // - Name:            The name in the EA menu to use this particular specification  
+  // - Description:     Further description visualied as tooltip in the menu description
+  // - ListNo:          hoReverse imports all specifications with the same ListNo with one click in the EA Menu 
+  // - InputFile:       The Path of the file to import, you have to use the extensions (*.csv, *.reqif,, *.reqifz, *.xml) depending on the particular 'ImportType'
+  // - PackageGuidList: The list of Guids for the packages to import into. The compressed *.reqifz format allows/demands one GUID for each imported 'Module'. The other file types only support one GUID/package.
+  //                    ["{F199A750-C7BF-4625-A95D-F4C1AF8E4900}","{157D337C-13BB-4fc0-AA10-79F0A7587C99}" ],
+  // - PrefixTaggedValueTypeList
+  //                    List of prefixes to use for each ReqIF module like ["ArchA_", "ArchB_"]
+  // - ObjectType:      The valid EA ObjectType to create for each imported row (e.g. 'Requirement').
+  // - Stereotype:      The EA Stereotype to use for each imported row (e.g. 'Functional Requirement')
+  // - ImportType:      'DoorsCsv'   = Doors *.csv import format for requirements (tested with Doors 9.6)
+  //                    'DoorsReqIf' = DOORS reqif format (*.reqif, *.reqifz)
+  //                    'ReqIf'      = ReqIf format (*.reqif, *.reqifz)
+  //                    'XmlStruct'  = Structured xml for requirements, tests or so
+  // - StatusNew:       The EA status property to set for new EA element
+  // - StatusChanged:   The EA status property to set for changed EA elements (only supported for ImportType 'DoorsCsv')
+  // - RtfNameList      List of ReqIF attribute names to put in EA Linked Document (support of graphics)
+  //                    ["Object Text",],
+  // - AttrNameList     List of ReqIF attribute names to put in EA Name
+  //                    ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
+  // - AttrNotes        The attribute name to import into the EA property 'Note', e.g. "Object Text"
+  // - AliasList        List of attribute names to import into the EA property 'Alias', e.g. ["RequirementID"] or ["ReqIF.ForeignID"]
+  // - WriteAttrNameList List of attribue names to export back to the ReqIF file (Implementation of ReqIF Workflow). Only Tagged values of string or xhtml are allowed.
+  //                    You can use variables to autfill fields. ["MyReferenceToEA=EA.GUID"]
+  //                    hoReverse supports the following autofill fields:
+  //                    - EA.GUID
+  //                    - EA.Created
+  //                    - EA.Modified
+  //                    - EA.Version
+  //                    - EA.Status
+  //                    - EA.Author
+  //                    - EA.Phase
+  // - EmbeddedFileStorageDictionary
+  //                    Dictionary/Folder of ReqIF embedded files to store. If blank or empty then don't store 
+  // - IdList"          Only "XmlStruct":
+  //                    List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"]  
   "Importer":
   [
 ```
 
 ## Example
 
+Tested with ReqIF Studio and DOORS.
+
 
 ```
 {
-          "Name"            :  "8. Import '180607_1_ExportGroup-Test.reqifz' Requirements from Doors as *.reqIFZ",
-          "Description"     :  "Use EA Multiplicity as reqIF identifier",
-          "ListNo"          :  "8", 
-          "InputFile"       :  "c:/hoData/Knowledge/ReqIF/ReqIfDoorsExports/180607_1_ExportGroup-Test.reqifz" ,
-          "ExportFile"      :  "c:/hoData/Knowledge/ReqIF/ReqIfDoorsExports/180607_1_ExportGroup-TestExport.reqifz" ,
-          "PackageGuidList" :  ["{2974ED6A-5F7B-498f-8167-921C75CE674B}", "{B5040876-C7B5-46be-A719-76E36B2BFC83}"],
+          "Name"            :  "13. Roundtrip 'RoundTrip_Arch.reqifz'",
+          "Description"     :  "Roundtrip with DOORS",
+          "ListNo"          :  "13", 
+          "InputFile"       :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/RoundTrip_Arch.reqifz" ,
+          "ExportFile"      :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/RoundTrip_ArchExport.reqifz" ,
+          "PackageGuidList" :  ["{F199A750-C7BF-4625-A95D-F4C1AF8E4900}","{157D337C-13BB-4fc0-AA10-79F0A7587C99}" ],
+          "PrefixTaggedValueTypeList": ["ArchA_", "ArchB_"],
           "ObjectType"      :  "Requirement", 
           "Stereotype"      :  "",
           "ImportType"      :  "DoorsReqIF", 
@@ -170,8 +175,8 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
           "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
           "AttrNotes"       :  "ReqIF.Text",
           "AliasList"       :  ["ReqIF.ForeignID"],
-          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/6/",
-          "WriteAttrNameList": ["ReqIF.ChapterName", "ReqIF.ForeignModifiedBy=EA.GUID","ReqIF.ChapterName", "ReqIF.ForeignCreatedBy"]
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/12/",
+          "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
 
       }
 ```
