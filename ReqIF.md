@@ -117,6 +117,15 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 ### Menu Do
 ![](images/ReqIfMenu.png)
 
+### Show/Search nested elements
+
+hoReverse and also hoTools contains an Add-In Search and a Service to show nested elements like Requirements. 
+
+![](images/ShowNestedElements.png)
+
+For details see the description in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki): [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements). hoReverse supports the same.
+
+
 ### Menu File, Settings
 
 ![](images/ReqIfSettings.png)
@@ -278,6 +287,7 @@ order by 3,4
 - [Eclipse ProR](http://www.eclipse.org/rmf/)
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+- [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
 - [ReqIF.academy](https://reqif.academy/)
 - [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
