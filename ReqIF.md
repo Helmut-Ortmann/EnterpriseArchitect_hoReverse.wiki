@@ -130,6 +130,13 @@ You may use an EA Relationship Matrix to visualize dependencies:
 
 ![](images/ReqIfMatrix.png)
 
+Because EA handles sorting by itself I see no good way to reflect the nested order in the matrix. Also using Searches doesn't change it. 
+
+A workaround is to use Model Views and the (modified) [EA Add-In Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements) 'hoReverse.AddInSearchObjectsNested'.
+
+
+
+
 ### Menu Do
 ![](images/ReqIfMenu.png)
 
