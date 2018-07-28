@@ -52,7 +52,7 @@ The typical process:
    * Deleted folder to see deleted requirements
    * The EA object to create (EA Object Type like 'Requirment' and the &Lt;Stereotype&Gt;)
    * The ReqIF attributes as EA Tagged Values
-   * Traceability stereotype for imported traceability
+   * [Traceability](#module-traceability) stereotype for imported traceability
 *  Embedded ReqIF files are stored with the EA Requirement as EA Files.
    *   DOORS: *.ole files and if *.pdf/*.wmf converted to their type
    *   [Search to find embedded files](#find-embedded-files)
