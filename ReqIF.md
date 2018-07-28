@@ -42,6 +42,7 @@ The typical process:
    *  per [Requirement](#example)
    *  per [Module](#module-attributes)
    *  additional hoReverse extensions
+*  Traceability imported between ReqIF modules
 *  Specify what you [see in EA](#example)
    * Name (which ReqIF attributes it's constructed of)
    * Alias (which ReqIF attributes it's constructed of)
@@ -51,9 +52,11 @@ The typical process:
    * Deleted folder to see deleted requirements
    * The EA object to create (EA Object Type like 'Requirment' and the &Lt;Stereotype&Gt;)
    * The ReqIF attributes as EA Tagged Values
+   * Traceability stereotype for imported traceability
 *  Embedded ReqIF files are stored with the EA Requirement as EA Files.
    *   DOORS: *.ole files and if *.pdf/*.wmf converted to their type
    *   [Search to find embedded files](#find-embedded-files)
+*  Add-In Search to [show/search nested elements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
   
 
 ## Procedure
@@ -99,6 +102,13 @@ hoReverse uses the following EA items to store atrributes:
 
 hoReverse stores the module attributes as Tagged Values. [See](#module-attributes)
 
+### Traceability
+
+hoReverse reads the ReqIF imported traceabilities and:
+
+-  Makes/maintain dependencies between the requirements  
+   -  Uses the configured <<Stereotype>> for the Dependency Connector
+
 
 ## Pictures
 
@@ -113,6 +123,12 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 ### Module attributes
 
 ![](images/ReqIfModuleAttributes.png)
+
+### Module traceability
+
+You may use an EA Relationship Matrix to visualize dependencies:
+
+![](images/ReqIfMatrix.png)
 
 ### Menu Do
 ![](images/ReqIfMenu.png)
