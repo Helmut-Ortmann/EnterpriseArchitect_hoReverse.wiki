@@ -135,20 +135,22 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 
 ## Example
 
-Tested with ReqIF Studio and DOORS.
+Tested with ReqIF Studio.
 
 
 ```
 {
-          "Name"            :  "13. Roundtrip 'RoundTrip_Arch.reqifz'",
-          "Description"     :  "Roundtrip with DOORS",
-          "ListNo"          :  "13", 
-          "InputFile"       :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/RoundTrip_Arch.reqifz" ,
-          "ExportFile"      :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/RoundTrip_ArchExport.reqifz" ,
-          "PackageGuidList" :  ["{F199A750-C7BF-4625-A95D-F4C1AF8E4900}","{157D337C-13BB-4fc0-AA10-79F0A7587C99}" ],
-          "PrefixTaggedValueTypeList": ["ArchA_", "ArchB_"],
+          "Name"            :  "15. Export from EA 'Test_Export.reqifz'",
+          "Description"     :  "Export from EA to ReqIF",
+          "ListNo"          :  "15", 
+          "InputFile"       :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/Test.reqifz" ,
+          "ExportFile"      :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/Test_Export.reqifz" ,
+          "RoundtripFile"   :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/Test_Roundtrip.reqifz" ,
+          "PackageGuidList" :  ["{2482DFA8-8498-4002-B738-EA307925D826}","{16C5B7E5-B8D0-4671-B0D2-CC3F26E854AF}","{FF51AD07-D203-495a-884B-ADAF878758FA}" ],
+          "PrefixTaggedValueTypeList": ["A_", "B_","C_"],
           "ObjectType"      :  "Requirement", 
           "Stereotype"      :  "",
+          "StereotypeDependency": "satisfy",
           "ImportType"      :  "DoorsReqIF", 
           "StatusNew"       :  "Proposed",
           "StatusChanged"   :  "None",
@@ -157,9 +159,8 @@ Tested with ReqIF Studio and DOORS.
           "AttrNotes"       :  "ReqIF.Text",
           "AliasList"       :  ["ReqIF.ForeignID"],
           "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/12/",
-          "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
-
-      }
+          "WriteAttrNameList": [ "_BlockId=EA.GUID", "_Comment","_Status","_SortingCrit"]
+      }  
 ```
 
 ## Search
