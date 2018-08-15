@@ -1,5 +1,11 @@
 # Import and Export
 
+The hoReverse ReqIF feature supports:
+
+-  [Import of ReqIF](ReqIF_Import)
+-  [Roundtrip/ Workflow](ReqIF_Roundtrip) of ReqIF
+-  [Export](ReqIF_Export) of ReqIF
+
 For standards like 
 
 * SPICE
@@ -24,7 +30,7 @@ you need to establish bi-diretional traceability with e.g. external Requirements
    *  [ReqIF Import](ReqIf)
    *  [Structured XML](ImportStructuredXml)
    *  [DOORS *.csv import](ImportDoorsCsv)
-*  [Export](ReqIF_Roundtrip)
+*  [Roundtrip](ReqIF_Roundtrip)
    * [Roundtrip]((ReqIF_Roundtrip)/Workflow according to ReqIF
      *  bi-directional traceability is possible (TaggedValue=EA.Guid)
 

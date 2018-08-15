@@ -241,6 +241,8 @@ order by 3,4
 - [ReqIF.academy](https://reqif.academy/)
 - [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
+- [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+- [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
 
 ## Glossary
 
@@ -250,4 +252,5 @@ order by 3,4
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
 - [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)Process Reference Model to assess process majurity. 
+- [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with other tools.
 - [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability)  

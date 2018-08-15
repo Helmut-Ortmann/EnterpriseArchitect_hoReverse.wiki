@@ -9,6 +9,24 @@ I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://r
 
 The ReqIF concept also allows to exchange information [Roundtrip](ReqIF_Roundtrip) with test and can establish be-directional traceability.
 
+## EA Structure
+
+These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
+
+-  EA Package
+   An EA package is a ReqIF Specification. In Doors you would name it a Formal Module
+-  EA Elements are the requirements. Usually, you would use nested Elements to denote the ReqIF hierarchical structure
+   -  EA standard Properties
+     -  Name: ReqIF.Name, the name or short text of the requirements
+     -  Notes: ReqIF.Text, the ReqIF Text in EA specification/note format
+     -  Linked Document: ReqIF.Text, the reqIF Text as *.docx with images and embedded files)
+     -  Alias: Possible mapping to ReqIF attribute via [Import Specification](#import-specification)
+     -  Multiplicity: The ReqIF identifier
+   -  Tagged Values for ReqIF Attributes
+     -  EA Tagged Value Types are used for Enumerations (single-value: Enumeration, multi-value: CheckList)
+     -  If no Tagged Value type exists the content is XHTML formatted
+-  Trash Package: A package to move deleted Requirements into to handle existing dependencies and to remove them later
+
 ## Workflow
 
 hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of ReqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) by sending the EA-GUID of the EA model element to your requirement tool. 
@@ -314,6 +332,8 @@ order by 3,4
 - [ReqIF.academy](https://reqif.academy/)
 - [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
+- [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+- [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
 
 ## Glossary
 
@@ -323,4 +343,5 @@ order by 3,4
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
 - [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)Process Reference Model to assess process majurity. 
+- [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with other tools.
 - [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability)  
