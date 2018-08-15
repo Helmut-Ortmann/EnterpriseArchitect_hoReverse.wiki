@@ -6,7 +6,7 @@ Import is intended to import a ReqIF import file (*.reqif or *.reqifz (compresse
 
 ## Example for Roundtrip 
 
-First make an Import and than send back the comments by [Roundtrip](ReqIF_Roundtrip).
+First make an [Import](ReqIF_Import) and than send back your comments by [Roundtrip](ReqIF_Roundtrip).
 
 ![](images/RoundTripOverview.png)
 ![](images/ReqIfExample.png)
@@ -204,6 +204,7 @@ order by 3,4
 
 - GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
 - MCDF Microsoft Compound Document Format (used by DOORS embedded files)
+- Module: DOORS term for a set of Requirements in a single document. ReqIF use the term Specification
 - ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
