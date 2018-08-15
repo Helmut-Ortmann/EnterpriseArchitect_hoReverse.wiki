@@ -1,6 +1,7 @@
 # ReqIF Export
 
 hoReverse supports [ReqIF](ReqIF) Export from nestes EA elements like Requirements. The hoReverse ReqIF [Import Specification](#import-specification) defines the ReqIF Export rules.
+
 With Export you creates a *.reqIfz file which contains all the Packages, Requirements, Tagged Values and mappings according to the [Import Specification](#import-specification).
 
 ![](images/RoundTripOverview.png)
