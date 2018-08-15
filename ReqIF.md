@@ -1,6 +1,12 @@
 # ReqIF (Requirement Interchange Format)
 
-hoReverse allows you to [Roundtrip](ReqIF_Roundtrip) according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
+hoReverse allows you to 
+  
+  * [Import](ReqIF_Import)
+  * [Roundtrip](ReqIF_Roundtrip)
+  * [Export](ReqIF_Export)
+  
+according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 
 I've tested it with DOORS, ReqIF Studio and stuff from [ReqIF.academy](https://reqif.academy/)
 
