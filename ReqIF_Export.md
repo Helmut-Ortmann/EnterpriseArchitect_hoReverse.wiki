@@ -14,9 +14,12 @@ It supports:
 -  Files defined in EA Elements (e.g. *.pdf documents)
 -  Tagged values for text and enumerations
 
+EA
 ![](images/ReqIfExportLinkedDocument.png)
+Example with ReqIF Studio
 ![](images/ReqIfExportStudioOverview.png)
 ![](images/ReqIfExample.png)
+Embedded Files
 ![](images/ReqIfEmbeddedFiles.png)
 
 See also the generated [Tagged Value Types](reqif#tagged-value-types).
