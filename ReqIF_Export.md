@@ -15,6 +15,7 @@ It supports:
 -  Tagged values for text and enumerations
 
 ![](images/ReqIfExportLinkedDocument.png)
+![](images/ReqIfExportStudioOverview.png)
 ![](images/ReqIfExample.png)
 ![](images/ReqIfEmbeddedFiles.png)
 
