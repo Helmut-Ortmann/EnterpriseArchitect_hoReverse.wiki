@@ -14,8 +14,7 @@ It supports:
 -  Files defined in EA Elements (e.g. *.pdf documents)
 -  Tagged values for text and enumerations
 
-![](images/ReqIfLinkedDocument.png)
-![](images/RoundTripOverview.png)
+![](images/ReqIfExportLinkedDocument.png)
 ![](images/ReqIfExample.png)
 ![](images/ReqIfEmbeddedFiles.png)
 
