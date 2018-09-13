@@ -1,18 +1,29 @@
 # ReqIF Export
 
-hoReverse supports [ReqIF](ReqIF) Export from nested EA Elements like Requirements. The hoReverse ReqIF [Export Specification](#export-specification) defines the ReqIF Export rules.
+hoReverse supports [ReqIF](ReqIF) export from nested EA Elements like Requirements. It's useful to exchange Requirements with e.g.
 
-With Export you creates a *.reqIfz file which contains all the Packages, Requirements, Tagged Values and mappings according to the [Export Specification](#export-specification).
+- Customers
+- Suppliers
+- Test & verification
+
+
 
 It supports:
+-  Nested EA Requirements or other EA Elements
 -  EA Linked Documents with graphics or Notes as simple text
 -  Files defined in EA Elements (e.g. *.pdf documents)
+-  Tagged values for text and enumerations
 
+![](images/ReqIfLinkedDocument.png)
 ![](images/RoundTripOverview.png)
 ![](images/ReqIfExample.png)
 ![](images/ReqIfEmbeddedFiles.png)
 
-See also the generated [Tagged Value Types](reqif#tagged-value-types)
+See also the generated [Tagged Value Types](reqif#tagged-value-types).
+
+The hoReverse ReqIF [Export Specification](#export-specification) defines the ReqIF export rules.
+
+With Export you creates a *.reqIfz file which contains all the Packages, Requirements, Tagged Values, Graphics, Files according to the [Export Specification](#export-specification).
 
 ## EA Structure
 
