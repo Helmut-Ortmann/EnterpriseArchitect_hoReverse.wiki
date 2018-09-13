@@ -2,10 +2,32 @@
 
 hoReverse supports [ReqIF](ReqIF) Workflow/Roundtrip. The hoReverse ReqIF [Import Specification](#import-specification) contains the Attributes to write back to sender. In EA these ReqIF Attributes are Tagged Values with possible Enumeration type to easily comment on Requirements.
 
+## Example for Roundtrip 
+
+First make an [Import](ReqIF_Import) and than send back your comments by [Roundtrip](ReqIF_Roundtrip).
+
 ![](images/RoundTripOverview.png)
 ![](images/ReqIfExample.png)
 
 See also the generated [Tagged Value Types](reqif#tagged-value-types)
+
+## EA Structure
+
+These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
+
+-  EA Package
+   An EA package is a ReqIF Specification. In Doors you would name it a Formal Module
+-  EA Elements are the requirements. Usually, you would use nested Elements to denote the ReqIF hierarchical structure
+   -  EA standard Properties
+     -  Name: ReqIF.Name, the name or short text of the requirements
+     -  Notes: ReqIF.Text, the ReqIF Text in EA specification/note format
+     -  Linked Document: ReqIF.Text, the reqIF Text as *.docx with images and embedded files)
+     -  Alias: Possible mapping to ReqIF attribute via [Import Specification](#import-specification)
+     -  Multiplicity: The ReqIF identifier
+   -  Tagged Values for ReqIF Attributes
+     -  EA Tagged Value Types are used for Enumerations (single-value: Enumeration, multi-value: CheckList)
+     -  If no Tagged Value type exists the content is XHTML formatted
+-  Trash Package: A package to move deleted Requirements into to handle existing dependencies and to remove them later
 
 
 ## Workflow
