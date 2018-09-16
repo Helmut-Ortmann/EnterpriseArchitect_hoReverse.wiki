@@ -104,7 +104,7 @@ Usually hoReverse maps EA Tagged Values simply to ReqIF Attributes with the same
 
 ## Export Specification
 
-The import specification specifies:
+The export specification specifies:
 -  Import
 -  Roundtrip
 -  Grouping of imports/roundtrips
@@ -113,16 +113,7 @@ The import specification specifies:
 You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer".
 
 ```Settings.json
-  // Importer settings to import ReqIf, DoorsCsv, DoorsReqIF, xmlStruct into EA packages:
-  // - Specify import rules to import a type of file into one or more EA Packages
-  // - Specify roundtrip for ReqIF
-  // - see class: 'FileImportSettingsItem'
-  //
-  // Rules: 
-  // - A File path may be written with either '\', or '/'
-  //
-  // Settings:
-  // - Name:            The name in the EA menu to use this particular specification  
+ // - Name:            The name in the EA menu to use this particular specification  
   // - Description:     Further description visualied as tooltip in the menu description
   // - ListNo:          hoReverse imports all specifications with the same ListNo with one click in the EA Menu 
   // - InputFile:       The Path of the file to import, you have to use the extensions (*.csv, *.reqif,, *.reqifz, *.xml) depending on the particular 'ImportType'
@@ -143,6 +134,15 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
   // - AttrNameList     List of ReqIF attribute names to put in EA Name
   //                    ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
   // - AttrNotes        The attribute name to import into the EA property 'Note', e.g. "Object Text"
+  // - ExportMappingList Map EA Properties/Tagged Value to ReqIF Attributes  ["ReqIF.Text=EA.LinkedDocument;", "ReqIF.ForeignID=EA.GUID"]
+  //                    - ReqIF.Name  (default: Name)
+  //                    - ReqIF.Text  (default: Linked Document, Notes)
+  //                    - ReqIF.ForeignID (default: EA.GUID)
+  //                    - EA.LinkedDocument
+  //                    - EA.Alias
+  //                    - EA.GUID (GUID of requirement or whatever EA type you use)
+  //                     - EA.Note (EA Notes)
+  //
   // - AliasList        List of attribute names to import into the EA property 'Alias', e.g. ["RequirementID"] or ["ReqIF.ForeignID"]
   // - WriteAttrNameList List of attribue names to export back to the ReqIF file (Implementation of ReqIF Workflow). Only Tagged values of string or xhtml are allowed.
   //                    You can use variables to autfill fields. ["MyReferenceToEA=EA.GUID"]
@@ -157,19 +157,22 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
   // - EmbeddedFileStorageDictionary
   //                    Dictionary/Folder of ReqIF embedded files to store. If blank or empty then don't store 
   // - IdList"          Only "XmlStruct":
-  //                    List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"]  
+  //                    List of attribute names to use for ImportType "XmlStruct" as unique ID, e.g.  ["ForeignID"] 
   "Importer":
   [
 ```
 
 ## Example
 
-Tested with ReqIF Studio.
+Export three packages as ReqIF Module/Specification Tested with:
+-  Linked Documents and Notes as main requirement part
+-  Embedded Files like *.pdf
+-  Tagged Values, also use for bidirectional traceability
 
 
 ```
 {
-          "Name"            :  "15. Export from EA 'Test_Export.reqifz'",
+         "Name"            :  "15. Export from EA 'Test_Export.reqifz'",
           "Description"     :  "Export from EA to ReqIF",
           "ListNo"          :  "15", 
           "InputFile"       :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/Test.reqifz" ,
@@ -187,7 +190,7 @@ Tested with ReqIF Studio.
           "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
           "AttrNotes"       :  "ReqIF.Text",
           "AliasList"       :  ["ReqIF.ForeignID"],
-          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/12/",
+          //"EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/15/",
           "WriteAttrNameList": [ "_BlockId=EA.GUID", "_Comment","_Status","_SortingCrit"]
       }  
 ```
