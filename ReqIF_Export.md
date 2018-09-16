@@ -20,7 +20,7 @@ It supports:
 ## After import in ReqIF Studio, Overview
 ![](images/ReqIfExportStudioOverview.png)
 
-##  After import in ReqIF Studio,, an EA Linked Document
+##  After import in ReqIF Studio, an EA Linked Document
 ![](images/ReqIfExportLinkedDocumentInStudio.png)
 
 ## Embedded Files in EA
@@ -116,7 +116,7 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
  // - Name:            The name in the EA menu to use this particular specification  
   // - Description:     Further description visualied as tooltip in the menu description
   // - ListNo:          hoReverse imports all specifications with the same ListNo with one click in the EA Menu 
-  // - InputFile:       The Path of the file to import, you have to use the extensions (*.csv, *.reqif,, *.reqifz, *.xml) depending on the particular 'ImportType'
+  // - InputFile:       The Path of the file to import, you have to use the extensions (*.csv, *.reqif, *.reqifz, *.xml) depending on the particular 'ImportType'
   // - PackageGuidList: The list of Guids for the packages to import into. The compressed *.reqifz format allows/demands one GUID for each imported 'Module'. The other file types only support one GUID/package.
   //                    ["{F199A750-C7BF-4625-A95D-F4C1AF8E4900}","{157D337C-13BB-4fc0-AA10-79F0A7587C99}" ],
   // - PrefixTaggedValueTypeList
