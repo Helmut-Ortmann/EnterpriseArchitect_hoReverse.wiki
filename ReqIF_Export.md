@@ -16,9 +16,10 @@ It supports:
 
 EA
 ![](images/ReqIfExportLinkedDocument.png)
-Example with ReqIF Studio
+Example with ReqIF Studio, Overview
 ![](images/ReqIfExportStudioOverview.png)
-![](images/ReqIfExample.png)
+Example with ReqIF Studio, an EA Linked Document
+![](images/ReqIfExportLinkedDocumentInStudio.png)
 Embedded Files
 ![](images/ReqIfEmbeddedFiles.png)
 
