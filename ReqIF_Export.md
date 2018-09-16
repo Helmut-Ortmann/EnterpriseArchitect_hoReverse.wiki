@@ -14,15 +14,24 @@ It supports:
 -  Files defined in EA Elements (e.g. *.pdf documents)
 -  Tagged values for text and enumerations
 
-EA
+## EA: Requirement with Linked Document (*.rtf)
 ![](images/ReqIfExportLinkedDocument.png)
-Example with ReqIF Studio, Overview
+
+## After import in ReqIF Studio, Overview
 ![](images/ReqIfExportStudioOverview.png)
-Example with ReqIF Studio, an EA Linked Document
+
+##  After import in ReqIF Studio,, an EA Linked Document
 ![](images/ReqIfExportLinkedDocumentInStudio.png)
-Embedded Files
+
+## Embedded Files in EA
+
+![](images/ReqIfExportEmbeddedFilesInEA.png)
+
+## Embedded Files visualization in ReqIF Studio
+
 ![](images/ReqIfEmbeddedFiles.png)
 
+## General
 See also the generated [Tagged Value Types](reqif#tagged-value-types).
 
 The hoReverse ReqIF [Export Specification](#export-specification) defines the ReqIF export rules.
