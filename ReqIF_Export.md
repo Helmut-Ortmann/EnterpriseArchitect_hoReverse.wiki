@@ -48,7 +48,7 @@ With Export you creates a *.reqIfz file which contains all the Packages, Require
 
 ## EA Structure
 
-These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
+These principles cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
 
 -  EA Package
    An EA package is a ReqIF Specification. In Doors you would name it a Formal Module
@@ -57,8 +57,6 @@ These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Exp
      -  Name: ReqIF.Name, the name or short text of the requirements
      -  Notes: ReqIF.Text, the ReqIF Text in EA specification/note format
      -  Linked Document: ReqIF.Text, the reqIF Text as *.docx with images and embedded files)
-     -  Alias: Possible mapping to ReqIF attribute via [Import Specification](#import-specification)
-     -  Multiplicity: The ReqIF identifier
    -  Tagged Values for ReqIF Attributes
      -  EA Tagged Value Types are used for Enumerations (single-value: Enumeration, multi-value: CheckList)
      -  If no Tagged Value type exists the content is XHTML formatted
