@@ -14,6 +14,10 @@ It supports:
 -  Files defined in EA Elements (e.g. *.pdf documents)
 -  Tagged values for text and enumerations
 
+Tested with:
+- Doors
+- ReqIF Studio (Eclipse)
+
 ## EA: Requirement with Linked Document (*.rtf)
 ![](images/ReqIfExportLinkedDocument.png)
 
@@ -22,6 +26,10 @@ It supports:
 
 ##  After import in ReqIF Studio, an EA Linked Document
 ![](images/ReqIfExportLinkedDocumentInStudio.png)
+
+## Columns with ReqIF Studio
+
+![](images/ReqIfExportColumns.png)
 
 ## Embedded Files in EA
 
@@ -61,37 +69,24 @@ These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Exp
 ## Features
 
 *  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
-*  [Import/Export specification](#import-specification) to easily re-run
-   * Make groups to import a bulk of requirements with one click
-*  Roundtrip
-   *  Auto generate EA values like "GUID", here called macros.
+*  [Export specification](#export-specification) to easily re-run
+   * Make groups to export a bulk of requirements with one click
 *  Structured/nested [requirements](#example)
-*  Images and formatting in EA 'Linked Docucuments'
+*  Images and formatting from EA 'Linked Docucuments'
 *  Attributes
-   *  For ReqIF [Requirement](#example) in EA Element and TaggedValues
-   *  For ReqIF [Module](#module-attributes) in EA Packages
-   *  For ReqIF Roundtrip in TaggedValues
-*  Specify what you [see in EA](#example)
-   * Name (which ReqIF attributes it's constructed of)
-   * Alias (which ReqIF attributes it's constructed of)
-   * LinkedDocument/RTF (which ReqIF attributes it's constructed of)
-   * Notes (which ReqIF attribute it's constructed of) 
-   * [GUID](#glossary) of package (always import in the specified package)
-   * Deleted folder to see deleted requirements
-   * The EA object to create (EA Object Type like 'Requirment' and the &Lt;Stereotype&Gt;)
-   * The ReqIF attributes as EA Tagged Values
-*  Embedded ReqIF files are stored with the EA Requirement as EA Files.
-   *   DOORS: *.ole files and if *.pdf/*.wmf converted to their type
-   *   [Search to find embedded files](#find-embedded-files)
-  
+   *  Name
+   *  Notes
+   *  Linked Documents
+   *  Tagged Values
+      *  Text
+      *  Enums (single + multivalue)
+      *  Generated from EA-Value 
 
-## Specification of Attributes / EA tagged values for Roundtrip
+## Specification of Attributes / EA tagged values 
 
 Usually hoReverse maps EA Tagged Values simply to ReqIF Attributes with the same name. 
 
-*  Atributes for Export
-   *  "ExportAttrNameList": ["ReqIF.ChapterName=Alias", "ReqIF.ForeignModifiedBy=EA.GUID","ReqIF.ChapterName", "ReqIF.ForeignCreatedBy"]
-   *  Macros to auto update EA Tagged Values during export
+ *  Macros to auto update EA Tagged Values during export
       *  = EA.GUID  // set the EA GUID, for bi-directional traceability
       *  = EA.Version
       *  = EA.Phase
@@ -99,6 +94,7 @@ Usually hoReverse maps EA Tagged Values simply to ReqIF Attributes with the same
       *  = EA.Author
       *  = EA.Created
       *  = EA.Modified
+  
       
 
 
@@ -110,7 +106,7 @@ The export specification specifies:
 -  Grouping of imports/roundtrips
 -  Mapping of columns betweem EA and the Requirement Tool.
 
-You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer".
+You can edit the [Export Specification](#export-specification) in Settings.json , chapter "Importer".
 
 ```Settings.json
  // - Name:            The name in the EA menu to use this particular specification  
