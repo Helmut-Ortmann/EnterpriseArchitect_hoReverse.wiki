@@ -12,7 +12,7 @@ It supports:
 -  Nested EA Requirements or other EA Elements
 -  EA Linked Documents with graphics or Notes as simple text
 -  Files defined in EA Elements (e.g. *.pdf documents)
--  Tagged values for text and enumerations
+-  Tagged values for text, enumerations and [calculated values](#calculated-tagged-value) like GUID
 
 Tested with:
 - Doors
@@ -82,7 +82,7 @@ These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Exp
       *  Enums (single + multivalue)
       *  Generated from EA-Value 
 
-## Specification of Attributes / EA tagged values 
+## Calculated Tagged Value 
 
 Usually hoReverse maps EA Tagged Values simply to ReqIF Attributes with the same name. 
 
