@@ -75,6 +75,11 @@ These principles cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Ex
    *  Name
    *  Notes
    *  Linked Documents
+      *  You have to limit formats to the target ReqIF tool
+      *  Usually supported: 
+         *  Paragraph: unordered lists, numbered lists, indentation
+         *  Text: bold, italic, underline, strike through, superscript, subscript, colour  
+      *  hoReverse uses SautinSoft rtf to xhtml converter (developer license) 
    *  Tagged Values
       *  Text
       *  Enums (single + multivalue)
