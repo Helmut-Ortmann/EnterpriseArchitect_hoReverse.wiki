@@ -60,6 +60,10 @@ If you have experiences or advice, don't hesitate to contact me.
 
 ## References
 
+* [ReqIF](ReqIF)
+* [ReqIF Export](ReqIF_Export)
+* [ReqIF Import](ReqIF_Import)
+* [ReqIF Roundtrip](ReqIF_Roundtrip)
 * [Eclipse ProR](http://www.eclipse.org/rmf/)
 * [Import & Export](ImportExport)
 * [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
