@@ -1,8 +1,8 @@
 # ReqIF Export Tutorial
 
-It took me a while to get things working. See some ideas to get the export from EA to DOORS to work.
+It took me a while to get things working. Here you some ideas to get the export from EA to DOORS to work.
 
-If you have experiences or advice don't hesitate to contact me.
+If you have experiences or advice, don't hesitate to contact me.
 
 ## Approach
 
