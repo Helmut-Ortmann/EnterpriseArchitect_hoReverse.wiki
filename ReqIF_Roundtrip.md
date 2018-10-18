@@ -11,23 +11,25 @@ First make an [Import](ReqIF_Import) and than send back your comments by [Roundt
 
 See also the generated [Tagged Value Types](reqif#tagged-value-types)
 
+See [Export Tutorial](ReqIF_Export_Tutorial)
+
 ## EA Structure
 
 These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
 
--  EA Package
-   An EA package is a ReqIF Specification. In Doors you would name it a Formal Module
--  EA Elements are the requirements. Usually, you would use nested Elements to denote the ReqIF hierarchical structure
-   -  EA standard Properties
-     -  Name: ReqIF.Name, the name or short text of the requirements
-     -  Notes: ReqIF.Text, the ReqIF Text in EA specification/note format
-     -  Linked Document: ReqIF.Text, the reqIF Text as *.docx with images and embedded files)
-     -  Alias: Possible mapping to ReqIF attribute via [Import Specification](#import-specification)
-     -  Multiplicity: The ReqIF identifier
-   -  Tagged Values for ReqIF Attributes
-     -  EA Tagged Value Types are used for Enumerations (single-value: Enumeration, multi-value: CheckList)
-     -  If no Tagged Value type exists the content is XHTML formatted
--  Trash Package: A package to move deleted Requirements into to handle existing dependencies and to remove them later
+- EA Package
+  An EA package is a ReqIF Specification. In Doors you would name it a Formal Module
+- EA Elements are the requirements. Usually, you would use nested Elements to denote the ReqIF hierarchical structure
+  - EA standard Properties
+    - Name: ReqIF.Name, the name or short text of the requirements
+    - Notes: ReqIF.Text, the ReqIF Text in EA specification/note format
+    - Linked Document: ReqIF.Text, the reqIF Text as *.docx with images and embedded files)
+    - Alias: Possible mapping to ReqIF attribute via [Import Specification](#import-specification)
+    - Multiplicity: The ReqIF identifier
+  - Tagged Values for ReqIF Attributes
+    - EA Tagged Value Types are used for Enumerations (single-value: Enumeration, multi-value: CheckList)
+    - If no Tagged Value type exists the content is XHTML formatted
+- Trash Package: A package to move deleted Requirements into to handle existing dependencies and to remove them later
 
 
 ## Workflow
@@ -38,8 +40,8 @@ In hoReverse you can define attribute names you want to write back to the owner 
 
 Specify the attributes for Roundtrip:
 
--  "PrefixTaggedValueTypeList": ["ArchA_", "ArchB_"],  // Prefix for each ReqIF module (optional)
--  "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
+- "PrefixTaggedValueTypeList": ["ArchA_", "ArchB_"],  // Prefix for each ReqIF module (optional)
+- "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
 
 ![](images/ReqIfRoundtripAttributes.png)
 
@@ -51,15 +53,15 @@ ReqIF Studio
 
 The workflow specification is just a line inside the [Import Specification](#import-specification)
 
--  "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
+- "WriteAttrNameList": [ "_ArchBlockId=EA.GUID", "_ArchitectureStatComment","_ArchitectureStatus","_SortingCrit"]
 
 
 A complete set would contain:
 
--  EA.GUID for full bi-directional traceability
--  Comment as string or XHTML to comment on the current requiremnt
--  State as enumeration like 'Init', 'Accepted', 'Rejected'
--  etc.
+- EA.GUID for full bi-directional traceability
+- Comment as string or XHTML to comment on the current requiremnt
+- State as enumeration like 'Init', 'Accepted', 'Rejected'
+- etc.
 
 ## Export Formats
 
@@ -257,6 +259,7 @@ order by 3,4
 
 ## References
 
+- [Tutorial](ReqIF_Export_Tutorial)
 - [Eclipse ProR](http://www.eclipse.org/rmf/)
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)

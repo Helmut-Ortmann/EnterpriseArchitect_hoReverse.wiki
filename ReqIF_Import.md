@@ -13,6 +13,8 @@ First make an [Import](ReqIF_Import) and than send back your comments by [Roundt
 
 See also the generated [Tagged Value Types](reqif#tagged-value-types)
 
+See [Export Tutorial](ReqIF_Export_Tutorial)
+
 ## EA Structure
 
 These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
@@ -191,6 +193,7 @@ order by 3,4
 
 ## References
 
+- [Tutorial](ReqIF_Export_Tutorial)
 - [Eclipse ProR](http://www.eclipse.org/rmf/)
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
