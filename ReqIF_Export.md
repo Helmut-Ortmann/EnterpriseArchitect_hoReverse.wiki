@@ -18,6 +18,8 @@ Tested with:
 - Doors
 - ReqIF Studio (Eclipse)
 
+See [Export Tutorial](ReqIF_Export_Tutorial)
+
 ## EA: Requirement with Linked Document (*.rtf)
 ![](images/ReqIfExportLinkedDocument.png)
 
@@ -219,6 +221,7 @@ order by 3,4
 
 ## References
 
+* [Tutorial](ReqIF_Export_Tutorial)
 - [Eclipse ProR](http://www.eclipse.org/rmf/)
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)

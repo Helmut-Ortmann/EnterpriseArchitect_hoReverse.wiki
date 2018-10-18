@@ -1,0 +1,81 @@
+# ReqIF Export Tutorial
+
+It took me a while to get things working. See some ideas to get the export from EA to DOORS to work.
+
+If you have experiences or advice don't hesitate to contact me.
+
+## Approach
+
+* DOORS: Export ReqIF (format: *.reqifz, zipped ReqIF with embedded files/images)
+* ReqIF Studio:  Import ReqIF to check the ReqIF export
+* EA: Create Package for Module
+* EA: Get GUID from create Package of DOORS Module
+* EA: Add Import specification to settings.json and update GUID
+* EA: Import
+* EA: Make your EA requirements according to the imported
+* EA: Add Export specification to settings.json and update GUID
+* EA: Export
+* DOORS: Import
+
+## Import Specification
+
+````xml
+          "Name"            :  "1. My ReqIF Import specification",
+          "Description"     :  "Test",
+          "ListNo"          :  "1", 
+          "InputFile"       :  "c:/Temp/ReqIF/import.reqifz" ,
+          "PackageGuidList"     :  ["{7F7F8105-33AE-461c-A408-7204A88C2DC9}"],
+          "ObjectType"      :  "Requirement",
+          "Stereotype"      :  "",
+          "ImportType"      :  "DoorsReqIF",
+          "StatusNew"       :  "Proposed",
+          "StatusChanged"   :  "None",
+          "RtfNameList"     :  ["ReqIF.Text"],
+          "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
+          "AttrNotes"       :  "ReqIF.Text",
+          "AliasList"       :  ["ReqIF.ForeignID"],
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/1/"
+````
+
+## Export Specification
+
+````xml
+          "Name"            :  "02: My ReqIF Export specification",
+          "Description"     :  "My ReqIF Export specification",
+          "ListNo"          :  "2", 
+          "InputFile"       :  "c:/Temp/ReqIF/eport.reqifz" ,
+          "PackageGuidList"     :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
+          "ObjectType"      :  "Requirement", 
+          "Stereotype"      :  "",
+          "ImportType"      :  "DoorsReqIF", 
+          "StatusNew"       :  "Proposed",
+          "StatusChanged"   :  "None",
+          "RtfNameList"     :  ["ReqIF.Text"],
+          "AttrNameList"    :  ["RequirementID", "ReqIF.Chaptername", "ReqIF.Text"],
+          "AttrNotes"       :  "ReqIF.Text",
+          "AliasList"       :  ["RequirementID"],
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/2/"
+````
+
+
+## References
+
+* [Eclipse ProR](http://www.eclipse.org/rmf/)
+* [Import & Export](ImportExport)
+* [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+* [ReqIF.academy](https://reqif.academy/)
+* [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
+* [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
+* [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+* [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
+
+## Glossary
+
+* GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
+* MCDF Microsoft Compound Document Format (used by DOORS embedded files)
+* ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
+* ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+* ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
+* [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)Process Reference Model to assess process majurity. 
+* [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with    other tools.
+* [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability) 
