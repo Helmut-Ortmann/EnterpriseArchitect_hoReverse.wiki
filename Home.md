@@ -1,6 +1,14 @@
 # hoReverse Home
 
-New: [ReqIF Import](ReqIf), [ReqIF Roundtrip](ReqIF_Roundtrip) and [ReqIF Export](ReqIF_Export) Requirements from DOORS & co via [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/). See [ImportExport](ImportExport) and [ReqIF Roundtrp](ReqIF_Roundtrip) for all supported formats. With the ReqIF format you may establish bi-directional traceability according to [SPICE](https://en.wikipedia.org/wiki/ISO/IEC_15504).
+New: 
+* [ReqIF Import](ReqIf)
+* [ReqIF Roundtrip](ReqIF_Roundtrip)
+* [ReqIF Export](ReqIF_Export) 
+* [ReqIF Export Tutorial](ReqIF_Export_Tutorial)
+
+Requirements from DOORS & co via [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/). 
+
+See [ImportExport](ImportExport) and [ReqIF Roundtrp](ReqIF_Roundtrip) for all supported formats. With the ReqIF format you may establish bi-directional traceability according to [SPICE](https://en.wikipedia.org/wiki/ISO/IEC_15504).
 ![](images/ReqIfExample.png)
 
 hoReverse is a workbench to ease reverse Engineering of C/C++ into EA (Enterprise Architect). It helps you make a model out of existing C/C++ code. The major focus is to make Activity Diagrams out of code and link it to the static architecture.
