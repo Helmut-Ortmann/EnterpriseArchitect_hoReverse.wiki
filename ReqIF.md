@@ -1,10 +1,10 @@
 # ReqIF (Requirement Interchange Format)
 
-hoReverse allows you to 
+hoReverse allows you to
   
-  * [Import](ReqIF_Import)
-  * [Roundtrip](ReqIF_Roundtrip)
-  * [Export](ReqIF_Export)
+* [Import](ReqIF_Import)
+* [Roundtrip](ReqIF_Roundtrip)
+* [Export](ReqIF_Export), [Tutorial](ReqIF_Export_Tutorial)
   
 according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 
@@ -331,6 +331,7 @@ order by 3,4
 
 ## References
 
+- [Tutorial](ReqIF_Export_Tutorial)
 - [Eclipse ProR](http://www.eclipse.org/rmf/)
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
