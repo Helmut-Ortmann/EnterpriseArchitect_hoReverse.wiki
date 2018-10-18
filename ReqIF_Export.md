@@ -214,14 +214,14 @@ order by 3,4
 
 ## Thanks
 
-* [ReqIF#](https://reqifsharp.org/), open-source C# Library to read/write ReqIF via .NET
-* [ReqIF.academy](https://reqif.academy/)
-* [OpenMCDF](http://openmcdf.sourceforge.net/)
+- [ReqIF#](https://reqifsharp.org/), open-source C# Library to read/write ReqIF via .NET
+- [ReqIF.academy](https://reqif.academy/)
+- [OpenMCDF](http://openmcdf.sourceforge.net/)
 
 
 ## References
 
-* [Tutorial](ReqIF_Export_Tutorial)
+- [Tutorial](ReqIF_Export_Tutorial)
 - [Eclipse ProR](http://www.eclipse.org/rmf/)
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
