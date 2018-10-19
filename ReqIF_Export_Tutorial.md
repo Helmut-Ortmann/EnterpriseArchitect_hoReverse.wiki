@@ -39,22 +39,30 @@ If you have experiences or advice, don't hesitate to contact me.
 
 ## Export Specification
 
+Example:
+
+* EA Repository
+* The ReqIF file
+
+will follow as soon as it's available.
+
 ````xml
           "Name"            :  "02: My ReqIF Export specification",
           "Description"     :  "My ReqIF Export specification",
-          "ListNo"          :  "2", 
-          "InputFile"       :  "c:/Temp/ReqIF/eport.reqifz" ,
-          "PackageGuidList"     :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
-          "ObjectType"      :  "Requirement", 
+          "ListNo"          :  "2",
+          "InputFile"       :  ""c:/Temp/ReqIF/export.reqifz"" ,
+          "PackageGuidList" :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
+          "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
-          "ImportType"      :  "DoorsReqIF", 
+          "StereotypeDependency": "satisfy",
+          "ImportType"      :  "DoorsReqIF",
           "StatusNew"       :  "Proposed",
           "StatusChanged"   :  "None",
           "RtfNameList"     :  ["ReqIF.Text"],
-          "AttrNameList"    :  ["RequirementID", "ReqIF.Chaptername", "ReqIF.Text"],
+          "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
           "AttrNotes"       :  "ReqIF.Text",
-          "AliasList"       :  ["RequirementID"],
-          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/2/"
+          "AliasList"       :  ["ReqIF.ForeignID"],
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/02/"
 ````
 
 
