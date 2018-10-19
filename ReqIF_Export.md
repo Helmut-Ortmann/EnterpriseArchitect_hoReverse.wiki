@@ -237,6 +237,6 @@ order by 3,4
 - ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
-- [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) Process Reference Model to assess process majurity. 
+- [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) Process Reference Model to assess process maturity. 
 - [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with other tools.
 - [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability)  
