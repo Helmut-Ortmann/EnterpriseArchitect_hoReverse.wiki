@@ -22,6 +22,10 @@ The easiest way to check the 'ReqIF_Export.reqifz' is to import it into [ReqIF S
 
 ![](images/ReqIf_Export_Example_Studio.png)
 
+### EA
+
+![](images/ReqIf_Export_Example_Do.png)
+
 ## Approach
 
 The general approach is to import from your beloved Requirement Tool and see how hoReverse converts it into EA and its 
