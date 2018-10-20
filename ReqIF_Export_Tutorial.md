@@ -57,7 +57,7 @@ will follow as soon as it's available.
           "Name"            :  "02: My ReqIF Export specification",
           "Description"     :  "My ReqIF Export specification",
           "ListNo"          :  "2",
-          "InputFile"       :  ""c:/Temp/ReqIF/export.reqifz"" ,
+          "ExportFile"       :  ""c:/Temp/ReqIF/export.reqifz"" ,
           "PackageGuidList" :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",

@@ -165,33 +165,30 @@ You can edit the [Export Specification](#export-specification) in Settings.json 
 ## Example
 
 Export three packages as ReqIF Module/Specification Tested with:
--  Linked Documents and Notes as main requirement part
--  Embedded Files like *.pdf
--  Tagged Values, also use for bidirectional traceability
+
+- Linked Documents and Notes as main requirement part
+- Embedded Files like *.pdf
+- Tagged Values, also use for bidirectional traceability
 
 
-```
+```xml
 {
-         "Name"            :  "15. Export from EA 'Test_Export.reqifz'",
-          "Description"     :  "Export from EA to ReqIF",
-          "ListNo"          :  "15", 
-          "InputFile"       :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/Test.reqifz" ,
-          "ExportFile"      :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/Test_Export.reqifz" ,
-          "RoundtripFile"   :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/Test_Roundtrip.reqifz" ,
-          "PackageGuidList" :  ["{2482DFA8-8498-4002-B738-EA307925D826}","{16C5B7E5-B8D0-4671-B0D2-CC3F26E854AF}","{FF51AD07-D203-495a-884B-ADAF878758FA}" ],
-          "PrefixTaggedValueTypeList": ["A_", "B_","C_"],
-          "ObjectType"      :  "Requirement", 
+         "Name"            :  "02: My ReqIF Export specification",
+          "Description"     :  "My ReqIF Export specification",
+          "ListNo"          :  "2",
+          "ExportFile"       :  ""c:/Temp/ReqIF/export.reqifz"" ,
+          "PackageGuidList" :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
+          "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
           "StereotypeDependency": "satisfy",
-          "ImportType"      :  "DoorsReqIF", 
+          "ImportType"      :  "DoorsReqIF",
           "StatusNew"       :  "Proposed",
           "StatusChanged"   :  "None",
           "RtfNameList"     :  ["ReqIF.Text"],
           "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
           "AttrNotes"       :  "ReqIF.Text",
           "AliasList"       :  ["ReqIF.ForeignID"],
-          //"EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/15/",
-          "WriteAttrNameList": [ "_BlockId=EA.GUID", "_Comment","_Status","_SortingCrit"]
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/02/"
       }  
 ```
 
