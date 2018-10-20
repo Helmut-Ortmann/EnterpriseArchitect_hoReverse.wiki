@@ -4,7 +4,31 @@ It took me a while to get things working. Here you some ideas to get the export 
 
 If you have experiences or advice, don't hesitate to contact me.
 
+## Quick Export
+
+* Configure Settings.json as specified in [Export Specification](#export-specification)
+* Create Folders: c:/Temp/ReqIF/, c:/Temp/ReqIF/Store/02/
+* Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz)
+* hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification
+* c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
+* c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
+
+### Result 
+
+The easiest way to check the 'ReqIF_Export.reqifz' is to import it into [ReqIF Studio](https://formalmind.com/tools/studio/).
+
+![](images/ReqIf_Export_Example_Studio.png)
+
 ## Approach
+
+The general approach is to import from your beloved Requirement Tool and see how hoReverse converts it into EA and its 
+* Tagged Values
+* TaggedValue types for enums
+* Linked Documents
+* Notes
+* Names
+
+**Procedure**:
 
 * DOORS: Export ReqIF (format: *.reqifz, zipped ReqIF with embedded files/images)
 * ReqIF Studio:  Import ReqIF to check the ReqIF export
@@ -57,18 +81,13 @@ will follow as soon as it's available.
           "Name"            :  "02: My ReqIF Export specification",
           "Description"     :  "My ReqIF Export specification",
           "ListNo"          :  "2",
-          "ExportFile"       :  ""c:/Temp/ReqIF/export.reqifz"" ,
+          "ExportFile"       :  "c:/Temp/ReqIF/export.reqifz" ,
           "PackageGuidList" :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
           "StereotypeDependency": "satisfy",
           "ImportType"      :  "DoorsReqIF",
           "StatusNew"       :  "Proposed",
-          "StatusChanged"   :  "None",
-          "RtfNameList"     :  ["ReqIF.Text"],
-          "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
-          "AttrNotes"       :  "ReqIF.Text",
-          "AliasList"       :  ["ReqIF.ForeignID"],
           "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/02/"
 ````
 
