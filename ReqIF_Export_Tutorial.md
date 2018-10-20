@@ -7,11 +7,14 @@ If you have experiences or advice, don't hesitate to contact me.
 ## Quick Export
 
 * Configure Settings.json as specified in [Export Specification](#export-specification)
-* Create Folders: c:/Temp/ReqIF/, c:/Temp/ReqIF/Store/02/
-* Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz)
+* Create Folders: 
+  * c:/Temp/ReqIF/
+  * c:/Temp/ReqIF/Store/02/
+* Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz) with EA
 * hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification
-* c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
-* c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
+* Results:
+  * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
+  * c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
 
 ### Result 
 
