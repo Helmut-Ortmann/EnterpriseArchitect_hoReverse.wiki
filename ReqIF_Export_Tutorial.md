@@ -1,6 +1,6 @@
 # ReqIF Export Tutorial
 
-It took me a while to get things working. Here you some ideas to get the export from EA to DOORS to work.
+It took me a while to get things working. Here you find some ideas to get the export from EA to DOORS to work.
 
 If you have experiences or advice, don't hesitate to contact me.
 
@@ -74,7 +74,7 @@ will follow as soon as it's available.
           "Description"     :  "Test",
           "ListNo"          :  "1", 
           "InputFile"       :  "c:/Temp/ReqIF/import.reqifz" ,
-          "PackageGuidList"     :  ["{7F7F8105-33AE-461c-A408-7204A88C2DC9}"],
+          "PackageGuidList"     :  ["{7F7F8105-33AE-461c-A408-7204A88C2DC9},  "StereotypeDependency": "satisfy","],
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
           "ImportType"      :  "DoorsReqIF",

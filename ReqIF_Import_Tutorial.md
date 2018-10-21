@@ -2,7 +2,7 @@
 
 ********************* Under construction ***************************
 
-It took me a while to get things working. Here you some ideas to get the import from your beloved Requirement Tool to work.
+It took me a while to get things working. Here you find some ideas to get the import from your beloved Requirement Tool to work.
 
 If you have experiences or advice, don't hesitate to contact me.
 
