@@ -64,8 +64,10 @@ The general approach is to import from your beloved Requirement Tool and see how
 
 Example:
 
-* EA Repository
-* The ReqIF file
+The example you find in 'Resource/':
+
+* [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
+* [Doors_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz)
 
 will follow as soon as it's available.
 
@@ -89,10 +91,8 @@ will follow as soon as it's available.
 
 ## Export Specification
 
-Example:
-
-* EA Repository
-* The ReqIF file
+* [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
+* [Doors_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Export.reqifz)
 
 will follow as soon as it's available.
 
