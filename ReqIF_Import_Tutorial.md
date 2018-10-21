@@ -11,18 +11,27 @@ If you have experiences or advice, don't hesitate to contact me.
 * Configure Settings.json as specified in [Import Specification](#import-specification)
 * Create Folders: 
   * c:/Temp/ReqIF/
-  * c:/Temp/ReqIF/Store/02/
+  * c:/Temp/ReqIF/Store/01/
 * Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx) with EA
-* hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification, [see picture](#EA)
+* hoReverse Add-in: Do, Export reqIF, 01: My ReqIF Export specification, [see picture](#EA)
 * Results:
   * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
-  * c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
-  * See my [ReqIF_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz) with EA
-  * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
+  * c:/Temp/ReqIF/Store/01/..  The files which are part of the requirements
+  * See the original made with DOORS [ReqIF_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Import.reqifz) with EA
+    * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
 
 ### Result 
 
-The easiest way to check the 'ReqIF_Export.reqifz' is to import it into [ReqIF Studio](https://formalmind.com/tools/studio/).
+See in EA:
+
+* Project Browser
+* Properties of Requirements
+  * Name
+  * Notes
+  * Linked Documents
+  * Tagged Values 
+* Generated Tagged Value Types for enums (single value or multiple values)
+
 
 ![](images/ReqIf_Export_Example_Studio.png)
 
@@ -73,10 +82,10 @@ will follow as soon as it's available.
 
 ````xml
           "Name"            :  "1. My ReqIF Import specification",
-          "Description"     :  "Test",
+          "Description"     :  "My Tutorial ReqIF Import specification",
           "ListNo"          :  "1", 
           "InputFile"       :  "c:/Temp/ReqIF/import.reqifz" ,
-          "PackageGuidList"     :  ["{7F7F8105-33AE-461c-A408-7204A88C2DC9}"],
+          "PackageGuidList" :  ["{3EF72685-0CE0-469f-B82B-4267E494FAE4}"],
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
           "ImportType"      :  "DoorsReqIF",
@@ -100,9 +109,9 @@ will follow as soon as it's available.
 
 ````xml
           "Name"            :  "02: My ReqIF Export specification",
-          "Description"     :  "My ReqIF Export specification",
+          "Description"     :  "My Tutorial ReqIF Export specification",
           "ListNo"          :  "2",
-          "ExportFile"       :  "c:/Temp/ReqIF/export.reqifz" ,
+          "ExportFile"      :  "c:/Temp/ReqIF/export.reqifz" ,
           "PackageGuidList" :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
