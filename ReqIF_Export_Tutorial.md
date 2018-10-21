@@ -11,7 +11,7 @@ If you have experiences or advice, don't hesitate to contact me.
   * c:/Temp/ReqIF/
   * c:/Temp/ReqIF/Store/02/
 * Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx) with EA
-* hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification, [see picture](#EA)
+* hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification, [see picture](#ea)
 * Results:
   * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
   * c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
