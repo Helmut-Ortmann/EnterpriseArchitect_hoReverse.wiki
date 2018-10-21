@@ -10,11 +10,13 @@ If you have experiences or advice, don't hesitate to contact me.
 * Create Folders: 
   * c:/Temp/ReqIF/
   * c:/Temp/ReqIF/Store/02/
-* Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz) with EA
+* Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx) with EA
 * hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification
 * Results:
   * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
   * c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
+  * See my [ReqIF_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz) with EA
+  * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
 
 ### Result 
 
@@ -40,7 +42,7 @@ The general approach is to import from your beloved Requirement Tool and see how
 * DOORS: Export ReqIF (format: *.reqifz, zipped ReqIF with embedded files/images)
 * ReqIF Studio:  Import ReqIF to check the ReqIF export
 * EA: Create Package for Module
-* EA: Get GUID from create Package of DOORS Module
+* EA: Get GUID from creating Package of DOORS Module
 * EA: Add Import specification to settings.json and update GUID
 * EA: Import
 * EA: Make your EA requirements according to the imported
@@ -122,5 +124,5 @@ will follow as soon as it's available.
 * ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 * ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
 * [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) Process Reference Model to assess process maturity. 
-* [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with    other tools.
+* [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with other tools.
 * [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability) 
