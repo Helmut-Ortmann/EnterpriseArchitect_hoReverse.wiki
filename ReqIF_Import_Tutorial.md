@@ -16,7 +16,7 @@ If you have experiences or advice, don't hesitate to contact me.
 * Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx) with EA
 * hoReverse Add-in: Do, Import ReqIF, 01: My ReqIF Import specification, [see picture](#ea)
 * Results:
-  * updated
+  * updated EA Model (ReqIfTutorial.eap)
   * c:/Temp/ReqIF/Store/01/..  The files which are part of the requirements
   * See the original made with DOORS [ReqIF_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz) 
     * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
