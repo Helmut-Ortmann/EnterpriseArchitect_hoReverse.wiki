@@ -1,8 +1,10 @@
 # ReqIF Import
 
-hoReverse supports [ReqIF](ReqIF) Import from nestes EA elements like Requirements. The hoReverse ReqIF [Import Specification](#import-specification) defines the ReqIF Export rules.
+hoReverse supports [ReqIF](ReqIF) Import into nested EA elements like Requirements. The hoReverse ReqIF [Import Specification](#import-specification) defines the ReqIF Import rules.
 
 Import is intended to import a ReqIF import file (*.reqif or *.reqifz (compressed)) into EA. hoReverse also supports consecutive imports and handles removed requirements. With [Roundtrip](ReqIF_Roundtrip) you can establish a ReqIF Workflow.
+
+See: [Import Tutorial](ReqIF_Import_Tutorial)
 
 ## Example for Roundtrip 
 
@@ -174,7 +176,7 @@ Tested with ReqIF Studio and DOORS.
 
 Select the package with requirements and run the Search. It shows you all Requirements with stored embedded files.
 
-```
+```sql
 select o.ea_guid as CLASSGUID, o.object_type as CLASSTYPE, pkg.name As[Package], o.name As [Requirement], f.FileName as [File Name] 
          from (t_object o
          inner join t_objectfiles f on o.object_id = f.object_id)
@@ -186,14 +188,19 @@ order by 3,4
 
 ## Thanks
 
-* [ReqIF#](https://reqifsharp.org/), open-source C# Library to read/write ReqIF via .NET
-* [ReqIF.academy](https://reqif.academy/)
-* [OpenMCDF](http://openmcdf.sourceforge.net/)
+- [ReqIF#](https://reqifsharp.org/), open-source C# Library to read/write ReqIF via .NET
+- [ReqIF.academy](https://reqif.academy/)
+- [OpenMCDF](http://openmcdf.sourceforge.net/)
 
 
 ## References
 
-- [Tutorial](ReqIF_Export_Tutorial)
+- [ReqIF](ReqIF)
+- [ReqIF Export](ReqIF_Export)
+- [ReqIF Export Tutorial](ReqIF_Export_Tutorial)
+- [ReqIF Import](ReqIF_Import)
+- [ReqIF Import Tutorial](ReqIF_Import_Tutorial)
+- [ReqIF Roundtrip](ReqIF_Roundtrip)
 - [Eclipse ProR](http://www.eclipse.org/rmf/)
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
