@@ -17,7 +17,7 @@ If you have experiences or advice, don't hesitate to contact me.
 * Results:
   * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
   * c:/Temp/ReqIF/Store/01/..  The files which are part of the requirements
-  * See the original made with DOORS [ReqIF_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Import.reqifz) with EA
+  * See the original made with DOORS [ReqIF_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz) with EA
     * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
 
 ### Result 
@@ -84,13 +84,13 @@ will follow as soon as it's available.
           "Name"            :  "1. My ReqIF Import specification",
           "Description"     :  "My Tutorial ReqIF Import specification",
           "ListNo"          :  "1", 
-          "InputFile"       :  "c:/Temp/ReqIF/import.reqifz" ,
-          "PackageGuidList" :  ["{3EF72685-0CE0-469f-B82B-4267E494FAE4}"],
+          "InputFile"       :  "c:/Temp/ReqIF/Doors_Import.reqifz" ,
+          "PackageGuidList" :  ["{3EF72685-0CE0-469f-B82B-4267E494FAE4},{A6D555F6-7812-40bf-8150-EFD71F6A3121}"],
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
+          "StereotypeDependency": "satisfy",
           "ImportType"      :  "DoorsReqIF",
           "StatusNew"       :  "Proposed",
-          "StatusChanged"   :  "None",
           "RtfNameList"     :  ["ReqIF.Text"],
           "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
           "AttrNotes"       :  "ReqIF.Text",
