@@ -26,8 +26,8 @@ If you have experiences or advice, don't hesitate to contact me.
 See in EA:
 
 * Project Browser
-  * Packagees
-  * 2 ReqIF Modules/Specifications with Requirements
+  * Packages
+    * 2 ReqIF Modules/Specifications with Requirements
 * Properties of Requirements
   * Name
   * Notes
