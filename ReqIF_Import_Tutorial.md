@@ -40,7 +40,9 @@ See in EA:
 
 ### EA
 
-![](images/ReqIf_Export_Example_Do.png)
+![](images/ReqIf_Import_Example.png)
+
+![](images/ReqIf_Import_Example_Do.png)
 
 ### Tagged Value Types
 
@@ -48,6 +50,7 @@ For Enums you need to define Tagged Value Types:
 
 * Ribbon: Configure, UML Types
 * Tagged Value Types
+
 
 ![](images/ReqIf_Export_Example_TaggedValueTypes.png)
 
