@@ -1,0 +1,142 @@
+# ReqIF Import Tutorial
+
+********************* Under construction ***************************
+
+It took me a while to get things working. Here you some ideas to get the import from your beloved Requirement Tool to work.
+
+If you have experiences or advice, don't hesitate to contact me.
+
+## Quick Import
+
+* Configure Settings.json as specified in [Import Specification](#import-specification)
+* Create Folders: 
+  * c:/Temp/ReqIF/
+  * c:/Temp/ReqIF/Store/02/
+* Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx) with EA
+* hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification, [see picture](#EA)
+* Results:
+  * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
+  * c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
+  * See my [ReqIF_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz) with EA
+  * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
+
+### Result 
+
+The easiest way to check the 'ReqIF_Export.reqifz' is to import it into [ReqIF Studio](https://formalmind.com/tools/studio/).
+
+![](images/ReqIf_Export_Example_Studio.png)
+
+### EA
+
+![](images/ReqIf_Export_Example_Do.png)
+
+### Tagged Value Types
+
+For Enums you need to define Tagged Value Types:
+
+* Ribbon: Configure, UML Types
+* Tagged Value Types
+
+![](images/ReqIf_Export_Example_TaggedValueTypes.png)
+
+
+## Approach
+
+The general approach is to import from your beloved Requirement Tool and see how hoReverse converts it into EA and its 
+* Tagged Values
+* TaggedValue types for enums
+* Linked Documents
+* Notes
+* Names
+
+**Procedure**:
+
+* DOORS: Export ReqIF (format: *.reqifz, zipped ReqIF with embedded files/images)
+* ReqIF Studio:  Import ReqIF to check the ReqIF export
+* EA: Create Package for Module
+* EA: Get GUID from creating Package of DOORS Module
+* EA: Add Import specification to settings.json and update GUID
+* EA: Import
+* EA: Make your EA requirements according to the imported
+* EA: Add Export specification to settings.json and update GUID
+* EA: Export
+* DOORS: Import
+
+## Import Specification
+
+Example:
+
+* EA Repository
+* The ReqIF file
+
+will follow as soon as it's available.
+
+````xml
+          "Name"            :  "1. My ReqIF Import specification",
+          "Description"     :  "Test",
+          "ListNo"          :  "1", 
+          "InputFile"       :  "c:/Temp/ReqIF/import.reqifz" ,
+          "PackageGuidList"     :  ["{7F7F8105-33AE-461c-A408-7204A88C2DC9}"],
+          "ObjectType"      :  "Requirement",
+          "Stereotype"      :  "",
+          "ImportType"      :  "DoorsReqIF",
+          "StatusNew"       :  "Proposed",
+          "StatusChanged"   :  "None",
+          "RtfNameList"     :  ["ReqIF.Text"],
+          "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
+          "AttrNotes"       :  "ReqIF.Text",
+          "AliasList"       :  ["ReqIF.ForeignID"],
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/1/"
+````
+
+## Export Specification
+
+Example:
+
+* EA Repository
+* The ReqIF file
+
+will follow as soon as it's available.
+
+````xml
+          "Name"            :  "02: My ReqIF Export specification",
+          "Description"     :  "My ReqIF Export specification",
+          "ListNo"          :  "2",
+          "ExportFile"       :  "c:/Temp/ReqIF/export.reqifz" ,
+          "PackageGuidList" :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
+          "ObjectType"      :  "Requirement",
+          "Stereotype"      :  "",
+          "StereotypeDependency": "satisfy",
+          "ImportType"      :  "DoorsReqIF",
+          "StatusNew"       :  "Proposed",
+          "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/02/"
+````
+
+
+## References
+
+* [ReqIF](ReqIF)
+* [ReqIF Export](ReqIF_Export)
+* [ReqIF Export Tutorial](ReqIF_Export_Tutorial)
+* [ReqIF Import](ReqIF_Import)
+* [ReqIF Import Tutorial](ReqIF_Import_Tutorial)
+* [ReqIF Roundtrip](ReqIF_Roundtrip)
+* [Eclipse ProR](http://www.eclipse.org/rmf/)
+* [Import & Export](ImportExport)
+* [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+* [ReqIF.academy](https://reqif.academy/)
+* [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
+* [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
+* [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+* [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
+
+## Glossary
+
+* GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
+* MCDF Microsoft Compound Document Format (used by DOORS embedded files)
+* ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
+* ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+* ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
+* [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) Process Reference Model to assess process maturity. 
+* [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with other tools.
+* [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability) 

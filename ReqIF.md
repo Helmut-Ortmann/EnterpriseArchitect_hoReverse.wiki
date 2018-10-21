@@ -3,8 +3,10 @@
 hoReverse allows you to
   
 * [Import](ReqIF_Import)
+  * [Import Tutorial](ReqIF_Import_Tutorial)
 * [Roundtrip](ReqIF_Roundtrip)
-* [Export](ReqIF_Export), [Tutorial](ReqIF_Export_Tutorial)
+* [Export](ReqIF_Export)
+  * [Export Tutorial](ReqIF_Export_Tutorial)
   
 according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 

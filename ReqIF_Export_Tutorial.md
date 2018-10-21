@@ -115,7 +115,9 @@ will follow as soon as it's available.
 
 * [ReqIF](ReqIF)
 * [ReqIF Export](ReqIF_Export)
+* [ReqIF Export Tutorial](ReqIF_Export_Tutorial)
 * [ReqIF Import](ReqIF_Import)
+* [ReqIF Import Tutorial](ReqIF_Import_Tutorial)
 * [ReqIF Roundtrip](ReqIF_Roundtrip)
 * [Eclipse ProR](http://www.eclipse.org/rmf/)
 * [Import & Export](ImportExport)
