@@ -17,7 +17,7 @@ If you have experiences or advice, don't hesitate to contact me.
 * Results:
   * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
   * c:/Temp/ReqIF/Store/01/..  The files which are part of the requirements
-  * See the original made with DOORS [ReqIF_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz) with EA
+  * See the original made with DOORS [ReqIF_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz) 
     * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
 
 ### Result 
