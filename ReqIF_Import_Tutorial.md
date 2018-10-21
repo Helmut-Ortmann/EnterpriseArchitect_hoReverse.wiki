@@ -1,7 +1,5 @@
 # ReqIF Import Tutorial
 
-********************* Under construction ***************************
-
 It took me a while to get things working. Here you find some ideas to get the import from your beloved Requirement Tool to work.
 
 If you have experiences or advice, don't hesitate to contact me.
@@ -36,7 +34,7 @@ See in EA:
 * Generated Tagged Value Types for enums (single value or multiple values)
 
 
-![](images/ReqIf_Export_Example_Studio.png)
+![](images/ReqIf_Import_Example_Studio.png)
 
 ### EA
 
