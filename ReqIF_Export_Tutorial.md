@@ -11,7 +11,7 @@ If you have experiences or advice, don't hesitate to contact me.
   * c:/Temp/ReqIF/
   * c:/Temp/ReqIF/Store/02/
 * Open EA ReqIF Tutorial [ReqIfTutorial.eapx](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx) with EA
-* hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification
+* hoReverse Add-in: Do, Export reqIF, 02: My ReqIF Export specification, [see picture](#EA)
 * Results:
   * c:/Temp/ReqIF/ReqIF_Export.reqifz Your ReqIF compressed file with all embedded files and images
   * c:/Temp/ReqIF/Store/02/..  The files which are part of the requirements
@@ -27,6 +27,16 @@ The easiest way to check the 'ReqIF_Export.reqifz' is to import it into [ReqIF S
 ### EA
 
 ![](images/ReqIf_Export_Example_Do.png)
+
+### Tagged Value Types
+
+For Enums you need to define Tagged Value Types:
+
+* Ribbon: Configure, UML Types
+* Tagged Value Types
+
+![](images/ReqIf_Export_Example_TaggedValueTypes.png)
+
 
 ## Approach
 
