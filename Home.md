@@ -5,6 +5,7 @@ New:
 * [ReqIF Roundtrip](ReqIF_Roundtrip)
 * [ReqIF Export](ReqIF_Export) 
 * [ReqIF Export Tutorial](ReqIF_Export_Tutorial)
+* [ReqIF Import Tutorial](ReqIF_Import_Tutorial)
 
 Requirements from DOORS & co via [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/). 
 
