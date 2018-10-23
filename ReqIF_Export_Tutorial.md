@@ -69,14 +69,14 @@ The example you find in 'Resource/':
 * [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
 * [Doors_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz)
 
-will follow as soon as it's available.
 
 ````xml
           "Name"            :  "1. My ReqIF Import specification",
           "Description"     :  "Test",
           "ListNo"          :  "1", 
           "InputFile"       :  "c:/Temp/ReqIF/import.reqifz" ,
-          "PackageGuidList"     :  ["{7F7F8105-33AE-461c-A408-7204A88C2DC9},  "StereotypeDependency": "satisfy","],
+          "PackageGuidList"     :  ["{3EF72685-0CE0-469f-B82B-4267E494FAE4}","{A6D555F6-7812-40bf-8150-EFD71F6A3121}"],  
+          "StereotypeDependency": "satisfy",
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
           "ImportType"      :  "DoorsReqIF",

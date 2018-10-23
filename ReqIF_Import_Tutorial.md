@@ -82,7 +82,6 @@ The example you find in 'Resource/':
 * [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
 * [Doors_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz)
 
-will follow as soon as it's available.
 
 ````xml
           "Name"            :  "1. My ReqIF Import specification",
