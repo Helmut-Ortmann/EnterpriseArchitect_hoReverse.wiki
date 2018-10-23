@@ -21,7 +21,7 @@ If you have experiences or advice, don't hesitate to contact me.
 
 ### GUID
 
-You need to insert the EA Package GUID of the Specification/Module into the Import/Export -Specification (ExportModule1, ModuleA, ModuleB respectively).
+You need to insert the EA Package GUID (e.g. {3EF72685-0CE0-469f-B82B-4267E494FAE4}) of the Specification/Module into the Import/Export -Specification (ExportModule1, ModuleA, ModuleB respectively). You get the Package GUID by:
 
 EA Projekt-Browser, Select Package, Right Click, Copy / Paste, Copy Node GUID to Clipboard
 
