@@ -101,7 +101,7 @@ will follow as soon as it's available.
           "Description"     :  "My ReqIF Export specification",
           "ListNo"          :  "2",
           "ExportFile"       :  "c:/Temp/ReqIF/export.reqifz" ,
-          "PackageGuidList" :  ["{0EB03D0A-CB11-49a4-895B-422876EFB567}"],
+          "PackageGuidList" :  ["{B408F6F3-A1F9-47f7-8AD4-CBE2284627D1}"],
           "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
           "StereotypeDependency": "satisfy",
