@@ -134,7 +134,7 @@ Add or edit c:/users/<user>/AppData/Roaming/ho/hoReverse/settings.json an entry 
 The example you find in 'Resource/':
 
 * [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
-* [Doors_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Export.reqifz)
+* Result: [Doors_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Export.reqifz)
 
 Add or edit settings.json an entry behind:  
 

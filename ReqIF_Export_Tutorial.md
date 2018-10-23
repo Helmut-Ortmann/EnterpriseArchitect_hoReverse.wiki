@@ -118,7 +118,7 @@ Add or edit c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an ent
 ## Export Specification
 
 * [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
-* [Doors_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Export.reqifz)
+* Result: [Doors_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Export.reqifz)
 
 Add or edit c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an entry behind:  
 
