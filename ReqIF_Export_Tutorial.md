@@ -30,8 +30,10 @@ hoRverse, File, Settings, ReqIF,....
 
 You may need to configure the extension *.json to your favorite editor.
 
+or Edit
+
 ```json
-c:\users\&lt;user>\AppData\Roaming\ho\hoReverse\Settings.json
+c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/Settings.json
 ````
 
 ### Result 

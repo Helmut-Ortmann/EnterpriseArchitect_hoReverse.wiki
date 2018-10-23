@@ -91,6 +91,7 @@ Add or edit settings.json an entry behind:
 ````
 
 ````xml
+    {
           "Name"            :  "1. My ReqIF Import specification",
           "Description"     :  "My Tutorial ReqIF Import specification",
           "ListNo"          :  "1", 
@@ -106,6 +107,7 @@ Add or edit settings.json an entry behind:
           "AttrNotes"       :  "ReqIF.Text",
           "AliasList"       :  ["ReqIF.ForeignID"],
           "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/1/"
+    }
 ````
 
 
@@ -124,6 +126,7 @@ Add or edit settings.json an entry behind:
 ````
 
 ````xml
+    {
           "Name"            :  "02: My ReqIF Export specification",
           "Description"     :  "My Tutorial ReqIF Export specification",
           "ListNo"          :  "2",
@@ -135,6 +138,7 @@ Add or edit settings.json an entry behind:
           "ImportType"      :  "DoorsReqIF",
           "StatusNew"       :  "Proposed",
           "EmbeddedFileStorageDictionary" : "c:/Temp/ReqIF/Store/02/"
+    }
 ````
 
 
