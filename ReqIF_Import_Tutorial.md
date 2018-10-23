@@ -19,7 +19,25 @@ If you have experiences or advice, don't hesitate to contact me.
   * See the original made with DOORS [ReqIF_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz) 
     * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
 
-### Result 
+### GUID
+
+You need to insert the EA Package GUID of the Specification/Module into the Import/Export -Specification (ExportModule1, ModuleA, ModuleB respectively).
+
+EA Projekt-Browser, Select Package, Right Click, Copy / Paste, Copy Node GUID to Clipboard
+
+### Change Settings
+
+hoRverse, File, Settings, ReqIF,....
+
+You may need to configure the extension *.json to your favorite editor.
+
+or Edit
+
+```json
+c:/users/<user>/AppData/Roaming/ho/hoReverse/Settings.json
+````
+
+### Result
 
 See in EA:
 
@@ -83,7 +101,7 @@ The example you find in 'Resource/':
 * [Doors_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz)
 
 
-Add or edit settings.json an entry behind:  
+Add or edit c:/users/<user>/AppData/Roaming/ho/hoReverse/settings.json an entry behind:  
 
 ```json
 "Importer":
