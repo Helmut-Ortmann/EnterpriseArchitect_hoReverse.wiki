@@ -18,6 +18,22 @@ If you have experiences or advice, don't hesitate to contact me.
   * See my [ReqIF_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIF_Export.reqifz) with EA
   * Open it in [ReqIF Studio](http://formalmind.com/tools/studio/) if you want to see the details
 
+### GUID
+
+You need to insert the EA Package GUID of the Specification/Module into the Import/Export -Specification (ExportModule1, ModuleA, ModuleB respectively).
+
+EA Projekt-Browser, Select Package, Right Click, Copy / Paste, Copy Node GUID to Clipboard
+
+### Change Settings
+
+hoRverse, File, Settings, ReqIF,....
+
+You may need to configure the extension *.json to your favorite editor.
+
+```json
+c:\users\&lt;user>\AppData\Roaming\ho\hoReverse\Settings.json
+````
+
 ### Result 
 
 The easiest way to check the 'ReqIF_Export.reqifz' is to import it into [ReqIF Studio](https://formalmind.com/tools/studio/).

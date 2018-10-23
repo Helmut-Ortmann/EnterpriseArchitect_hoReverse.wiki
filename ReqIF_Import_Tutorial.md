@@ -83,6 +83,13 @@ The example you find in 'Resource/':
 * [Doors_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz)
 
 
+Add or edit settings.json an entry behind:  
+
+```json
+"Importer":
+  [
+````
+
 ````xml
           "Name"            :  "1. My ReqIF Import specification",
           "Description"     :  "My Tutorial ReqIF Import specification",
@@ -109,6 +116,12 @@ The example you find in 'Resource/':
 * [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
 * [Doors_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Export.reqifz)
 
+Add or edit settings.json an entry behind:  
+
+```json
+"Importer":
+  [
+````
 
 ````xml
           "Name"            :  "02: My ReqIF Export specification",
