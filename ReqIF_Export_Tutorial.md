@@ -99,7 +99,7 @@ Add or edit c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an ent
           "Name"            :  "1. My ReqIF Import specification",
           "Description"     :  "Test",
           "ListNo"          :  "1", 
-          "InputFile"       :  "c:/Temp/ReqIF/import.reqifz" ,
+          "InputFile"       :  "c:/Temp/ReqIF/Doors_import.reqifz" ,
           "PackageGuidList"     :  ["{3EF72685-0CE0-469f-B82B-4267E494FAE4}","{A6D555F6-7812-40bf-8150-EFD71F6A3121}"],  
           "StereotypeDependency": "satisfy",
           "ObjectType"      :  "Requirement",
