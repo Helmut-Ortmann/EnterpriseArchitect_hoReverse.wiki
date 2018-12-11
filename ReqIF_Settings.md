@@ -11,6 +11,9 @@
 | Description  | Description to show for list item in Dialog | "My lovely import list"     | Value  | E,I,R  |
 | Name         | Name to show for list item in Dialog | "My lovely import list"            | Value  | E,I,R  |
 
+
+!!!!not complete!!!!
+
 ## Explanation
 
 ### General
