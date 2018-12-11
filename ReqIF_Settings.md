@@ -5,8 +5,11 @@
 | Name         | Description                           | Example                           | Type  | Impact |
 | ---------    | -----------                           | -------                           | ----  | ------ |
 | AliasList    | Attributes to concatenate to EA Alias | ["ReqIF.ForeignID"]               | List  | I,R    |
+| AllowedOperations | Comma separated list of allowed Operations | "Export, Import,Roundtrip"        | Value  | E,I,R  |
 | AttrNameList | Attributes to concatenate to EA Name  | ["ReqIF.ForeignID","ReqIF.Text"]  | List  | I,R    |
 | AttrNotes    | Attribute to assign to EA Notes       |  "ReqIF.Text"                     | Value | I,R    |
+| Description  | Description to show for list item in Dialog | "My lovely import list"     | Value  | E,I,R  |
+| Name         | Name to show for list item in Dialog | "My lovely import list"            | Value  | E,I,R  |
 
 ## Explanation
 
