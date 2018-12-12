@@ -2,15 +2,22 @@
 
 ## Table
 
-| Name         | Description                           | Example                           | Type  | Impact |
-| ---------    | -----------                           | -------                           | ----  | ------ |
-| AliasList    | Attributes to concatenate to EA Alias | ["ReqIF.ForeignID"]               | List  | I,R    |
-| AllowedOperations | Comma separated list of allowed Operations | "Export, Import,Roundtrip"        | Value  | E,I,R  |
-| AttrNameList | Attributes to concatenate to EA Name  | ["ReqIF.ForeignID","ReqIF.Text"]  | List  | I,R    |
-| AttrNotes    | Attribute to assign to EA Notes       |  "ReqIF.Text"                     | Value | I,R    |
-| Description  | Description to show for list item in Dialog | "My lovely import list"     | Value  | E,I,R  |
-| Name         | Name to show for list item in Dialog | "My lovely import list"            | Value  | E,I,R  |
-
+| Name              | Description                                 | Example                             | Type  | M | Impact |
+| ---------         | -----------                                 | -------                             | ----  | - | ------ |
+| AliasList         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
+| AllowedOperations | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
+| AttrNameList      | Attributes to concatenate to EA Name        | ["ReqIF.ForeignID","ReqIF.Text"]    | List  | x | I,R    |
+| AttrNotes         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I,R    |
+| Description       | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
+| EmbeddedFileStorageDictionary | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Value | x | E,I,R      |
+| InputFile         | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
+| ListNo            | List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
+| Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
+| ObjectType        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
+| RtfNameList       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
+| StatusNew         | The EA status when newly created            | "Proposed"                          | Value | x | I      |
+| PackageGuidList   | List of package GUIDs.                      | ["{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}", "{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}"]| Value |   | E,I,R  |
+| Stereotype        | The EA Stereotype to create                 | ""                                  | Value | x | I      |
 
 !!!!not complete!!!!
 
@@ -29,6 +36,10 @@ Apply the rules for JSON:
 - R Roundtrip
 - E Export
 
+### M Mandatory
+
+- x Mandatory
+
 ### Attribute List
 
 List of ReqIF-Attributes to fill an EA Property like:
@@ -40,6 +51,26 @@ The ReqIF Attributes are concatenated and cut off after 100 characters.
 
 Example:
  "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
+
+### ObjectType
+
+- Requirement
+- DoorsReqIF
+
+### PackageGuidList
+
+To process more than one EA Package with one *.reqifz file. It's a list of Package GUIDs with the optional ReqIF specification id.
+
+- guid GUID of EA-Package
+- spec-id: ReqIf ID of the specification  
+- Examples
+  - Specify package and the ReqIF ID of the specification to import into the package
+    - ["{guid1}=spec_id1","{guid2}=spec_id2",...]
+  - Work for packages in the order of specifications in *.ReqIFZ file
+    - ["{guid1}","{guid2}",...]
+
+
+
 
 
 ## Glossary
