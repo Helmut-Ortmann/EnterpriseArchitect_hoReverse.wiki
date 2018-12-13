@@ -79,6 +79,8 @@ Usually hoReverse maps EA Tagged Values simply to ReqIF Attributes with the same
 
 ## Import Specification
 
+[See Settings](ReqIF_Settings)
+
 The import specification specifies:
 
 - Import

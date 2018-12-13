@@ -2,7 +2,7 @@
 
 ## Table
 
-| Name              | Description                                 | Example                             | Type  | M | Impact |
+| Name              | Description                                 | Example                             | Type  | M | [Impact](#Impact) |
 | ---------         | -----------                                 | -------                             | ----  | - | ------ |
 | AliasList         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
 | AllowedOperations | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
@@ -10,6 +10,7 @@
 | AttrNotes         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I,R    |
 | Description       | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
 | EmbeddedFileStorageDictionary | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Value | x | E,I,R      |
+| [ImportType](#ImportType) | The type to import like "ReqIF" | "DoorsReqIF" or "ReqIF",..       | Value | x | E,I,R      |
 | InputFile         | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
 | ListNo            | List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
@@ -29,6 +30,15 @@ Apply the rules for JSON:
 
 - Value : "Key": "Value"
 - List : "Key": ["Value1", "Value2","Value3"]
+
+### ImportType
+
+The type of document to import:
+
+- DoorsCsv
+- DoorsReqIf
+- ReqIf
+- XmlStruct
 
 ### Impact
 
