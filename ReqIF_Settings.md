@@ -13,14 +13,17 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | Description       | Description to show for list item in Dialog | "My lovely import list"             | Folder | x | E,I,R  |
 | [EmbeddedFileStorageDictionary](#Embedded-File-Storage) | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Folder | x | E,I,R      |
 | [ImportType](#ImportType) | The type to import like "ReqIF" | "DoorsReqIF" or "ReqIF",..       | Value | x | E,I,R      |
-| InputFile         | Description to show for list item in Dialog | "My lovely import list"             | Folder | x | E,I,R  |
+| [InputFile](#Input-File)         | Input file | "c:/temp/MyInputFile.reqifz"             | Folder | x | I  |
+| [ExportFile](#Export-File)         | Export file | "c:/temp/MyexportFile.reqifz"             | Folder | x | E,R  |
 | [ListNo](List-number)| List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
 | [ObjectType](#ObjectType)        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
 | [RtfNameList](#ImportType)       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
 | StatusNew         | The EA status when newly created            | "Proposed"                          | Value | x | I      |
 | [PackageGuidList](#packageguidlist)| List of package GUIDs.                      | ["{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}", "{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}"]| Value |   | E,I,R  |
-| Stereotype        | The EA Stereotype to create                 | ""                                  | Value | x | I      |
+
+| [PrefixTaggedValueTypeList](#Prefix-Tagged-Value-Type-List)     | For each Package of the PackageGuidList you may define a prefix for tagged value | ["Mod1_", "Mod2_"],                                  | List | x | I,R      |
+| [Stereotype](#Stereotype)     | The EA Stereotype to create                 | "Functional Requirement"                                  | Value | x | I      |
 | [UseMariGold](#Use-Mari-Gold)        | Use the free Mari Gold Library to convert XHTML to EA docx   | "true" or "false"                                  | Bool | x | I      |
 
 !!!!not complete!!!!
@@ -39,6 +42,20 @@ Apply the rules for JSON:
 ### Embedded File Storage
 
 The location images and embedded files are stored.
+
+### Input File
+
+Folder of the *.reqifz input file.
+
+- "c:/temp/myFile.reqifz" or
+- "c:\\temp\\myFile.reqifz"
+
+### Export File
+
+Folder of the *.reqifz to output.
+
+- "c:/temp/myExportFile.reqifz" or
+- "c:\\temp\\myExportFile.reqifz"
 
 ### JSON type
 
@@ -84,8 +101,26 @@ Example:
 
 ### ObjectType
 
-- Requirement
-- DoorsReqIF
+The EA Object Type to create. Together with Stereotype you can define arbitrary EA Elements.
+
+- "Requirement"
+- "Class"
+- etc.
+
+### Prefix Tagged Value Type List
+
+If you have defined a package list you can define prefixes for the EA tagged values as a JSON list. Each package is a DOORS Module or ReqIF Specification.
+
+- ["Mod1_", "Mod2_"]
+
+### Stereotype
+
+Together with ObjectType you can define arbitrary EA Elements.
+
+The EA Stereotype of the EA object to create.
+
+- "MyStereotype"
+- etc.
 
 ### PackageGuidList
 
@@ -101,8 +136,8 @@ To process more than one EA Package with one *.reqifz file. It's a list of Packa
 
 ### Use Mari Gold
 
-- true use the free Mari Gold to convert XHTML to EA docx
-- false use the commercial Sautin library to convert XHTML to EA rtf
+- "true" use the free Mari Gold to convert XHTML to EA docx
+- "false" use the commercial Sautin library to convert XHTML to EA rtf
 
 ## Glossary
 
