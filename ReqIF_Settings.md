@@ -1,6 +1,6 @@
 # ReqIF Settings
 
-You find the settings in Settings.Json, typically in 'c:\users\&lt;user>\Roaming\ho\hoReverse'. With Help, About you can see your path.
+You find the settings in Settings.Json, typically in 'c:\users\<user>\Roaming\ho\hoReverse'. With Help, About you can see your path.
 
 
 ## Overview 
