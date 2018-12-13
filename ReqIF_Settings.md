@@ -2,7 +2,7 @@
 
 ## Table
 
-| Name              | Description                                 | Example                             | [Type](#json-tpe)  | [M](#m-mandatory) | [Impact](#Impact) |
+| Name              | Description                                 | Example                             | [Type](#json-type)  | [M](#m-mandatory) | [Impact](#Impact) |
 | ---------         | -----------                                 | -------                             | ----  | - | ------ |
 | AliasList         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
 | AllowedOperations | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
@@ -35,7 +35,7 @@ Apply the rules for JSON:
 
 - List
 - Value
-- Dictionary
+- Dictionary ("c:/temp/myFile.reqifz" or "c:\\temp\\myFile.reqifz")
 
 ### ImportType
 
@@ -54,7 +54,8 @@ The type of document to import:
 
 ### M Mandatory
 
-- x Mandatory
+- 'x' Mandatory
+- ' ' Optional
 
 ### Attribute List
 
