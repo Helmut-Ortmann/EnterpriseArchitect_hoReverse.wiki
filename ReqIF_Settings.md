@@ -24,6 +24,9 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | [PrefixTaggedValueTypeList](#Prefix-Tagged-Value-Type-List)     | For each Package of the PackageGuidList you may define a prefix for tagged value | ["Mod1_", "Mod2_"] | List | x | I,R |
 | [Stereotype](#Stereotype)     | The EA Stereotype to create                 | "Functional Requirement"                                  | Value | x | I      |
 | [UseMariGold](#Use-Mari-Gold)        | Use the free Mari Gold Library to convert XHTML to EA docx   | "true" or "false"                                  | Bool | x | I      |
+| [WriteAttrNameList](#WriteAttrNameList)        | For Roundtrip the attributes hoReverse updates in *.reqifz   | ["CommentState", "CommentText"]  | List | x | R      |
+
+
 
 !!!!not complete!!!!
 
@@ -137,6 +140,13 @@ To process more than one EA Package with one *.reqifz file. It's a list of Packa
 
 - "true" use the free Mari Gold to convert XHTML to EA docx
 - "false" use the commercial Sautin library to convert XHTML to EA rtf
+
+### WriteAttrNameList
+
+For Roundtrip the list of Attribute Names that will be written by EA. Typically these are:
+
+- CommentState (Enumeration)
+- CommentText (String)
 
 ## Glossary
 
