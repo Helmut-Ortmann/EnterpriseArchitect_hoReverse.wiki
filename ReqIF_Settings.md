@@ -1,15 +1,15 @@
 # ReqIF Settings
 
-You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roaming\ho\hoReverse'. With Help, About you can see your path.
+You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roaming\ho\hoReverse'. With 'Help, About' you can see the path to Settings.json and much more.
 
 
 ## Overview 
 
 | Name              | Description                                 | Example                             | [Type](#json-type)  | [M](#m-mandatory) | [Impact](#Impact) |
 | ---------         | -----------                                 | -------                             | ----  | - | ------ |
-| AliasList         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
+| [AliasList]](#attribute-list)         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
 | AllowedOperations | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
-| AttrNameList      | Attributes to concatenate to EA Name        | ["ReqIF.ForeignID","ReqIF.Text"]    | List  | x | I,R    |
+| [AttrNameList](#attribute-list)      | Attributes to concatenate to EA Name        | ["ReqIF.ForeignID","ReqIF.Text"]    | List  | x | I,R    |
 | AttrNotes         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I,R    |
 | Description       | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
 | EmbeddedFileStorageDictionary | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Value | x | E,I,R      |
@@ -17,10 +17,10 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | InputFile         | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
 | ListNo            | List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
-| ObjectType        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
-| RtfNameList       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
+| [ObjectType](#ObjectType)        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
+| [RtfNameList](#ImportType)       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
 | StatusNew         | The EA status when newly created            | "Proposed"                          | Value | x | I      |
-| PackageGuidList   | List of package GUIDs.                      | ["{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}", "{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}"]| Value |   | E,I,R  |
+| [PackageGuidList](#packageguidlist)| List of package GUIDs.                      | ["{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}", "{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}"]| Value |   | E,I,R  |
 | Stereotype        | The EA Stereotype to create                 | ""                                  | Value | x | I      |
 
 !!!!not complete!!!!
@@ -66,6 +66,7 @@ List of ReqIF-Attributes to fill an EA Property like:
 
 - Name
 - Alias
+- RtfNameList
 
 The ReqIF Attributes are concatenated and cut off after 100 characters.
 
