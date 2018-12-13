@@ -2,20 +2,19 @@
 
 You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roaming\ho\hoReverse'. With 'Help, About' you can see the path to Settings.json and much more.
 
-
 ## Overview 
 
 | Name              | Description                                 | Example                             | [Type](#json-type)  | [M](#m-mandatory) | [Impact](#Impact) |
 | ---------         | -----------                                 | -------                             | ----  | - | ------ |
-| [AliasList]](#attribute-list)         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
-| AllowedOperations | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
+| [AliasList](#attribute-list)         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
+| [AllowedOperations](#Allowed-Operations) | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
 | [AttrNameList](#attribute-list)      | Attributes to concatenate to EA Name        | ["ReqIF.ForeignID","ReqIF.Text"]    | List  | x | I,R    |
 | AttrNotes         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I,R    |
-| Description       | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
-| EmbeddedFileStorageDictionary | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Value | x | E,I,R      |
+| Description       | Description to show for list item in Dialog | "My lovely import list"             | Folder | x | E,I,R  |
+| [EmbeddedFileStorageDictionary](#Embedded-File-Storage) | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Folder | x | E,I,R      |
 | [ImportType](#ImportType) | The type to import like "ReqIF" | "DoorsReqIF" or "ReqIF",..       | Value | x | E,I,R      |
-| InputFile         | Description to show for list item in Dialog | "My lovely import list"             | Value | x | E,I,R  |
-| ListNo            | List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
+| InputFile         | Description to show for list item in Dialog | "My lovely import list"             | Folder | x | E,I,R  |
+| [ListNo](List-number)| List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
 | [ObjectType](#ObjectType)        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
 | [RtfNameList](#ImportType)       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
@@ -34,11 +33,17 @@ Apply the rules for JSON:
 - Value : "Key": "Value"
 - List : "Key": ["Value1", "Value2","Value3"]
 
+### List number
+
+### Embedded File Storage
+
+The location images and embedded files are stored.
+
 ### JSON type
 
 - List
 - Value
-- Dictionary ("c:/temp/myFile.reqifz" or "c:\\temp\\myFile.reqifz")
+- Folder/Dictionary ("c:/temp/myFile.reqifz" or "c:\\temp\\myFile.reqifz")
 
 ### ImportType
 
@@ -49,7 +54,9 @@ The type of document to import:
 - ReqIf
 - XmlStruct
 
-### Impact
+### Allowed Operations
+
+#### Impact
 
 - I Import
 - R Roundtrip
@@ -89,10 +96,6 @@ To process more than one EA Package with one *.reqifz file. It's a list of Packa
     - ["{guid1}=spec_id1","{guid2}=spec_id2",...]
   - Work for packages in the order of specifications in *.ReqIFZ file
     - ["{guid1}","{guid2}",...]
-
-
-
-
 
 ## Glossary
 
