@@ -148,6 +148,11 @@ For Roundtrip the list of Attribute Names that will be written by EA. Typically 
 - CommentState (Enumeration)
 - CommentText (String)
 
+For Enumerations you have to define the EA [Tagged Value Types](https://www.sparxsystems.com.au/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html) with the enumeration definition and the same name as the TaggedValue name.
+
+- Enumeration single selection: EA Enumeration
+- Enumeration multiple selection: EA CheckList
+
 ## Glossary
 
 - Attribute (ReqIF) With Attributes a Requirement may contain additional information stored in the Attributes. In EA this are Tagged Values.
