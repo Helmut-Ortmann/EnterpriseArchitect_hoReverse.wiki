@@ -1,6 +1,9 @@
 # ReqIF Settings
 
-## Table
+You find the settings in Settings.Json, typically in 'c:\users\&lt;user>\Roaming\ho\hoReverse'. With Help, About you can see your path.
+
+
+## Overview 
 
 | Name              | Description                                 | Example                             | [Type](#json-type)  | [M](#m-mandatory) | [Impact](#Impact) |
 | ---------         | -----------                                 | -------                             | ----  | - | ------ |
