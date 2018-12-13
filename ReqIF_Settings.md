@@ -2,7 +2,7 @@
 
 ## Table
 
-| Name              | Description                                 | Example                             | Type  | M | [Impact](#Impact) |
+| Name              | Description                                 | Example                             | [Type](#json-tpe)  | [M](#m-mandatory) | [Impact](#Impact) |
 | ---------         | -----------                                 | -------                             | ----  | - | ------ |
 | AliasList         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
 | AllowedOperations | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
@@ -30,6 +30,12 @@ Apply the rules for JSON:
 
 - Value : "Key": "Value"
 - List : "Key": ["Value1", "Value2","Value3"]
+
+### JSON type
+
+- List
+- Value
+- Dictionary
 
 ### ImportType
 
