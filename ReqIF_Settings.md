@@ -21,6 +21,7 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | StatusNew         | The EA status when newly created            | "Proposed"                          | Value | x | I      |
 | [PackageGuidList](#packageguidlist)| List of package GUIDs.                      | ["{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}", "{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}"]| Value |   | E,I,R  |
 | Stereotype        | The EA Stereotype to create                 | ""                                  | Value | x | I      |
+| [UseMariGold](#UseMariGold)        | Use the free MRI Gold library to convert XHTML to EA docx   | "true" or "false"                                  | Bool | x | I      |
 
 !!!!not complete!!!!
 
@@ -96,6 +97,11 @@ To process more than one EA Package with one *.reqifz file. It's a list of Packa
     - ["{guid1}=spec_id1","{guid2}=spec_id2",...]
   - Work for packages in the order of specifications in *.ReqIFZ file
     - ["{guid1}","{guid2}",...]
+
+### Use Mari Gold
+
+- true use the free Mari Gold to convert XHTML to EA docx
+- false use the commercial Sautin library to convert XHTML to EA rtf
 
 ## Glossary
 
