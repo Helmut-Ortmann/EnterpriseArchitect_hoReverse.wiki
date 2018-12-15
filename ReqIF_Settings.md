@@ -5,7 +5,7 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 ## Overview
 
 | Name              | Description                                 | Example                             | [Type](#json-type)  | [M](#m-mandatory) | [Impact](#Impact) |
-| ---------         | -----------                                 | -------                             | ----  | - | ------ |
+| ---------         | --------------------------------------------| -------                             | ----  | - | ------ |
 | [AliasList](#attribute-list)         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
 | [AllowedOperations](#Allowed-Operations) | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
 | [AttrNameList](#attribute-list)      | Attributes to concatenate to EA Name        | ["ReqIF.ForeignID","ReqIF.Text"]    | List  | x | I,R    |
