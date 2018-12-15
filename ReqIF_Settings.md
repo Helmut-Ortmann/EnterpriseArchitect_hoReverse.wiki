@@ -170,8 +170,8 @@ The EA Stereotype of the EA object to create.
 
 ### Use Mari Gold
 
-- "true" use the free Mari Gold to convert XHTML to EA docx
-- "false" use the commercial Sautin library to convert XHTML to EA rtf
+- "true" use the free [Mari Gold](https://github.com/kannan-ar/MariGold.OpenXHTML) to convert XHTML to EA docx
+- "false" use the commercial [Sautin library](https://sautinsoft.com/products/html-to-rtf/index.php) to convert XHTML to EA rtf
 
 ### Validate ReqIF
 
