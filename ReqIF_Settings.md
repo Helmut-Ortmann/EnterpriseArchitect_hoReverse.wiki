@@ -9,13 +9,13 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | [AliasList](#attribute-list)         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
 | [AllowedOperations](#Allowed-Operations) | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
 | [AttrNameList](#attribute-list)      | Attributes to concatenate to EA Name        | ["ReqIF.ForeignID","ReqIF.Text"]    | List  | x | I,R    |
-| [AttrNotes](AttrNotes)         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I    |
+| [AttrNotes](#AttrNotes)         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I    |
 | Description       | Description to show for list item in Dialog | "My lovely import list"             | Folder | x | E,I,R  |
 | [EmbeddedFileStorageDictionary](#Embedded-File-Storage-Directory) | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Folder | x | E,I,R      |
 | [ImportType](#ImportType) | The type to import like "ReqIF" | "DoorsReqIF" or "ReqIF",..       | Value | x | E,I,R      |
 | [InputFile](#Input-File)         | Input file | "c:/temp/MyInputFile.reqifz"             | Folder | x | I  |
 | [ExportFile](#Export-File)         | Export file | "c:/temp/MyexportFile.reqifz"             | Folder | x | E,R  |
-| [ListNo](List-Number)| List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
+| [ListNo](#List-Number)| List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
 | [ObjectType](#ObjectType)        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
 | [RoundtripFile](#Roundtrip-File)         | Roundtrip file | "c:/temp/MyInputFileExport.reqifz"             | Folder |  | R  |
