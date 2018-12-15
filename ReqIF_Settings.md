@@ -2,7 +2,7 @@
 
 You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roaming\ho\hoReverse'. With 'Help, About' you can see the path to Settings.json and much more.
 
-## Overview 
+## Overview
 
 | Name              | Description                                 | Example                             | [Type](#json-type)  | [M](#m-mandatory) | [Impact](#Impact) |
 | ---------         | -----------                                 | -------                             | ----  | - | ------ |
@@ -15,7 +15,7 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | [ImportType](#ImportType) | The type to import like "ReqIF" | "DoorsReqIF" or "ReqIF",..       | Value | x | E,I,R      |
 | [InputFile](#Input-File)         | Input file | "c:/temp/MyInputFile.reqifz"             | Folder | x | I  |
 | [ExportFile](#Export-File)         | Export file | "c:/temp/MyexportFile.reqifz"             | Folder | x | E,R  |
-| [ListNo](List-number)| List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
+| [ListNo](List-Number)| List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
 | [ObjectType](#ObjectType)        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
 | [RoundtripFile](#Roundtrip-File)         | Roundtrip file | "c:/temp/MyInputFileExport.reqifz"             | Folder |  | R  |
@@ -28,7 +28,6 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | [UseMariGold](#Use-Mari-Gold)        | Use the free Mari Gold Library to convert XHTML to EA docx   | "true" or "false"                                  | Bool | x | I      |
 | [Validate ReqIF](#Validate-ReqIF)        | Use "ValidateReqIF": "true" to validate and get reasonable error messages for a *.ReqIFZ file.   | "true" or "false"                                  | Bool |  | I      |
 | [WriteAttrNameList](#WriteAttrNameList)        | For Roundtrip the attributes hoReverse updates in *.reqifz   | ["CommentState", "CommentText"]  | List | x | R      |
-
 
 ## Explanation
 
