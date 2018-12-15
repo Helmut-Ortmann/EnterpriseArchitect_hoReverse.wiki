@@ -19,7 +19,7 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
 | [ObjectType](#ObjectType)        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
 | [RoundtripFile](#Roundtrip-File)         | Roundtrip file | "c:/temp/MyInputFileExport.reqifz"             | Folder |  | R  |
-| [RtfNameList](#ImportType)       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
+| [RtfNameList](#Attribute-List)       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
 | [StatusNew](#Staus-New)         | The EA element (e.g. Requirement) status when newly created            | "Proposed"                          | Value | x | I      |
 | [PackageGuidList](#packageguidlist)| List of package GUIDs.                      | ["{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}", "{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}"]| Value |   | E,I,R  |
 | [PrefixTaggedValueTypeList](#Prefix-Tagged-Value-Type-List)     | For each Package of the PackageGuidList you may define a prefix for tagged value | ["Mod1_", "Mod2_"] | List | x | I,R |
