@@ -19,70 +19,71 @@ The ReqIF concept also allows to exchange information [Roundtrip](ReqIF_Roundtri
 
 ## EA Structure
 
-These priciples cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
+These principles cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Export](ReqIF_Export).
 
--  EA Package
-   An EA package is a ReqIF Specification. In Doors you would name it a Formal Module
--  EA Elements are the requirements. Usually, you would use nested Elements to denote the ReqIF hierarchical structure
-   -  EA standard Properties
-     -  Name: ReqIF.Name, the name or short text of the requirements
-     -  Notes: ReqIF.Text, the ReqIF Text in EA specification/note format
-     -  Linked Document: ReqIF.Text, the reqIF Text as *.docx with images and embedded files)
-     -  Alias: Possible mapping to ReqIF attribute via [Import Specification](#import-specification)
-     -  Multiplicity: The ReqIF identifier
-   -  Tagged Values for ReqIF Attributes
-     -  EA Tagged Value Types are used for Enumerations (single-value: Enumeration, multi-value: CheckList)
-     -  If no Tagged Value type exists the content is XHTML formatted
--  Trash Package: A package to move deleted Requirements into to handle existing dependencies and to remove them later
+* EA Package
+  An EA package is a ReqIF Specification. In Doors you would name it a Formal Module
+* EA Elements are the requirements. Usually, you would use nested Elements to denote the ReqIF hierarchical structure
+  * EA standard Properties
+    * Name: ReqIF.Name, the name or short text of the requirements
+    * Notes: ReqIF.Text, the ReqIF Text in EA specification/note format
+    * Linked Document: ReqIF.Text, the reqIF Text as *.docx with images and embedded files)
+    * Alias: Possible mapping to ReqIF attribute via [Import Specification](#import-specification)
+    * Multiplicity: The ReqIF identifier
+  * Tagged Values for ReqIF Attributes
+    * EA Tagged Value Types are used for Enumerations (single-value: Enumeration, multi-value: CheckList)
+    * If no Tagged Value type exists the content is XHTML formatted
+* Trash Package: A package to move deleted Requirements into to handle existing dependencies and to remove them later
 
 ## Workflow
 
 hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of ReqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) by sending the EA-GUID of the EA model element to your requirement tool. 
 
 The typical process:
-*  Requirement Tool: Initial export
-*  EA: Initial import 
-*  EA: Update the EA Tagged Values which are intended for roundtrip
-*  EA: Export to your Requirement Tool (ReqIF compatible)
-*  Requirement Tool: Roundtrip import
+
+* Requirement Tool: Initial export
+* EA: Initial import 
+* EA: Update the EA Tagged Values which are intended for roundtrip
+* EA: Export to your Requirement Tool (ReqIF compatible)
+* Requirement Tool: Roundtrip import
 
 ## Formats
 
-*  [RoundTrip/Workflow](ReqIF_Roundtrip)
-*  [Import](ImportExport)
-   *  [ReqIF Import](ReqIf)
-   *  [Structured XML](ImportStructuredXml)
-   *  [DOORS *.csv import](ImportDoorsCsv)
+* [RoundTrip/Workflow](ReqIF_Roundtrip)
+* [Import](ImportExport)
+  * [ReqIF Import](ReqIf)
+  * [Structured XML](ImportStructuredXml)
+  * [DOORS *.csv import](ImportDoorsCsv)
 
 ## Features
 
-*  [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
-*  [RoundTrip/Workflow](ReqIF_Roundtrip)
-*  [Import specification](#import-specification) to easily re-run
-   * Specify import
-   * Specify export / roundtrip
-   * Make groups to import/export a bulk of requirements with one click
-*  Structured/nested [requirements](#example)
-*  Images and formatting in EA 'Linked Docucuments'
-*  Attributes
-   *  per [Requirement](#example)
-   *  per [Module](#module-attributes)
-   *  additional hoReverse extensions
-*  Traceability imported between ReqIF modules
-*  Specify what you [see in EA](#example)
-   * Name (which ReqIF attributes it's constructed of)
-   * Alias (which ReqIF attributes it's constructed of)
-   * LinkedDocument/RTF (which ReqIF attributes it's constructed of)
-   * Notes (which ReqIF attribute it's constructed of) 
-   * [GUID](#glossary) of package (always import in the specified package)
-   * Deleted folder to see deleted requirements
-   * The EA object to create (EA Object Type like 'Requirment' and the &Lt;Stereotype&Gt;)
-   * The ReqIF attributes as EA Tagged Values
-   * [Traceability](#module-traceability) stereotype for imported traceability
-*  Embedded ReqIF files are stored with the EA Requirement as EA Files.
-   *   DOORS: *.ole files and if *.pdf/*.wmf converted to their type
-   *   [Search to find embedded files](#find-embedded-files)
-*  Add-In Search to [show/search nested elements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
+* [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) (Version 1.0, 1.1, 1.2)
+* [RoundTrip/Workflow](ReqIF_Roundtrip)
+* [Import specification](#import-specification) to easily re-run
+  * Specify import
+  * Specify export / roundtrip
+  * Make groups to import/export a bulk of requirements with one click
+* Structured/nested [requirements](#example)
+* Images and formatting in EA 'Linked Docucuments'
+* Attributes
+  * per [Requirement](#example)
+  * per [Module](#module-attributes)
+  * additional hoReverse extensions
+* Traceability imported between ReqIF modules
+* Specify what you [see in EA](#example)
+  * Name (which ReqIF attributes it's constructed of)
+  * Alias (which ReqIF attributes it's constructed of)
+  * LinkedDocument/RTF (which ReqIF attributes it's constructed of)
+  * Notes (which ReqIF attribute it's constructed of) 
+  * [GUID](#glossary) of package (always import in the specified package)
+  * Deleted folder to see deleted requirements
+  * The EA object to create (EA Object Type like 'Requirment' and the &Lt;Stereotype&Gt;)
+  * The ReqIF attributes as EA Tagged Values
+  * [Traceability](#module-traceability) stereotype for imported traceability
+* Embedded ReqIF files are stored with the EA Requirement as EA Files.
+  * DOORS: *.ole files and if *.pdf/*.wmf converted to their type
+  * [Search to find embedded files](#find-embedded-files)
+* Add-In Search to [show/search nested elements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
   
 
 ## Procedure
