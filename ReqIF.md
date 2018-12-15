@@ -105,18 +105,18 @@ The typical process:
 
 hoReverse uses the following EA items to store atrributes:
 
-*  Name  (you can define which ReqIF attributes are combined as Name)
-   *  For DOORS I usually use: Id + Name, limited to 60 characters without control character
-   *  '1284 My Requirement with ID=1284'
-*  Alias (you can define which ReqIF attributes are combined as Alias)
-   *  For DOORS I usually use the DOORS ID
-*  Linked Document to show formatting and graphics
-   *  Usually Text or Heading, you can define which ReqIF attributes are combined as Alias
-*  Motes (you can define which ReqIF attribute is used as Notes)
-*  Multiplicity (50 character long which holds the unique identifier)
-*  TaggedValues 
-   *  The ReqIF attributes
-*  EA Property status when newly created
+* Name  (you can define which ReqIF attributes are combined as Name)
+  * For DOORS I usually use: Id + Name, limited to 60 characters without control character
+  * '1284 My Requirement with ID=1284'
+* Alias (you can define which ReqIF attributes are combined as Alias)
+  * For DOORS I usually use the DOORS ID
+* Linked Document to show formatting and graphics
+  * Usually Text or Heading, you can define which ReqIF attributes are combined as Alias
+* Motes (you can define which ReqIF attribute is used as Notes)
+* Multiplicity (50 character long which holds the unique identifier)
+* TaggedValues
+  * The ReqIF attributes
+* EA Property status when newly created
 
 [See Import Specification](#import-specification)
 
@@ -132,13 +132,12 @@ hoReverse stores the module attributes as Tagged Values. [See](#module-attribute
 
 hoReverse reads the ReqIF imported traceabilities and:
 
--  Makes/maintain dependencies between the requirements  
-   -  Uses the configured <<Stereotype>> for the Dependency Connector
-
+* Makes/maintain dependencies between the requirements  
+  * Uses the configured &lt;&lt;Stereotype>> for the Dependency Connector
 
 ## Pictures
 
-### Example
+### Example pictures
 
 ![](images/ReqIfExample.png)
 
@@ -160,10 +159,8 @@ Because EA handles sorting in Matrixes by itself, I see no good way to reflect t
 
 A workaround is to use EA ModelViews (Artifact) and the (modified) [EA Add-In Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements) 'hoReverse.AddInSearchObjectsNested'.
 
-
-
-
 ### Menu Do
+
 ![](images/ReqIfMenu.png)
 
 ### Show/Search nested elements
@@ -187,12 +184,12 @@ For details see the description in [hoTools](https://github.com/Helmut-Ortmann/E
 
 hoReverse visualizes most ReqIF columns as EA [Tagged Values](#tagged-value-types) of type string. For Enumerations:
 
-- single value or 
-- multi value 
+* single value or
+* multi value
 
 hoReverse uses EA [Tagged Value Types](#tagged-value-types) for easy visualization and editing. It's possible to define module specifiy prefixes for Tagged Values.
 
-hoReverse generates the required [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html). 
+hoReverse generates the required [TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html).
 
 hoReverse converts the ReqIF Attribute type into EA [Tagged Value Types](#tagged-value-types) / [SPARX EA TaggedValue Types](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html):
 
@@ -206,7 +203,7 @@ Standard for all not explicitly supported types. hoReverse tries to convert XHTM
 
 ![](images/EaTvEnumeration.png)
 
-#### Input & Visualization 
+#### Input & Visualization
 
 ![](images/ReqIFEnumRoundtrip.png)
 
@@ -221,11 +218,14 @@ hoReverse uses Tagged Value Types to ease visualization and editing of special t
 
 ## Import Specification
 
+See: [Settings Import, Roundtrip, Export](ReqIF_Settings)
+
 The import specification specifies:
--  Import
--  [Roundtrip](ReqIF_Roundtrip)
--  Grouping of imports/roundtrips
--  Mapping of columns betweem EA and the Requirement Tool.
+
+* Import
+* [Roundtrip](ReqIF_Roundtrip)
+* Grouping of imports/roundtrips
+* Mapping of columns betweem EA and the Requirement Tool.
 
 You can edit the [Import Specification](#specify-import-specification) in Settings.json , chapter "Importer".
 
@@ -281,21 +281,22 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
 
 ## Example
 
+* [Settings Import, Roundtrip, Export](ReqIF_Settings)
+
 Tested with ReqIF Studio and DOORS.
 
-
-```
+```json
 {
           "Name"            :  "13. Roundtrip 'RoundTrip_Arch.reqifz'",
           "Description"     :  "Roundtrip with DOORS",
-          "ListNo"          :  "13", 
+          "ListNo"          :  "13",
           "InputFile"       :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/RoundTrip_Arch.reqifz" ,
           "ExportFile"      :  "c:/hoData/Projects/00Current/Veoneer/ReqIF/RoundTrip_ArchExport.reqifz" ,
           "PackageGuidList" :  ["{F199A750-C7BF-4625-A95D-F4C1AF8E4900}","{157D337C-13BB-4fc0-AA10-79F0A7587C99}" ],
           "PrefixTaggedValueTypeList": ["ArchA_", "ArchB_"],
-          "ObjectType"      :  "Requirement", 
+          "ObjectType"      :  "Requirement",
           "Stereotype"      :  "",
-          "ImportType"      :  "DoorsReqIF", 
+          "ImportType"      :  "DoorsReqIF",
           "StatusNew"       :  "Proposed",
           "StatusChanged"   :  "None",
           "RtfNameList"     :  ["ReqIF.Text"],
@@ -314,7 +315,7 @@ Tested with ReqIF Studio and DOORS.
 
 Select the package with requirements and run the Search. It shows you all Requirements with stored embedded files.
 
-```
+```sql
 select o.ea_guid as CLASSGUID, o.object_type as CLASSTYPE, pkg.name As[Package], o.name As [Requirement], f.FileName as [File Name] 
          from (t_object o
          inner join t_objectfiles f on o.object_id = f.object_id)
@@ -343,8 +344,8 @@ order by 3,4
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 * [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+* [Settings Import, Roundtrip, Export](ReqIF_Settings)
 * [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
-
 
 ## Naming conventiona
 

@@ -9,21 +9,24 @@ You find the settings in Settings.Json, typically in 'c:\users\\&lt;user>\Roamin
 | [AliasList](#attribute-list)         | Attributes to concatenate to EA Alias       | ["ReqIF.ForeignID"]                 | List  |   | I,R    |
 | [AllowedOperations](#Allowed-Operations) | Comma separated list of allowed Operations  | "Export, Import,Roundtrip"          | Value |   | E,I,R  |
 | [AttrNameList](#attribute-list)      | Attributes to concatenate to EA Name        | ["ReqIF.ForeignID","ReqIF.Text"]    | List  | x | I,R    |
-| AttrNotes         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I,R    |
+| [AttrNotes](AttrNotes)         | Attribute to assign to EA Notes             |  "ReqIF.Text"                       | Value |   | I    |
 | Description       | Description to show for list item in Dialog | "My lovely import list"             | Folder | x | E,I,R  |
-| [EmbeddedFileStorageDictionary](#Embedded-File-Storage) | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Folder | x | E,I,R      |
+| [EmbeddedFileStorageDictionary](#Embedded-File-Storage-Directory) | The directory to store embedded images and file | "c:/Temp/ReqIF/Store/24/" | Folder | x | E,I,R      |
 | [ImportType](#ImportType) | The type to import like "ReqIF" | "DoorsReqIF" or "ReqIF",..       | Value | x | E,I,R      |
 | [InputFile](#Input-File)         | Input file | "c:/temp/MyInputFile.reqifz"             | Folder | x | I  |
 | [ExportFile](#Export-File)         | Export file | "c:/temp/MyexportFile.reqifz"             | Folder | x | E,R  |
 | [ListNo](List-number)| List number. Same list number are processed in one step | "11"                    | Value | x | E,I,R  |
 | Name              | Name to show for list item in Dialog        | "My lovely import list"             | Value | x | E,I,R  |
 | [ObjectType](#ObjectType)        | The EA ObjectType to create                 | "Requirement"                       | Value | x | I      |
+| [RoundtripFile](#Roundtrip-File)         | Roundtrip file | "c:/temp/MyInputFileExport.reqifz"             | Folder |  | R  |
 | [RtfNameList](#ImportType)       | The ReqIF Atribute list for the rtf/docx text in EA | ["Object Text"]             | Value | x | I      |
 | StatusNew         | The EA status when newly created            | "Proposed"                          | Value | x | I      |
 | [PackageGuidList](#packageguidlist)| List of package GUIDs.                      | ["{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}", "{4A61F344-65CB-4a5f-B93C-9E6A7F4FF0E6}"]| Value |   | E,I,R  |
 | [PrefixTaggedValueTypeList](#Prefix-Tagged-Value-Type-List)     | For each Package of the PackageGuidList you may define a prefix for tagged value | ["Mod1_", "Mod2_"] | List | x | I,R |
+| [SpecHandlingType](#Spec-Handling-Type)     | How to handle the EA Specification (Notes  and/or Linked Document)                 | "MixedMode"                                  | Enum |  | I      |
 | [Stereotype](#Stereotype)     | The EA Stereotype to create                 | "Functional Requirement"                                  | Value | x | I      |
 | [UseMariGold](#Use-Mari-Gold)        | Use the free Mari Gold Library to convert XHTML to EA docx   | "true" or "false"                                  | Bool | x | I      |
+| [Validate ReqIF](#Validate-ReqIF)        | Use "ValidateReqIF": "true" to validate and get reasonable error messages for a *.ReqIFZ file.   | "true" or "false"                                  | Bool |  | I      |
 | [WriteAttrNameList](#WriteAttrNameList)        | For Roundtrip the attributes hoReverse updates in *.reqifz   | ["CommentState", "CommentText"]  | List | x | R      |
 
 
@@ -38,55 +41,15 @@ Apply the rules for JSON:
 
 - Value : "Key": "Value"
 - List : "Key": ["Value1", "Value2","Value3"]
-
-### List number
-
-### Embedded File Storage
-
-The location images and embedded files are stored.
-
-### Input File
-
-Folder of the *.reqifz input file.
-
-- "c:/temp/myFile.reqifz" or
-- "c:\\temp\\myFile.reqifz"
-
-### Export File
-
-Folder of the *.reqifz to output.
-
-- "c:/temp/myExportFile.reqifz" or
-- "c:\\temp\\myExportFile.reqifz"
-
-### JSON type
-
-- Bool ("true" or "false")
-- List (["Value1", "Value2", "Value3",..])
-- Value ("Value")
-- Folder/Dictionary ("c:/temp/myFile.reqifz" or "c:\\temp\\myFile.reqifz")
-
-### ImportType
-
-The type of document to import:
-
-- DoorsCsv
-- DoorsReqIf
-- ReqIf
-- XmlStruct
+- Enum : "Key": "EnumerationValue"
 
 ### Allowed Operations
 
-#### Impact
+Enum with the allowed operations on ReqIF files:
 
-- I Import
-- R Roundtrip
-- E Export
-
-### M Mandatory
-
-- 'x' Mandatory
-- ' ' Optional
+- Export
+- Import
+- Roundtrip
 
 ### Attribute List
 
@@ -101,27 +64,67 @@ The ReqIF Attributes are concatenated and cut off after 100 characters.
 Example:
  "AttrNameList"    :  ["ReqIF.ForeignID", "ReqIF.Chaptername", "ReqIF.Text"],
 
+### AttrNotes
+
+The ReqIF Attribute to fil the EA Notes field. Usually "Text".
+
+
+### Embedded File Storage Directory
+
+The location images and embedded files are stored.
+
+### Export File
+
+Folder of the *.reqifz to output.
+
+- "c:/temp/myExportFile.reqifz" or
+- "c:\\temp\\myExportFile.reqifz"
+
+#### Impact
+
+- I Import
+- R Roundtrip
+- E Export
+
+### ImportType
+
+The type of document to import:
+
+- DoorsCsv
+- DoorsReqIf
+- ReqIf
+- XmlStruct
+
+### Input File
+
+Folder of the *.reqifz input file.
+
+- "c:/temp/myFile.reqifz" or
+- "c:\\temp\\myFile.reqifz"
+
+### JSON type
+
+- Bool ("true" or "false")
+- List (["Value1", "Value2", "Value3",..])
+- Value ("Value")
+- Enumeration, same as value
+- Folder/Dictionary ("c:/temp/myFile.reqifz" or "c:\\temp\\myFile.reqifz")
+
+### List Number
+
+Elements with the same List numer are handled with one dialog. This is in easy way to import, export, or roundtrip a lot of files/specifications.
+
+### M Mandatory
+
+- 'x' Mandatory
+- ' ' Optional
+
 ### ObjectType
 
 The EA Object Type to create. Together with Stereotype you can define arbitrary EA Elements.
 
 - "Requirement"
 - "Class"
-- etc.
-
-### Prefix Tagged Value Type List
-
-If you have defined a package list you can define prefixes for the EA tagged values as a JSON list. Each package is a DOORS Module or ReqIF Specification.
-
-- ["Mod1_", "Mod2_"]
-
-### Stereotype
-
-Together with ObjectType you can define arbitrary EA Elements.
-
-The EA Stereotype of the EA object to create.
-
-- "MyStereotype"
 - etc.
 
 ### PackageGuidList
@@ -136,10 +139,51 @@ To process more than one EA Package with one *.reqifz file. It's a list of Packa
   - Work for packages in the order of specifications in *.ReqIFZ file
     - ["{guid1}","{guid2}",...]
 
+### Prefix Tagged Value Type List
+
+If you have defined a package list you can define prefixes for the EA tagged values as a JSON list. Each package is a DOORS Module or ReqIF Specification.
+
+- ["Mod1_", "Mod2_"]
+
+### Roundtrip file
+
+Path to the exported roundtrip file. The default is input file with the extention 'Export'
+
+### Spec Handling Type
+
+Enum to specify how to handle the ReqIF Text:
+
+- MixedMode (default):   Export: Use Linked Document if available, Import: Fill both: Linkend Document and Notes
+- OnlyLinkedDocument
+- OnlyNotes
+
+### Stereotype
+
+Together with ObjectType you can define arbitrary EA Elements.
+
+The EA Stereotype of the EA object to create.
+
+- "MyStereotype"
+- etc.
+
 ### Use Mari Gold
 
 - "true" use the free Mari Gold to convert XHTML to EA docx
 - "false" use the commercial Sautin library to convert XHTML to EA rtf
+
+### Validate ReqIF
+
+Bool to validate the ReqIF. Use "ValidateReqIF": "true" to validate and get reasonable error messages for a *.ReqIFZ file.
+
+- true
+- false
+
+### Verbosity Type
+
+Enum to define the level of verbosity:
+
+- Silent (default) // Ignore false OLE, etc.
+- Verbose
 
 ### WriteAttrNameList
 

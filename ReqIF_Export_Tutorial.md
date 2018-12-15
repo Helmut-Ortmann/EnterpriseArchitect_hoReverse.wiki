@@ -26,6 +26,8 @@ EA Projekt-Browser, Select Package, Right Click, Copy / Paste, Copy Node GUID to
 
 ### Change Settings
 
+See: [Settings Import, Roundtrip, Export](ReqIF_Settings)
+
 hoRverse, File, Settings, ReqIF,....
 
 You may need to configure the extension *.json to your favorite editor.
@@ -36,7 +38,7 @@ or Edit
 c:/users/<user>/AppData/Roaming/ho/hoReverse/Settings.json
 ````
 
-### Result 
+### Result
 
 The easiest way to check the 'ReqIF_Export.reqifz' is to import it into [ReqIF Studio](https://formalmind.com/tools/studio/).
 
@@ -55,10 +57,10 @@ For Enums you need to define Tagged Value Types:
 
 ![](images/ReqIf_Export_Example_TaggedValueTypes.png)
 
-
 ## Approach
 
-The general approach is to import from your beloved Requirement Tool and see how hoReverse converts it into EA and its 
+The general approach is to import from your beloved Requirement Tool and see how hoReverse converts it into EA and its:
+
 * Tagged Values
 * TaggedValue types for enums
 * Linked Documents
@@ -79,6 +81,8 @@ The general approach is to import from your beloved Requirement Tool and see how
 * DOORS: Import
 
 ## Import Specification
+
+See: - [Settings Import, Roundtrip, Export](ReqIF_Settings)
 
 Example:
 
@@ -117,6 +121,8 @@ Add or edit c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an ent
 
 ## Export Specification
 
+See: - [Settings Import, Roundtrip, Export](ReqIF_Settings)
+
 * [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
 * Result: [Doors_Export.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Export.reqifz)
 
@@ -143,7 +149,6 @@ Add or edit c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an ent
     }
 ````
 
-
 ## References
 
 * [ReqIF](ReqIF)
@@ -159,8 +164,8 @@ Add or edit c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an ent
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 * [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+* [Settings Import, Roundtrip, Export](ReqIF_Settings)
 * [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
-
 
 ## Naming conventiona
 

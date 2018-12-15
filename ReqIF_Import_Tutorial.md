@@ -27,6 +27,8 @@ EA Projekt-Browser, Select Package, Right Click, Copy / Paste, Copy Node GUID to
 
 ### Change Settings
 
+See: - [Settings Import, Roundtrip, Export](ReqIF_Settings)
+
 hoRverse, File, Settings, ReqIF,....
 
 You may need to configure the extension *.json to your favorite editor.
@@ -51,7 +53,6 @@ See in EA:
   * Tagged Values 
 * Generated Tagged Value Types for enums (single value or multiple values)
 
-
 ![](images/ReqIf_Import_Example_Studio.png)
 
 ### EA
@@ -67,13 +68,12 @@ For Enums you need to define Tagged Value Types:
 * Ribbon: Configure, UML Types
 * Tagged Value Types
 
-
 ![](images/ReqIf_Export_Example_TaggedValueTypes.png)
-
 
 ## Approach
 
-The general approach is to import from your beloved Requirement Tool and see how hoReverse converts it into EA and its 
+The general approach is to import from your beloved Requirement Tool and see how hoReverse converts it into EA and its
+
 * Tagged Values
 * TaggedValue types for enums
 * Linked Documents
@@ -95,13 +95,14 @@ The general approach is to import from your beloved Requirement Tool and see how
 
 ## Import Specification
 
+See: [Settings Import, Roundtrip, Export](ReqIF_Settings)
+
 The example you find in 'Resource/':
 
 * [EA Repository](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/ReqIfTutorial.eapx)
 * [Doors_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz)
 
-
-Add or edit c:/users/<user>/AppData/Roaming/ho/hoReverse/settings.json an entry behind:  
+Add or edit c:/users//&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an entry behind:  
 
 ```json
 "Importer":
@@ -128,8 +129,9 @@ Add or edit c:/users/<user>/AppData/Roaming/ho/hoReverse/settings.json an entry 
     }
 ````
 
-
 ## Export Specification
+
+See: - [Settings Import, Roundtrip, Export](ReqIF_Settings)
 
 The example you find in 'Resource/':
 
@@ -159,7 +161,6 @@ Add or edit settings.json an entry behind:
     }
 ````
 
-
 ## References
 
 * [ReqIF](ReqIF)
@@ -175,8 +176,8 @@ Add or edit settings.json an entry behind:
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 * [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+* [Settings Import, Roundtrip, Export](ReqIF_Settings)
 * [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
-
 
 ## Naming conventiona
 

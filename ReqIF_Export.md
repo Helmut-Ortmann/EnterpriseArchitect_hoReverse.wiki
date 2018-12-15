@@ -164,6 +164,8 @@ You can edit the [Export Specification](#export-specification) in Settings.json 
 
 ## Example
 
+See: [Settings Import, Roundtrip, Export](ReqIF_Settings)
+
 Export three packages as ReqIF Module/Specification Tested with:
 
 - Linked Documents and Notes as main requirement part
@@ -223,6 +225,7 @@ order by 3,4
 - [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 - [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
+- [Settings Import, Roundtrip, Export](ReqIF_Settings)
 - [Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html)
 
 ## Naming conventiona
