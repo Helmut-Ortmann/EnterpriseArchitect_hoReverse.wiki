@@ -98,6 +98,9 @@ Usually hoReverse maps EA Tagged Values simply to ReqIF Attributes with the same
       *  = EA.Author
       *  = EA.Created
       *  = EA.Modified
+      *  = EA.Name
+      *  = EA.Type
+      *  = EA.Stereotype
   
 ## Export Specification
 
@@ -139,9 +142,16 @@ You can edit the [Export Specification](#export-specification) in Settings.json 
   //                    - ReqIF.Text  (default: Linked Document, Notes)
   //                    - ReqIF.ForeignID (default: EA.GUID)
   //                    - EA.LinkedDocument
-  //                    - EA.Alias
-  //                    - EA.GUID (GUID of requirement or whatever EA type you use)
-  //                     - EA.Note (EA Notes)
+  //                    - EA.GUID
+  //                    - EA.Created
+  //                    - EA.Modified
+  //                    - EA.Version
+  //                    - EA.Status
+  //                    - EA.Author
+  //                    - EA.Phase
+  //                    - EA.Name
+  //                    - EA.Type
+  //                    - EA.Stereotype
   //
   // - AliasList        List of attribute names to import into the EA property 'Alias', e.g. ["RequirementID"] or ["ReqIF.ForeignID"]
   // - WriteAttrNameList List of attribue names to export back to the ReqIF file (Implementation of ReqIF Workflow). Only Tagged values of string or xhtml are allowed.
@@ -154,6 +164,9 @@ You can edit the [Export Specification](#export-specification) in Settings.json 
   //                    - EA.Status
   //                    - EA.Author
   //                    - EA.Phase
+  //                    - EA.Name
+  //                    - EA.Type
+  //                    - EA.Stereotype
   // - EmbeddedFileStorageDictionary
   //                    Dictionary/Folder of ReqIF embedded files to store. If blank or empty then don't store
   // - IdList"          Only "XmlStruct":

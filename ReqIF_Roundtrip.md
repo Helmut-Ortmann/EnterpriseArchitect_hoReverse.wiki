@@ -138,6 +138,9 @@ The whole process:
     - = EA.Author
     - = EA.Created
     - = EA.Modified
+    - = EA.Name
+    - = EA.Stereotype
+    - = EA.Type
 
 ## Import Specification
 

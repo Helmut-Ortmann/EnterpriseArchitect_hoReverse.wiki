@@ -37,7 +37,7 @@ These principles cover [Import](ReqIF_Import), [Roundtrip](ReqIF_Roundtrip), [Ex
 
 ## Workflow
 
-hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of ReqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) by sending the EA-GUID of the EA model element to your requirement tool. 
+hoReverse supports ReqIF [RoundTrip/Workflow](ReqIF_Roundtrip) of ReqIF requirements. This includes bi-directional traceability according to [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE) by sending the EA-GUID of the EA model element to your requirement tool.
 
 The typical process:
 
@@ -268,8 +268,11 @@ You can edit the [Import Specification](#specify-import-specification) in Settin
   //                    - EA.GUID
   //                    - EA.Created
   //                    - EA.Modified
+  //                    - EA.Name
   //                    - EA.Version
   //                    - EA.Status
+  //                    - EA.Stereotype
+  //                    - EA.Type
   //                    - EA.Author
   //                    - EA.Phase
   // - EmbeddedFileStorageDictionary

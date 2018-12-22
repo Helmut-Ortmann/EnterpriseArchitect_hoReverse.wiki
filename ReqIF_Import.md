@@ -76,6 +76,9 @@ Usually hoReverse maps EA Tagged Values simply to ReqIF Attributes with the same
     - = EA.Author
     - = EA.Created
     - = EA.Modified
+    - = EA.Name
+    - = EA.Stereotype
+    - = EA.Type
 
 ## Import Specification
 

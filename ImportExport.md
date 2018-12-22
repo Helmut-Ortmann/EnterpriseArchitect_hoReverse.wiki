@@ -2,9 +2,9 @@
 
 The hoReverse ReqIF feature supports:
 
--  [Import of ReqIF](ReqIF_Import)
--  [Roundtrip/ Workflow](ReqIF_Roundtrip) of ReqIF
--  [Export](ReqIF_Export) of ReqIF
+* [Import of ReqIF](ReqIF_Import)
+* [Roundtrip/ Workflow](ReqIF_Roundtrip) of ReqIF
+* [Export](ReqIF_Export) of ReqIF
 
 For standards like 
 
@@ -15,26 +15,23 @@ you need to establish bi-diretional traceability with e.g. external Requirements
 
 [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) defines:
 
-*  ReqIF exchange format
-*  Workflow/[Roundtrip](ReqIF_Roundtrip) how to do the exchange of requirements
-   *  From viewpoint EA
-      *  Import initial ReqIF requirements
-      *  Change EA Tagged Values (ReqIF attributes/columns)
-      *  Export updated ReqIF requirements
-      *  Import the ReqIF requirements in the other requirement or test tool
+* ReqIF exchange format
+* Workflow/[Roundtrip](ReqIF_Roundtrip) how to do the exchange of requirements
+  * From viewpoint EA
+    * Import initial ReqIF requirements
+    * Change EA Tagged Values (ReqIF attributes/columns)
+    * Export updated ReqIF requirements
+    * Import the ReqIF requirements in the other requirement or test tool
 
 ## Import/Export Formats
 
-
-*  [Import](ImportExport)
-   *  [ReqIF Import](ReqIf)
-   *  [Structured XML](ImportStructuredXml)
-   *  [DOORS *.csv import](ImportDoorsCsv)
-*  [Roundtrip](ReqIF_Roundtrip)
-   * [Roundtrip]((ReqIF_Roundtrip)/Workflow according to ReqIF
-     *  bi-directional traceability is possible (TaggedValue=EA.Guid)
-
-
+* [Import](ImportExport)
+  * [ReqIF Import](ReqIf)
+  * [Structured XML](ImportStructuredXml)
+  * [DOORS *.csv import](ImportDoorsCsv)
+* [Roundtrip](ReqIF_Roundtrip)
+  * [Roundtrip]((ReqIF_Roundtrip)/Workflow according to ReqIF
+    * bi-directional traceability is possible (TaggedValue=EA.Guid)
 
 ## Example
 
@@ -42,32 +39,31 @@ you need to establish bi-diretional traceability with e.g. external Requirements
 
 ## Features
 
-*  Structured list
-*  [Import Specification](#import-specification)
-   *  Import type
-   *  EA Elementtype + &Lt;Stereotype>>
-   *  Packages to import
-   *  EA State of new created elements
-   *  Advanced
-      *   Package deleted elements
-      *   Identifier instead of name (configurable)
+* Structured list
+* [Import Specification](#import-specification)
+  * Import type
+  * EA Elementtype + &Lt;Stereotype>>
+  * Packages to import
+  * EA State of new created elements
+  * Advanced
+    * Package deleted elements
+    * Identifier instead of name (configurable)
 
 ## Import Specification
 
 You can define your imports by means of an Import Specifications. With Import Specifications you can define:
 
-*  What module to export to which EA Package
-*  Group imports to import everything with one click
-*  Parameter for Import like:
-   *  Column which is the identifier of a requirement/test
-   *  Assign import columns/attributes to EA Model - Elements
-      * Name
-      * Alias
-      * Notes
-      * Linked Documents (only ReqIF)
-*  State of new requirements
-*  Attributes to write back
-
+* What module to export to which EA Package
+* Group imports to import everything with one click
+* Parameter for Import like:
+  * Column which is the identifier of a requirement/test
+  * Assign import columns/attributes to EA Model - Elements
+    * Name
+    * Alias
+    * Notes
+    * Linked Documents (only ReqIF)
+* State of new requirements
+* Attributes to write back
 
 ### Specification
 
@@ -112,18 +108,18 @@ You can define your imports by means of an Import Specifications. With Import Sp
 
 ## References
 
-- [DOORS to spreadsheet](https://www.ibm.com/support/knowledgecenter/en/SSYQBZ_9.6.0/com.ibm.doors.requirements.doc/topics/t_exportspreadsheet.html)
-- [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
-- [ReqIF.academy](https://reqif.academy/)
-- [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
-- [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
+* [DOORS to spreadsheet](https://www.ibm.com/support/knowledgecenter/en/SSYQBZ_9.6.0/com.ibm.doors.requirements.doc/topics/t_exportspreadsheet.html)
+* [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+* [ReqIF.academy](https://reqif.academy/)
+* [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
+* [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 
 ## Glossary
 
-- GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
-- MCDF Microsoft Compound Document Format (used by DOORS embedded files)
-- ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
-- ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
-- ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
-- [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)Process Reference Model to assess process maturity. 
-- [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability)
+* GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
+* MCDF Microsoft Compound Document Format (used by DOORS embedded files)
+* ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
+* ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
+* ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
+* [SPICE](https://de.wikipedia.org/wiki/Automotive_SPICE)Process Reference Model to assess process maturity. 
+* [Traceability](https://en.wikipedia.org/wiki/Requirements_traceability)

@@ -191,13 +191,39 @@ Enum to define the level of verbosity:
 
 For Roundtrip the list of Attribute Names that will be written by EA. Typically these are:
 
-- CommentState (Enumeration)
-- CommentText (String)
+- 'CommentState' Enumeration like 'Accepted, 'Rejected'
+- 'CommentText'  String to comment on a Requirement
+- 'ReferenceGuid=EA.GUID' Variable, to establish bi-directional traceability
+- 'EA.Name' Variable, to have the name also in DOORS
 
 For Enumerations you have to define the EA [Tagged Value Types](https://www.sparxsystems.com.au/enterprise_architect_user_guide/14.0/modeling_tools/predefinedtaggedvaluetypes.html) with the enumeration definition and the same name as the TaggedValue name.
 
+If you have imported ReqIF hoReverse and the Attributes for Roundtrip are part of the ReqIF file then horeverse has already created the needed TaggedValue.
+
+#### Type of Enum
+
 - Enumeration single selection: EA Enumeration
 - Enumeration multiple selection: EA CheckList
+
+#### Variables
+
+You can use variables to autfill fields from EA (e.g. ["MyReferenceToEA=EA.GUID"])
+
+- hoReverse supports the following autofill fields:
+  - EA.GUID
+  - EA.Created
+  - EA.Modified
+  - EA.Name
+  - EA.Version
+  - EA.Status
+  - EA.Stereotype
+  - EA.Type
+  - EA.Author
+  - EA.Phase
+
+#### Example
+
+"WriteAttrNameList": [ "_EaGuid=EA.GUID", "_EaName=EA.Name", "_Comment","_Status",],
 
 ## Glossary
 
