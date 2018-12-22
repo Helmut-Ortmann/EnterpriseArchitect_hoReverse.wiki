@@ -202,6 +202,8 @@ If you have imported ReqIF hoReverse and the Attributes for Roundtrip are part o
 
 #### Type of Enum
 
+Use the following EA Tagged Value types:
+
 - Enumeration single selection: EA Enumeration
 - Enumeration multiple selection: EA CheckList
 
