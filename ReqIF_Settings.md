@@ -64,7 +64,6 @@ Example:
 
 The ReqIF Attribute to fil the EA Notes field. Usually "Text".
 
-
 ### Embedded File Storage Directory
 
 The location images and embedded files are stored.
@@ -234,6 +233,7 @@ You can use variables to autfill fields from EA (e.g. ["MyReferenceToEA=EA.GUID"
 - GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
 - MCDF Microsoft Compound Document Format (used by DOORS embedded files)
 - Package The Package which contains the requirements. In terms of ReqIF its the Specification or in DOORS the Module.
+- [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
 - ReqIF Requirements Interchange Format
 - ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
 - ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)

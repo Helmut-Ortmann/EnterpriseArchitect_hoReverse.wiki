@@ -164,6 +164,7 @@ Add or edit settings.json an entry behind:
 ## References
 
 * [ReqIF](ReqIF)
+* [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
 * [ReqIF Export](ReqIF_Export)
 * [ReqIF Export Tutorial](ReqIF_Export_Tutorial)
 * [ReqIF Import](ReqIF_Import)

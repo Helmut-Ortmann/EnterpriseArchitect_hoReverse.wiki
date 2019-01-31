@@ -116,8 +116,9 @@ You can define your imports by means of an Import Specifications. With Import Sp
 
 ## Glossary
 
-* GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
+* GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object
 * MCDF Microsoft Compound Document Format (used by DOORS embedded files)
+* [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
 * ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
 * ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 * ReqIF Workflow: ReqIF workflow specifies how to exchange requirements between tools. Often called Roundtrip
