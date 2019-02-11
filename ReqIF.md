@@ -7,6 +7,7 @@ hoReverse allows you to
 * [Roundtrip](ReqIF_Roundtrip)
 * [Export](ReqIF_Export)
   * [Export Tutorial](ReqIF_Export_Tutorial)
+* [Info of ReqIF file or Folder](ReqIF_Info)
   
 according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 
