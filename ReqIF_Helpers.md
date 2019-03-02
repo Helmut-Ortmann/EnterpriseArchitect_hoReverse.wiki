@@ -48,7 +48,6 @@ hoReverse and also hoTools contains an Add-In Search and a Service to show neste
 
 For details see the description in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki): [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements). hoReverse supports the same.
 
-
 ## Pictures
 
 ![ReqIF Package Properties](images/ReqIf_Info_Properties.png)
