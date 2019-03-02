@@ -14,6 +14,8 @@ When you import ReqIF files hoReverse adds Tagged Values to the EA Package with 
 
 ## Searches
 
+You can use EA Searches or hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches and even pin them on the [hoTools Add-In toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices). If you don't remember, just use the [hoTools Fuzzy Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) an enter "ReqIF" or so.
+
 ### ReqIF Package Properties
 
 ```sql
