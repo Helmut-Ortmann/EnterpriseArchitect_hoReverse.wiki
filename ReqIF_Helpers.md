@@ -54,6 +54,7 @@ order by o.Name, pr.Property
 * [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 * [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
 * [ReqIF.academy](https://reqif.academy/)
+* [ReqIF Helpers](ReqIF_Helpers)
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 * [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
