@@ -12,6 +12,10 @@ See: [ReqIF info](ReqIF_Info)
 
 When you import ReqIF files hoReverse adds Tagged Values to the EA Package with information about the imported specification.  
 
+## Metrics
+
+See amount of linked Requirements, make Charts and a lot more you find at [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
+
 ## Searches
 
 You can use EA Searches or hoTools [SQL](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SQL) Searches and even pin them on the [hoTools Add-In toolbar](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/SettingsForToolbarsAndServices). If you don't remember, just use the [hoTools Fuzzy Search](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/FindSearch) an enter "ReqIF" or so.
@@ -49,6 +53,8 @@ hoReverse and also hoTools contains an Add-In Search and a Service to show neste
 For details see the description in [hoTools](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki): [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements). hoReverse supports the same.
 
 ## Pictures
+
+Just insert ReqIF in the Search filed to see all related searches.
 
 ![ReqIF Package Properties](images/ReqIf_Info_Properties.png)
 
