@@ -4,7 +4,7 @@ hoReverse supports [ReqIF](ReqIF) Import into nested EA elements like Requiremen
 
 Import is intended to import a ReqIF import file (*.reqif or *.reqifz (compressed)) into EA. hoReverse also supports consecutive imports and handles removed requirements. With [Roundtrip](ReqIF_Roundtrip) you can establish a ReqIF Workflow.
 
-See: [Import Tutorial](ReqIF_Import_Tutorial)
+See: [Import Tutorial](ReqIF_Import_Tutorial), [Helpers](ReqIF_Helpers)
 
 ## Example for Roundtrip
 
@@ -15,7 +15,7 @@ First make an [Import](ReqIF_Import) and than send back your comments by [Roundt
 
 See also the generated [Tagged Value Types](reqif#tagged-value-types)
 
-See [Export Tutorial](ReqIF_Export_Tutorial)
+See [Export Tutorial](ReqIF_Export_Tutorial), [Helpers](ReqIF_Helpers)
 
 ## EA Structure
 
@@ -216,6 +216,7 @@ select o.ea_guid as CLASSGUID, o.object_type as CLASSTYPE, pkg.name As[Package],
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - [ReqIF.academy](https://reqif.academy/)
+- [ReqIF Helpers](ReqIF_Helpers)
 - [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
 - [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)

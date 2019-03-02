@@ -347,6 +347,7 @@ order by 3,4
 * [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 * [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
 * [ReqIF.academy](https://reqif.academy/)
+* [ReqIF Helpers](ReqIF_Helpers)
 * [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
@@ -365,7 +366,7 @@ order by 3,4
 * [EA Tagged Values](http://www.sparxsystems.com/enterprise_architect_user_guide/14.0/modeling_tools/thetaggedvaluestab.html) are a UML/SysML compliant method to provide additional properties to UML/SysML elements and connectors. Here we use it to define arbitrary ReqIF Attributes to exchange with other tools.
 * GUID [Universally unique identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) used by EA to uniquely identify an object 
 * MCDF Microsoft Compound Document Format (used by DOORS embedded files)
-* Package The Package which contains the requirements. In terms of ReqIF its the Specification or in DOORS the Module. 
+* Package The Package which contains the requirements. In terms of ReqIF its the Specification or in DOORS the Module.
 * ReqIF Requirements Interchange Format
 * ReqIF Roundtrip, often called ReqIF Workflow. The Standard how to exchange ReqIF requirements between two partners
 * ReqIF Standard of the OMG to exchange requirements between different tools, see [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
