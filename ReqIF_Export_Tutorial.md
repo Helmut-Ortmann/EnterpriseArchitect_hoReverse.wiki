@@ -168,6 +168,7 @@ Useful to improve:
 * [Import & Export](ImportExport)
 * [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 * [ReqIF.academy](https://reqif.academy/)
+* [Helpers](ReqIF_Helpers)
 * [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
