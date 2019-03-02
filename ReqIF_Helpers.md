@@ -1,6 +1,6 @@
 # ReqIF Helpers
 
-Some helps to make life with ReqIF a little simpler.
+Some helpers to make life with ReqIF a little simpler.
 
 ## General Information
 
@@ -14,7 +14,7 @@ When you import ReqIF files hoReverse adds Tagged Values to the EA Package with 
 
 ## Metrics
 
-See amount of linked Requirements, make Charts and a lot more you find at [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
+Like amount of linked or not linked Requirements, make Charts and a lot more you find at [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
 
 ## Searches
 
@@ -22,8 +22,8 @@ You can use EA Searches or hoTools [SQL](https://github.com/Helmut-Ortmann/Enter
 
 ### ReqIF Package Properties
 
-See [Pictures](#Pictures
-)
+See [Pictures](#Pictures)
+
 ```sql
 //-----------------------------------
 // SQL ReqIF Package Properties
