@@ -33,8 +33,8 @@ See [Pictures](#Pictures)
 // - Imported (by, when)
 // - Import FILE
 // - LongName
-// - ReqIF.ForeignCreatedBy and On
-// - ReqIF.ForeignModifiedBy and ON
+// - ReqIF.ForeignCreatedBy and CreatedOn
+// - ReqIF.ForeignModifiedBy and CreatedOn
 // - ReqIF.Name
 //-----------------------------------
 select o.ea_guid as [CLASSGUID], "Package" As [CLASSTYPE], o.Name, pr.Property, pr.Value from t_object o 
