@@ -60,6 +60,7 @@ Just insert ReqIF in the Search filed to see all related searches.
 
 ## References
 
+* [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
 * [Tutorial Export](ReqIF_Export_Tutorial)
 * [Tutorial Import](ReqIF_Import_Tutorial)
 * [Eclipse ProR](http://www.eclipse.org/rmf/)
