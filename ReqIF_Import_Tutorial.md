@@ -7,7 +7,7 @@ If you have experiences or advice, don't hesitate to contact me.
 ## Quick Import
 
 * Configure Settings.json as specified in [Import Specification](#import-specification)
-* Create Folders: 
+* Create Folders:
   * c:/Temp/ReqIF/
   * c:/Temp/ReqIF/Store/01/
   * Copy [Doors_Import.reqifz](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoReverse/blob/master/Resources/Doors_Import.reqifz) to c:/Temp/ReqIF/
@@ -161,6 +161,13 @@ Add or edit settings.json an entry behind:
     }
 ````
 
+## Helpers
+
+Useful to improve:
+
+* [Helpers](ReqIF_Helpers)
+* [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
+
 ## References
 
 * [ReqIF](ReqIF)
@@ -174,6 +181,7 @@ Add or edit settings.json an entry behind:
 * [Import & Export](ImportExport)
 * [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 * [ReqIF.academy](https://reqif.academy/)
+* [Helpers](ReqIF_Helpers)
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 * [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)

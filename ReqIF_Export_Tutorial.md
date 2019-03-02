@@ -149,6 +149,13 @@ Add or edit c:/users/&lt;user>/AppData/Roaming/ho/hoReverse/settings.json an ent
     }
 ````
 
+## Helpers
+
+Useful to improve:
+
+* [Helpers](ReqIF_Helpers)
+* [Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
+
 ## References
 
 * [ReqIF](ReqIF)
