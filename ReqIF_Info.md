@@ -1,5 +1,7 @@
 # ReqIF Information
 
+More helps on [Helpers](ReqIF_Helpers).
+
 Get information of file(s) or folders with:
 
 * *.reqif
@@ -35,6 +37,7 @@ If you want to select the folder choose the folder selection in the file dialog.
 * [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 * [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
 * [ReqIF.academy](https://reqif.academy/)
+* [Helpers](ReqIF_Helpers)
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 * [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)

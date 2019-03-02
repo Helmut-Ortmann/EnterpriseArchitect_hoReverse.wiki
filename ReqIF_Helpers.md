@@ -4,6 +4,10 @@ Some helps to make life with ReqIF a little simpler.
 
 ## General Information
 
+### Info's of ReqIF file or directory
+
+See: [ReqIF info](ReqIF_Info)
+
 ### Package Properties
 
 When you import ReqIF files hoReverse adds Tagged Values to the EA Package with information about the imported specification.  

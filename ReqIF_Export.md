@@ -18,15 +18,18 @@ Tested with:
 - Doors
 - ReqIF Studio (Eclipse)
 
-See [Export Tutorial](ReqIF_Export_Tutorial)
+See [Export Tutorial](ReqIF_Export_Tutorial), [Helpers](ReqIF_Helpers)
 
 ## EA: Requirement with Linked Document (*.rtf)
-![](images/ReqIfExportLinkedDocument.png)
+
+![EA Linked Document](images/ReqIfExportLinkedDocument.png)
 
 ## After import in ReqIF Studio, Overview
-![](images/ReqIfExportStudioOverview.png)
 
-##  After import in ReqIF Studio, an EA Linked Document
+![Overview](images/ReqIfExportStudioOverview.png)
+
+## After import in ReqIF Studio, an EA Linked Document
+
 ![](images/ReqIfExportLinkedDocumentInStudio.png)
 
 ## Columns with ReqIF Studio
@@ -235,6 +238,7 @@ order by 3,4
 - [Import & Export](ImportExport)
 - [OMG Specification](https://www.omg.org/spec/ReqIF/About-ReqIF/)
 - [ReqIF.academy](https://reqif.academy/)
+- [Helpers](ReqIF_Helpers)
 - [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 - [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
 - [ReqIF Test data](https://hudson.eclipse.org/rmf/job/rmf.develop.luna/lastSuccessfulBuild/artifact/test-data/) (Eclipse)
