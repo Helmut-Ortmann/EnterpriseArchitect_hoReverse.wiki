@@ -40,7 +40,7 @@ order by o.Name, pr.Property
 
 ## Pictures
 
-![][ReqIF Package Properties](images/ReqIf_Info_Properties.png)
+![ReqIF Package Properties](images/ReqIf_Info_Properties.png)
 
 ## References
 
