@@ -1,6 +1,9 @@
 # ReqIF Helpers
 
-Some helpers to make life with ReqIF a little simpler.
+Some helpers to make life with ReqIF a little simpler:
+
+* [Find EA Package from ReqIF Identifier](#ReqIF-Package-Properties)
+* [Output ReqIF Properties for a ReqIF Identifier](#ReqIF-Package-Properties)
 
 ## General Information
 
