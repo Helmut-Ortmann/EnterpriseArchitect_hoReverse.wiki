@@ -4,6 +4,8 @@ Some helpers to make life with ReqIF a little simpler:
 
 * [Find EA Package from ReqIF Identifier](#ReqIF-Package-Properties)
 * [Output ReqIF Properties for a ReqIF Identifier](#ReqIF-Package-Properties)
+* [Get directory of a *.reqifz file or directory](ReqIF_Info)
+* [Make Metrics](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/Metric)
 
 ## General Information
 
