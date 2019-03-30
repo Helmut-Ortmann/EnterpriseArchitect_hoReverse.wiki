@@ -84,7 +84,7 @@ The general approach is to import from your beloved Requirement Tool and see how
 
 See:
 
-- [Settings Import, Roundtrip, Export](ReqIF_Settings)
+* [Settings Import, Roundtrip, Export](ReqIF_Settings)
 
 Example:
 
