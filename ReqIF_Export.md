@@ -258,7 +258,7 @@ You have to select a valid enumeration for the Tagged Value in the specified Req
 
 ![Enum error](images/ReqIfExportEnum.png)
 
-Ensure you have choosen a value. May be you define the enum in EA as a Tagged Value with a default vlue.
+Ensure you have choosen a value. May be you define the enum in EA as a Tagged Value with a default value.
 
 ![Enum empty value](images/ReqIf_Export_EnumExample.png)
 
