@@ -256,11 +256,11 @@ order by 3,4
 
 You have to select a valid enumeration for the Tagged Value in the specified Requirement.
 
-![Enum error](c:\hoData\Development\GitHub\EnterpriseArchitect_hoReverse_Wiki\images\ReqIfExportEnum.png)
+![Enum error](images/ReqIfExportEnum.png)
 
 Ensure you have choosen a value. May be you define the enum in EA as a Tagged Value with a default vlue.
 
-![Enum empty value(c:\hoData\Development\GitHub\EnterpriseArchitect_hoReverse_Wiki\images\ReqIf_Export_EnumExample.png)]
+![Enum empty value](images/ReqIf_Export_EnumExample.png)
 
 ## Glossary
 
