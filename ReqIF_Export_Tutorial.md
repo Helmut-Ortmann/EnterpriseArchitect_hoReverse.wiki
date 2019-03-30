@@ -82,7 +82,9 @@ The general approach is to import from your beloved Requirement Tool and see how
 
 ## Import Specification
 
-See: - [Settings Import, Roundtrip, Export](ReqIF_Settings)
+See:
+
+- [Settings Import, Roundtrip, Export](ReqIF_Settings)
 
 Example:
 
