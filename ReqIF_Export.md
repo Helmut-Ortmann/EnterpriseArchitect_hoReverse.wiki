@@ -10,8 +10,15 @@ It supports:
 
 - Nested EA Requirements or other EA Elements
 - EA Linked Documents with graphics or Notes as simple text
-- Files defined in EA Elements (e.g. *.pdf documents)
+- Files defined in EA Elements 
+  - *.pdf
+  - *.doc, *.docx
+  - *.png
+  - *.xls, *.xlsx 
+  - *.ppt, *.pttx
 - Tagged values for text, enumerations and [calculated values](#calculated-tagged-value) like GUID
+  - Don't use Tagged Values starting with 'ReqIF.'
+  - No need to define EA standard Attributes like Creation, Modified, Created By, Modified By 
 
 Tested with:
 
