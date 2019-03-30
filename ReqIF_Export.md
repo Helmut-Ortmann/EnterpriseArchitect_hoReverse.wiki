@@ -250,6 +250,18 @@ order by 3,4
 - .reqif for a single ReqIF XML file
 - .reqifz for a ZIP achieve containing ReqIF files and additional files
 
+## FAQ
+
+### Empty enum value
+
+You have to select a valid enumeration for the Tagged Value in the specified Requirement.
+
+![Enum error](c:\hoData\Development\GitHub\EnterpriseArchitect_hoReverse_Wiki\images\ReqIfExportEnum.png)
+
+Ensure you have choosen a value. May be you define the enum in EA as a Tagged Value with a default vlue.
+
+![Enum empty value(c:\hoData\Development\GitHub\EnterpriseArchitect_hoReverse_Wiki\images\ReqIf_Export_EnumExample.png)]
+
 ## Glossary
 
 - Attribute (ReqIF) With Attributes a Requirement may contain additional information stored in the Attributes. In EA this are Tagged Values.
