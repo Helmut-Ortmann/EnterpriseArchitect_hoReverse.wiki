@@ -252,6 +252,12 @@ order by 3,4
 
 ## FAQ
 
+### Tagged Values
+
+Don't use the ReqIF standard attribute names starting with "ReqIF." like "ReqIF.ChapterName", "ReqIF.ForeignCreatedBy",
+
+These ReqIF standard Attributes are created by hoReverse without defining them.
+
 ### Empty enum value
 
 You have to select a valid enumeration for the Tagged Value in the specified Requirement.
