@@ -256,7 +256,7 @@ order by 3,4
 
 Don't use the ReqIF standard attribute names starting with "ReqIF." like "ReqIF.ChapterName", "ReqIF.ForeignCreatedBy",
 
-These ReqIF standard Attributes are created by hoReverse without defining them.
+These ReqIF standard Attributes are created by hoReverse without defining them. If you define them hoReverse outputs one message and than skips these EA Tagged Values.
 
 ### Empty enum value
 
