@@ -7,7 +7,8 @@ New:
 - [ReqIF Export](ReqIF_Export)
 - [ReqIF Export Tutorial](ReqIF_Export_Tutorial)
 - [ReqIF Import Tutorial](ReqIF_Import_Tutorial)
-- [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
+- [ReqIF Information](ReqIF_Info), [Validate](ReqIF_Info)
+  of a file or folder with *.reqif or *.reqifz
 
 Requirements from DOORS & co via [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/). 
 

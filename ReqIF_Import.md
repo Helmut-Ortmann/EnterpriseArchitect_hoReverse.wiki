@@ -4,7 +4,12 @@ hoReverse supports [ReqIF](ReqIF) Import into nested EA elements like Requiremen
 
 Import is intended to import a ReqIF import file (*.reqif or *.reqifz (compressed)) into EA. hoReverse also supports consecutive imports and handles removed requirements. With [Roundtrip](ReqIF_Roundtrip) you can establish a ReqIF Workflow.
 
-See: [Import Tutorial](ReqIF_Import_Tutorial), [Helpers](ReqIF_Helpers)
+See:
+
+* [Import Tutorial](ReqIF_Import_Tutorial)
+* [Export Tutorial](ReqIF_Export_Tutorial)
+* [Helpers](ReqIF_Helpers)
+* [Validate ReqIF](ReqIF_Info)
 
 ## Example for Roundtrip
 
