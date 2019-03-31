@@ -10,7 +10,9 @@ It supports:
 
 - Nested EA Requirements or other EA Elements
 - EA Linked Documents with graphics or Notes as simple text
-- Files defined in EA Elements 
+- Files defined in EA Elements
+  - All files copied to *.reqifz
+- Files in EA Linked Documents  
   - *.pdf
   - *.doc, *.docx
   - *.png
