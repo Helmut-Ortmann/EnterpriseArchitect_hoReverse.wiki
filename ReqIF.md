@@ -8,7 +8,7 @@ hoReverse allows you to
 * [Export](ReqIF_Export)
   * [Export Tutorial](ReqIF_Export_Tutorial)
 * [Info of ReqIF file or Folder](ReqIF_Info)
-* [Helpers](ReqIF_Helpers)
+* [Helpers](ReqIF_Helpers), [Validate ReqIF](ReqIF_Info)
   
 according to [ReqIF](https://www.omg.org/spec/ReqIF/About-ReqIF/) into EA packages. It supports *.reqif and compressed *.reqifz.
 
@@ -348,6 +348,7 @@ order by 3,4
 * [Show nested Requirements](https://github.com/Helmut-Ortmann/EnterpriseArchitect_hoTools/wiki/ShowNestedElements)
 * [ReqIF.academy](https://reqif.academy/)
 * [ReqIF Helpers](ReqIF_Helpers)
+* [ReqIF Validate](ReqIF_Info)
 * [ReqIF Information](ReqIF_Info) of a file or folder with *.reqif or *.reqifz
 * [ReqIF in DOORS](https://www.ibm.com/support/knowledgecenter/de/SSYQBZ_9.6.0/com.ibm.doors.administering.doc/topics/c_aboutRIF.html)
 * [ReqIF Studio, the free ReqIF Editor & a lot more](http://formalmind.com/tools/studio/)
